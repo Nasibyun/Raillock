@@ -55,9 +55,10 @@ test('responsive pages and alternate theme', async ({ page }) => {
   await expect(page.locator('.trainTitle h2')).toBeVisible()
 })
 test('clear offline status', async ({ page }) => {
-  await page.route('**/api/v1/readiness', (r) => r.abort())
+  await page.route('**/api/v1/**', (r) => r.fulfill({ status: 404, body: 'Not found' }))
   await page.goto('/')
   await expect(page.getByText('Offline')).toBeVisible()
+  await expect(page.getByText('Seat data unavailable')).toBeVisible()
 })
 test('timetable, day playback, station board and a planned segment', async ({ page }) => {
   await page.goto('/')

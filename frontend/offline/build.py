@@ -1,6 +1,9 @@
 # Run python offline/build.py from frontend after npm run build.
 from pathlib import Path
-import os, json, re, base64, subprocess, tempfile, shutil
+import os, json, re, base64, subprocess, tempfile, shutil, argparse, hashlib
+parser = argparse.ArgumentParser(description='Build the RailLock browser demo')
+parser.add_argument('--hosted', action='store_true', help='Create the static site for Vercel')
+hosted = parser.parse_args().hosted
 os.chdir(Path(__file__).resolve().parent.parent)
 temp=tempfile.TemporaryDirectory(dir='.')
 root=Path(temp.name)
@@ -33,7 +36,10 @@ s=s[:s.index('export const nav =')]+'''export const nav = [
   ['architecture','Architecture']
 ]
 '''+s[s.index('const NavIcon'):]
-s=s.replace("{health.error ? 'Offline' : health.data ? 'System online' : 'Connecting'}",'Offline preview')
+status = "{health.error ? 'Offline' : health.data ? 'System online' : 'Connecting'}"
+if status not in s:
+ raise RuntimeError('Preview header has changed. Check the status label before deploying.')
+s=s.replace(status, 'Demo mode' if hosted else 'Offline preview')
 p.write_text(s)
 p=root/'main.tsx'
 s=re.sub(r"import '.*css'\n","",p.read_text()).replace("import { Lab, Benchmarks }", "import { Benchmarks }").replace("import { Architecture, Failure }","import { Architecture }")
@@ -68,7 +74,32 @@ assets=Path('dist/assets')
 css=next(assets.glob('index-*.css')).read_text()
 for f in assets.glob('*.woff*'):
  css=css.replace('/assets/'+f.name,'data:font/'+f.suffix[1:]+';base64,'+base64.b64encode(f.read_bytes()).decode())
-css+='.demoNotice{background:var(--azure);font-size:13px;color:var(--ink);text-align:center;padding:8px 15px}.live{color:var(--muted)}'
-html='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RailLock · Train radar · Offline preview</title><style>'+css+'</style><body><div id="root"></div><script>'+(root/'standalone.js').read_text().replace('</script','<\\/script')+'</script></body></html>'
-Path('../RailLock-Vector.html').write_text(html,encoding='utf-8')
+css+='.demoNotice{background:var(--azure);font-size:13px;color:var(--ink);text-align:center;padding:8px 15px}'
+if hosted:
+    # Only the contents of this folder are published. The normal Vite output
+    # still targets the native API for Docker and self-hosted installations.
+    out = Path('dist/browser')
+    out.mkdir(parents=True, exist_ok=True)
+    js = (root/'standalone.js').read_bytes()
+    if b'/api/v1/sessions' in js or b'/api/v1/updates' in js:
+        raise RuntimeError('Browser demo unexpectedly contains a backend client')
+    def asset(data, ext):
+        name = 'demo-' + hashlib.sha256(data).hexdigest()[:16] + ext
+        (out/name).write_bytes(data)
+        return name
+    script = asset(js, '.js')
+    style = asset(css.encode('utf-8'), '.css')
+    template = Path('index.html').read_text(encoding='utf-8')
+    tag = '<script type="module" src="/src/main.tsx"></script>'
+    if tag not in template:
+        raise RuntimeError('Unexpected Vite entry point')
+    page = template.replace(tag, f'<script defer src="/{script}"></script>')
+    page = page.replace('</head>', f'<link rel="stylesheet" href="/{style}"></head>')
+    page = page.replace('Train radar</title>', 'Train radar · Demo</title>')
+    (out/'index.html').write_text(page, encoding='utf-8')
+    print('Built the browser demo in', out)
+else:
+    css+='.live{color:var(--muted)}'
+    html='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RailLock · Train radar · Offline preview</title><style>'+css+'</style><body><div id="root"></div><script>'+(root/'standalone.js').read_text().replace('</script','<\\/script')+'</script></body></html>'
+    Path('../RailLock-Vector.html').write_text(html,encoding='utf-8')
 temp.cleanup()

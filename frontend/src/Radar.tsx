@@ -392,7 +392,13 @@ export default function Radar() {
                   ))}
                 </select>
               </label>
-              <span>{free === undefined ? 'Checking seats…' : free + ' seats free'}</span>
+              <span role="status">
+                {calendar.error || inventory.error
+                  ? 'Seat data unavailable'
+                  : free === undefined
+                    ? 'Checking seats…'
+                    : free + ' seats free'}
+              </span>
             </div>
             <button className="reserve" onClick={book}>
               <Armchair size={18} />

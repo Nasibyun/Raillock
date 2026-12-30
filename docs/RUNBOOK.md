@@ -127,12 +127,26 @@ python3 benchmarks/cache.py build/raillock
 
 The benchmark starts an API on 8091 per mode. The same DATABASE_URL must be exported. The common adapter uses plaintext RESP2. Use a private network or a local TLS proxy for a managed service that requires encryption. Never send secrets over public plaintext TCP.
 
+## Vercel browser demo
+
+Import `frontend` with the Vite preset. Leave access to files outside the root directory enabled for the archived benchmark results. The checked-in [Vercel settings](../frontend/vercel.json) generate a browser-only site in `dist/browser`. This build has no server credentials and makes no booking API calls. **Demo mode** indicates that seat availability and reservations are local to the open tab. Reloading resets them.
+
+To check this exact build locally, install the frontend dependencies, Python Playwright and Chromium. From the repository root, run
+
+```sh
+cd frontend
+npm run build
+python3 -X utf8 offline/build.py --hosted
+cd ..
+python3 scripts/offline_check.py --hosted
+```
+
 ## Restricted deployment
 
 1. Provision PostgreSQL 17 with permission to install btree_gist and pgcrypto. Apply the schema and seed as a migration owner. Create a separate runtime role with only the required table and sequence permissions. Protect audit rows from modification. Use TLS and the provider CA.
 2. Build the backend Dockerfile with the backend directory as build context. Use an always-on Linux container host. Supply DATABASE_URL through its secret store, RAIL_BIND=0.0.0.0 and the assigned PORT. Set RAIL_LOCAL=false. Use /api/v1/readiness as the health probe. Keep /metrics private.
 3. Leave RAIL_ADMIN unset for a read-only lab. For a trusted operator set a random secret on the server and inject X-Operator only at an authenticated reverse proxy. Never put this secret in a public build. Restricted mode caps runs at 100 attempts, four workers and 100 arrivals per second when paced. Set RAIL_SIMULATIONS=off to block new experiments. Stop any current run separately. The failure endpoint requires local mode.
-4. On Vercel select the frontend folder, Vite, npm ci, npm run build and dist. Route /api/v1/* through a same-origin HTTPS reverse proxy to the container. A project-specific rewrite example is below. Replace the example host before using it. If WebSocket upgrades are unavailable, the client still polls snapshots. Use an upgrade-capable gateway for push delivery. Never expose the Compose development API publicly.
+4. For a backend-connected Vercel project, replace the browser demo settings in `frontend/vercel.json` with the rewrite configuration below. Use Vite, `npm ci`, `npm run build` and `dist`. Route /api/v1/* through a same-origin HTTPS reverse proxy to the container. A project-specific rewrite example is below. Replace the example host before using it. If WebSocket upgrades are unavailable, the client still polls snapshots. Use an upgrade-capable gateway for push delivery. Never expose the Compose development API publicly.
 5. Before a public launch add edge throttling and access control, quotas for sessions and data retention, backup and restore drills, per-user authentication and scoped permissions. The demo uses anonymous bearer sessions stored in browser storage, with no login recovery, expiration or revocation UI. The in-process rate limiter sees the proxy's IP and resets on restart. Treat all passenger entries as synthetic.
 
 ```json
@@ -143,4 +157,4 @@ The benchmark starts an API on 8091 per mode. The same DATABASE_URL must be expo
 }
 ```
 
-The supplied nginx configuration serves the frontend and supports REST and WebSocket proxying on one host. Native deployment and managed hosting are separate options. No public deployment was made.
+The supplied nginx configuration serves the frontend and supports REST and WebSocket proxying on one host. Native deployment and managed hosting are separate options.
