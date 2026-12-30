@@ -1,0 +1,1410 @@
+:root {
+  --paper: #f2f6f8;
+  --card: #fff;
+  --ink: #11283a;
+  --soft: #e9f0f4;
+  --muted: #52697a;
+  --line: #d7e2e7;
+  --aqua: #00776b;
+  --blue: #006e73;
+  --azure: #d6f1ed;
+  --green: #007765;
+  --mint: #dff7ee;
+  --orange: #db860c;
+  --railLine: #c1d2d9;
+  --fog: #fffffff7;
+  --shine: #22dfbc;
+  --night: #091725;
+  --shadow: 0 8px 32px #05142820, 0 2px 5px #04172c0e;
+  --bar: 68px;
+}
+:root[data-theme='dark'] {
+  --paper: #091420;
+  --card: #101f2e;
+  --soft: #192e40;
+  --ink: #f1f7fc;
+  --muted: #9db1c2;
+  --line: #293e50;
+  --blue: #6de5d1;
+  --azure: #143d40;
+  --aqua: #50e1c0;
+  --green: #61e7b8;
+  --mint: #153b39;
+  --orange: #ffb64c;
+  --railLine: #324a5d;
+  --fog: #0d1c2af7;
+  --shadow: 0 12px 38px #01091746, 0 2px 8px #030b1620;
+}
+header {
+  background: var(--card);
+}
+.top {
+  height: calc(var(--bar) - 1px);
+  width: 96%;
+  max-width: 1800px;
+}
+.brand {
+  font-size: 24px;
+  gap: 9px;
+}
+.brand svg {
+  height: 33px;
+  width: 33px;
+}
+.top nav {
+  gap: clamp(14px, 1.8vw, 32px);
+}
+nav > * {
+  font-size: 13px;
+  gap: 7px;
+}
+nav .current:after {
+  height: 2px;
+  background: var(--aqua);
+}
+.menu a {
+  display: flex;
+  justify-content: flex-start;
+}
+.menu {
+  top: 58px;
+  right: 13%;
+  z-index: 11;
+}
+.scrim {
+  inset: var(--bar) 0 0;
+}
+.primary,
+.primary:hover:not(:disabled),
+.reserve {
+  background: #087967;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: none;
+}
+[data-theme='dark'] .primary,
+[data-theme='dark'] .reserve {
+  background: var(--aqua);
+  color: #06261f;
+}
+.primary:hover:not(:disabled),
+.reserve:hover {
+  filter: brightness(1.08);
+}
+.panel,
+.race {
+  box-shadow: 0 3px 10px #001a3106;
+}
+.head h1 {
+  font-size: clamp(32px, 3vw, 45px);
+  margin: 12px 0;
+}
+.head .kicker {
+  color: var(--blue);
+}
+.head .kicker:before {
+  background: var(--blue);
+}
+.head p {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+.picker {
+  justify-content: flex-start;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  height: 45px;
+  font-size: 14px;
+  padding: 0 12px;
+}
+.picker span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.scheduleBand {
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  margin-top: 12px;
+  padding: 16px 0 4px;
+  font-size: 14px;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.scheduleBand span {
+  color: var(--muted);
+  font-size: 13px;
+}
+.cols.wideLeft {
+  grid-template-columns: minmax(0, 1.55fr) minmax(340px, 1fr);
+}
+.matrix,
+.segments {
+  overflow: auto;
+  max-width: 100%;
+}
+.matrix > div,
+.matrix button {
+  grid-template-columns: 38px repeat(var(--legs), minmax(46px, 1fr));
+  min-width: calc(42px + var(--legs) * 50px);
+}
+.matrix b,
+.matrix small:first-child {
+  position: sticky;
+  left: 0;
+  background: var(--card);
+}
+.segments span {
+  min-width: 45px;
+  font-size: 11px;
+}
+.mapMain {
+  min-height: 0;
+  padding: 0;
+}
+.radar {
+  height: calc(100dvh - var(--bar));
+  min-height: 480px;
+  overflow: hidden;
+  position: relative;
+  background: var(--night);
+  --pad: 22px;
+  --side: min(352px, 31.5vw);
+  --right: calc(var(--side) + var(--pad) * 2);
+}
+.railMap {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  outline-offset: -3px;
+}
+.trainCard,
+.searchDock,
+.transport,
+.mapStats,
+.mapKeys > div,
+.layers,
+.finder,
+.mapTip {
+  background: var(--fog);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--railLine);
+  position: absolute;
+  border-radius: 16px;
+  backdrop-filter: blur(14px);
+}
+.trainCard,
+.finder,
+.searchDock {
+  top: calc(var(--pad) + 64px);
+  left: var(--pad);
+  width: var(--side);
+  overflow: hidden;
+}
+.trainCard,
+.finder {
+  max-height: calc(100% - 2 * var(--pad) - 64px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--railLine) transparent;
+  z-index: 2;
+}
+.searchDock {
+  top: var(--pad);
+  display: flex;
+  align-items: center;
+  height: 50px;
+  border-radius: 13px;
+}
+.searchDock button:first-child {
+  flex: 1;
+  color: var(--muted);
+  padding: 0 13px;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 580;
+  justify-content: flex-start;
+  height: 100%;
+}
+.searchDock button:first-child svg {
+  color: var(--ink);
+}
+.searchDock button:last-child {
+  width: 45px;
+  height: 26px;
+  border-left: 1px solid var(--line);
+}
+.searchDock kbd {
+  font-size: 10px;
+  font-family: var(--mono);
+  border: 1px solid var(--line);
+  padding: 3px 5px;
+  border-radius: 5px;
+  margin-left: auto;
+}
+.visual {
+  position: relative;
+  overflow: hidden;
+}
+.panorama {
+  width: 100%;
+  height: clamp(92px, 15.8vh, 142px);
+  display: block;
+}
+.typeBadge,
+.favorite {
+  background: #071421cf;
+  border: 1px solid #ffffff35;
+  position: absolute;
+  color: #fff;
+  top: 13px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  height: 30px;
+}
+.typeBadge {
+  font: 500 13px var(--mono);
+  letter-spacing: 0.4px;
+  padding: 0 10px;
+  left: 14px;
+  gap: 6px;
+}
+.favorite {
+  right: 14px;
+  width: 31px;
+}
+.favorite:hover,
+.favorite[aria-pressed='true'] {
+  color: #ffca68;
+}
+.trainText {
+  padding: 20px;
+}
+.trainTitle {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+}
+.trainTitle h2 {
+  font-size: 21px;
+  letter-spacing: -0.65px;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+.status {
+  font-size: 11px;
+  line-height: 1.5;
+  font-weight: 750;
+  border-radius: 20px;
+  padding: 4px 9px;
+  background: var(--soft);
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.status i {
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.status.moving {
+  color: var(--green);
+  background: var(--mint);
+}
+.endpoints {
+  display: grid;
+  grid-template-columns: 1fr 0.83fr 1fr;
+  gap: 6px;
+  margin: 20px 0;
+}
+.endpoints > div {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 650;
+}
+.endpoints > div:last-child {
+  text-align: right;
+}
+.endpoints b {
+  font-size: 22px;
+  letter-spacing: -0.8px;
+  color: var(--ink);
+  line-height: 1.3;
+  font-weight: 790;
+  font-variant-numeric: tabular-nums;
+}
+.travel {
+  text-align: center;
+  font: 500 11px var(--mono);
+  justify-content: center;
+  gap: 4px;
+}
+.travel div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.travel i {
+  flex: 1;
+  border-top: 1px dashed var(--muted);
+}
+.nextStop {
+  background: var(--soft);
+  padding: 14px 15px 12px;
+  border-radius: 11px;
+}
+.nextStop .row {
+  gap: 4px;
+  line-height: 1.5;
+}
+.nextStop span,
+.nextStop small {
+  font: 600 12px 'Manrope Variable';
+  color: var(--muted);
+}
+.nextStop b {
+  font-size: 15px;
+  letter-spacing: -0.25px;
+}
+.nextStop time {
+  font-size: 14px;
+}
+.nextStop .row:nth-child(2) {
+  margin-top: 5px;
+}
+.lineMeter {
+  height: 4px;
+  border-radius: 8px;
+  background: var(--railLine);
+  margin: 13px 0 8px;
+}
+.lineMeter i {
+  background: var(--orange);
+  display: block;
+  height: 100%;
+  position: relative;
+  border-radius: 8px;
+}
+.lineMeter i:after {
+  content: '';
+  position: absolute;
+  right: -3px;
+  top: -2px;
+  background: inherit;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.routeToggle {
+  height: 50px;
+  width: 100%;
+  justify-content: flex-start;
+  font-size: 13px;
+  border-bottom: 1px solid var(--line);
+  gap: 8px;
+}
+.routeToggle span {
+  font: 500 11px var(--mono);
+  padding: 2px 6px;
+  background: var(--soft);
+  border-radius: 5px;
+}
+.routeToggle svg:last-child {
+  margin-left: auto;
+}
+.bookDate,
+.bookDate label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.bookDate {
+  margin: 15px 0 12px;
+  justify-content: space-between;
+}
+.bookDate label {
+  color: var(--muted);
+}
+.bookDate select {
+  width: auto;
+  height: 24px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-size: 12px;
+}
+.bookDate option,
+.transport option {
+  background: var(--card);
+  color: var(--ink);
+}
+.bookDate span {
+  font-size: 12px;
+  color: var(--green);
+  font-weight: 720;
+}
+.reserve {
+  height: 45px;
+  font-size: 14px;
+  font-weight: 820;
+  width: 100%;
+}
+.reserve svg:last-child {
+  margin-left: 6px;
+}
+.timetable {
+  max-height: 214px;
+  overflow: auto;
+  scrollbar-width: thin;
+  border-bottom: 1px solid var(--line);
+}
+.timetable button {
+  height: 46px;
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 10px;
+  padding: 0 6px;
+  font-size: 13px;
+}
+.timetable i {
+  height: 8px;
+  width: 8px;
+  border: 2px solid var(--muted);
+  border-radius: 50%;
+}
+.timetable .upcoming i {
+  background: var(--orange);
+  border-color: var(--orange);
+}
+.timetable .upcoming {
+  color: var(--orange);
+}
+.timetable .passed {
+  color: var(--muted);
+}
+.timetable time {
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.timetable small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+}
+.mapStats {
+  right: var(--pad);
+  top: var(--pad);
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  border-radius: 12px;
+}
+.mapStats span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 16px;
+}
+.mapStats span + span {
+  border-left: 1px solid var(--railLine);
+}
+.mapStats svg {
+  color: var(--aqua);
+  margin-right: 2px;
+}
+.mapStats b {
+  font-size: 13px;
+  color: var(--ink);
+  font-weight: 800;
+}
+.mapStats span:first-child b {
+  color: var(--aqua);
+}
+.mapKeys {
+  position: absolute;
+  top: 46%;
+  transform: translateY(-50%);
+  right: var(--pad);
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.mapKeys > div {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 11px;
+  overflow: hidden;
+}
+.mapKeys button {
+  height: 42px;
+  width: 42px;
+}
+.mapKeys button + button {
+  border-top: 1px solid var(--line);
+}
+.mapKeys button:hover,
+.menu a:hover,
+.square:hover,
+.layers button:hover,
+.timetable button:hover {
+  background: var(--soft);
+}
+.mapTip {
+  pointer-events: none;
+  transform: translateX(-50%);
+  font: 650 12px 'Manrope Variable';
+  padding: 7px 11px;
+  border-radius: 8px;
+}
+.layers {
+  top: calc(46% - 135px);
+  right: calc(var(--pad) + 55px);
+  padding: 7px;
+  width: 198px;
+  border-radius: 10px;
+  z-index: 3;
+}
+.layers button {
+  width: 100%;
+  padding: 10px;
+  font-size: 13px;
+  justify-content: space-between;
+  border-radius: 6px;
+}
+.transport {
+  left: calc(50% + var(--side) / 2);
+  transform: translateX(-50%);
+  bottom: 30px;
+  width: min(525px, 100% - var(--side) - 140px);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.playback {
+  width: 37px;
+  height: 37px;
+  background: var(--aqua);
+  color: var(--card);
+  border-radius: 50%;
+  flex: none;
+}
+.playback:hover:not(:disabled) {
+  color: var(--card);
+  filter: brightness(1.12);
+}
+.simTime {
+  line-height: 1.25;
+  flex: none;
+}
+.simTime small {
+  font-size: 10px;
+  display: block;
+  letter-spacing: 1.15px;
+  color: var(--aqua);
+}
+.simTime time {
+  font-size: 17px;
+  white-space: nowrap;
+}
+.simTime span {
+  font-size: 11px;
+  color: var(--muted);
+}
+.transport input[type='range'] {
+  appearance: none;
+  height: 4px;
+  border-radius: 5px;
+  cursor: pointer;
+  min-width: 30px;
+}
+.transport input::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  background: var(--aqua);
+  box-shadow: 0 0 0 3px var(--azure);
+  border-radius: 50%;
+}
+.transport select {
+  width: 71px;
+  flex: none;
+  height: 32px;
+  padding: 0 4px 0 8px;
+  font: 500 12px var(--mono);
+  background: var(--soft);
+}
+.attribution {
+  position: absolute;
+  bottom: 5px;
+  right: 11px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 570;
+}
+.mobileHandle {
+  display: none;
+}
+.finder {
+  max-height: none;
+  bottom: var(--pad);
+  padding: 18px 16px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.finder h2 {
+  font-size: 21px;
+}
+.finder p {
+  margin: 0;
+  font-size: 13px;
+}
+.finder .square {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  flex: none;
+}
+.findtabs {
+  display: flex;
+  border-radius: 9px;
+  padding: 4px;
+  gap: 3px;
+  background: var(--soft);
+}
+.findtabs button {
+  flex: 1;
+  font-size: 12px;
+  padding: 6px 3px;
+  border-radius: 7px;
+  color: var(--muted);
+  gap: 5px;
+}
+.findtabs svg {
+  width: 14px;
+  height: 14px;
+}
+.findtabs button[aria-pressed='true'] {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 5px #03091515;
+}
+.finder input.findq {
+  height: 40px;
+  font-size: 14px;
+  padding: 0 12px;
+}
+.findCount,
+.findCount label {
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.findCount input[type='checkbox'] {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--aqua);
+}
+.findList {
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--railLine) transparent;
+  min-height: 0;
+  flex: 1;
+  overscroll-behavior: contain;
+}
+.trainRow {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  padding: 13px 8px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  text-align: left;
+}
+.trainRow:hover {
+  background: var(--soft);
+}
+.trainRow span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  gap: 6px;
+}
+.trainRow span:first-child {
+  color: var(--ink);
+  font-size: 14px;
+}
+.trainRow small,
+.trainRow time,
+.trainRow i,
+.findFoot {
+  font-size: 11px;
+}
+.trainRow i {
+  font-style: normal;
+  color: var(--green);
+}
+.findFoot,
+.moreTrains {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--muted);
+  padding: 5px 0;
+}
+.moreTrains {
+  font-size: 13px;
+  width: 100%;
+  color: var(--aqua);
+}
+.cityFields {
+  display: flex;
+  align-items: end;
+  gap: 5px;
+}
+.cityFields > button {
+  margin-bottom: 4px;
+}
+.cityPick {
+  min-width: 0;
+  flex: 1;
+}
+.cityPick label {
+  font-size: 12px;
+  color: var(--muted);
+}
+.cityPick input:not([type='range']) {
+  height: 38px;
+  font-size: 13px;
+}
+.cityOptions {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  max-height: 45%;
+  overflow: auto;
+  z-index: 5;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+.cityOptions button {
+  font-size: 13px;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 12px;
+}
+.cityOptions button:hover {
+  background: var(--soft);
+}
+.findDialog {
+  background: transparent;
+  margin: auto;
+  width: min(460px, 94vw);
+  height: min(670px, 90dvh);
+  color: var(--ink);
+}
+.findDialog::backdrop {
+  background: #071421a1;
+  backdrop-filter: blur(4px);
+}
+.findDialog .finder {
+  inset: 0;
+  width: 100%;
+}
+.credit p {
+  line-height: 1.7;
+}
+.credit a {
+  display: inline;
+  color: var(--aqua);
+}
+@media (max-width: 1130px) {
+  .menu a:nth-child(-n + 5) {
+    display: flex;
+  }
+  .menu {
+    right: 0;
+  }
+  .top {
+    width: 94%;
+  }
+  .radar {
+    --pad: 14px;
+    --side: 310px;
+  }
+  .trainTitle h2 {
+    font-size: 18px;
+  }
+  .trainText {
+    padding: 15px;
+  }
+  .mapStats span {
+    padding: 0 10px;
+  }
+  .searchDock kbd {
+    display: none;
+  }
+}
+@media (max-height: 780px) and (min-width: 741px) {
+  .radar {
+    --pad: 15px;
+  }
+  .trainText {
+    padding: 15px 18px;
+  }
+  .panorama {
+    height: clamp(80px, 14vh, 108px);
+  }
+  .endpoints {
+    margin: 13px 0;
+  }
+  .bookDate {
+    margin: 11px 0;
+  }
+  .routeToggle {
+    height: 43px;
+  }
+  .nextStop {
+    padding: 10px 12px;
+  }
+  .transport {
+    bottom: 22px;
+    padding: 9px 15px;
+  }
+}
+@media (max-width: 960px) {
+  .cols.wideLeft {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mapStats span:nth-child(2) {
+    display: none;
+  }
+  .transport {
+    width: calc(100% - var(--side) - 64px);
+    gap: 12px;
+  }
+}
+@media (max-width: 740px) {
+  :root {
+    --bar: 58px;
+  }
+  .top {
+    width: 93%;
+    height: 57px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .top > .flex {
+    gap: 9px;
+  }
+  .live {
+    font-size: 10px;
+  }
+  .menu {
+    top: 50px;
+  }
+  .radar {
+    --pad: 11px;
+    --side: calc(100% - 22px);
+    min-height: 580px;
+  }
+  .searchDock {
+    height: 42px;
+    width: calc(100% - 22px);
+    border-radius: 11px;
+  }
+  .mapStats {
+    top: 58px;
+    left: 10px;
+    right: auto;
+    border: none;
+    background: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    padding: 0;
+    pointer-events: none;
+    text-shadow: 0 1px 4px var(--card);
+  }
+  .mapStats span {
+    font-size: 10px;
+    padding: 0 6px;
+  }
+  .mapStats b {
+    font-size: 11px;
+  }
+  .mapStats svg {
+    width: 13px;
+  }
+  .mapKeys {
+    top: 39%;
+    right: 9px;
+    gap: 7px;
+  }
+  .mapKeys button {
+    height: 33px;
+    width: 33px;
+  }
+  .mapKeys svg {
+    width: 16px;
+  }
+  .layers {
+    top: 100px;
+  }
+  .transport {
+    left: var(--pad);
+    transform: none;
+    bottom: 162px;
+    width: var(--side);
+    gap: 12px;
+    border-radius: 12px;
+    padding: 8px 12px;
+    height: 51px;
+  }
+  .transport select {
+    width: 62px;
+    font-size: 11px;
+  }
+  .playback {
+    width: 30px;
+    height: 30px;
+  }
+  .simTime time {
+    font-size: 14px;
+  }
+  .simTime small {
+    font-size: 9px;
+  }
+  .trainCard {
+    top: auto;
+    bottom: 21px;
+    max-height: calc(100% - 95px);
+  }
+  .trainCard:not(.sheetOpen) {
+    height: 132px;
+  }
+  .trainText {
+    padding: 13px 14px;
+  }
+  .mobileHandle {
+    display: flex;
+    position: absolute;
+    right: 12px;
+    top: 9px;
+    color: var(--muted);
+    z-index: 2;
+    width: 30px;
+    height: 26px;
+  }
+  .trainTitle {
+    padding-right: 28px;
+    cursor: pointer;
+  }
+  .trainTitle h2 {
+    font-size: 17px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+  .trainCard:not(.sheetOpen) :is(.visual, .routeToggle, .timetable, .bookDate, .nextStop) {
+    display: none;
+  }
+  .endpoints {
+    margin: 12px 0;
+  }
+  .endpoints b {
+    font-size: 19px;
+  }
+  .endpoints > div {
+    font-size: 11px;
+  }
+  .trainCard:not(.sheetOpen) .endpoints {
+    display: flex;
+    gap: 6px;
+    margin: 5px 0 10px;
+  }
+  .trainCard:not(.sheetOpen) .endpoints b,
+  .trainCard:not(.sheetOpen) .travel > * {
+    display: none;
+  }
+  .trainCard:not(.sheetOpen) .travel:before {
+    content: '→';
+  }
+  .trainCard:not(.sheetOpen) .endpoints > div {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 12px;
+  }
+  .trainCard:not(.sheetOpen) .reserve {
+    height: 38px;
+  }
+  .sheetOpen .mobileHandle {
+    background: #081626d9;
+    color: white;
+    top: 14px;
+    right: 53px;
+    height: 29px;
+    border-radius: 8px;
+  }
+  .finder {
+    top: 64px;
+    bottom: 14px;
+  }
+  .attribution {
+    font-size: 9px;
+    bottom: 3px;
+  }
+  .scheduleBand {
+    flex-direction: column;
+    align-items: start;
+  }
+  .serviceFields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .field select {
+    font-size: 13px;
+  }
+  .head h1 {
+    font-size: 33px;
+  }
+}
+.daySwitch {
+  flex: none;
+  font-size: 12px;
+  border: 1px solid var(--railLine);
+  padding: 6px 9px;
+  border-radius: 7px;
+}
+.suggest {
+  display: flex;
+  gap: 5px;
+  overflow: auto;
+  scrollbar-width: thin;
+  flex: none;
+  padding-bottom: 4px;
+}
+.suggest button {
+  white-space: nowrap;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 6px 9px;
+  font-size: 11px;
+  background: var(--soft);
+  color: var(--aqua);
+}
+.stationTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+.stationTitle button {
+  color: var(--aqua);
+  font-size: 12px;
+}
+@media (max-width: 740px) {
+  .daySwitch {
+    font-size: 10px;
+    padding: 6px;
+  }
+  .transport {
+    gap: 9px;
+    padding: 7px 10px;
+  }
+}
+@media (max-width: 350px) {
+  .transport {
+    gap: 6px;
+  }
+  .transport select {
+    width: 55px;
+    padding: 0;
+  }
+  .simTime span {
+    display: none;
+  }
+}
+
+.credit pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 11px;
+}
+.credit a {
+  overflow-wrap: anywhere;
+}
+.menu {
+  max-height: calc(100dvh - var(--bar));
+  overflow: auto;
+}
+.panorama {
+  background: #26485c;
+}
+@media (min-width: 741px) and (max-width: 930px) {
+  .transport {
+    width: calc(100% - var(--side) - 42px);
+    padding: 10px;
+    gap: 9px;
+  }
+  .transport select {
+    width: 64px;
+  }
+  .daySwitch {
+    font-size: 11px;
+    padding: 5px;
+  }
+}
+@media (max-width: 500px) {
+  .scheduleBand {
+    gap: 4px;
+  }
+  .serviceFields .field {
+    margin: 5px 0;
+  }
+  .head {
+    padding: 22px 0 14px;
+  }
+  .trainCard .trainTitle {
+    gap: 4px;
+  }
+}
+/* Vector basemap. Keep text in the browser's native SVG font pipeline. */
+.radar {
+  --ocean: #c6e4ee;
+  --atlas-land: #edf2ef;
+  --atlas-grid: #33646822;
+  --shore: #95b4bd;
+  --border-map: #cedbd8;
+  --branch: #9ebbbb;
+  --trunk: #6f999e;
+  --atlas-shadow: #f6fbff;
+  --map-ink: #102d40;
+  --map-secondary: #34526a;
+  --map-context: #597484;
+  --quiet-dot: #50788c;
+  --route: #d4770b;
+  --route-ink: #8c4200;
+  --selected-fill: #ffb64b;
+  --train-outline: #f5fcff;
+  --train-window: #f3feff;
+  --ordinary: #008971;
+  --express: #2561bc;
+  background: var(--ocean);
+}
+[data-theme='dark'] .radar {
+  --ocean: #081625;
+  --atlas-land: #142839;
+  --atlas-grid: #85c6ee1a;
+  --shore: #315266;
+  --border-map: #263e4f;
+  --branch: #2f5469;
+  --trunk: #508099;
+  --atlas-shadow: #0b1b2a;
+  --map-ink: #f4f9ff;
+  --map-secondary: #c3d5e5;
+  --map-context: #628298;
+  --quiet-dot: #8eb1c7;
+  --route: #ffbc55;
+  --route-ink: #ffe0a7;
+  --selected-fill: #ffbe55;
+  --train-window: #082d34;
+  --train-outline: #081a2b;
+  --ordinary: #50e2c2;
+  --express: #89b6ff;
+}
+.railMap {
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior: contain;
+  display: block;
+}
+.railMap:active {
+  cursor: grabbing;
+}
+.railMap [data-station],
+.railMap [data-train] {
+  cursor: pointer;
+}
+.railMap text {
+  font-family: 'Manrope Variable', sans-serif;
+  text-rendering: geometricPrecision;
+}
+.railMap .sea {
+  font:
+    italic 13px Georgia,
+    serif;
+  letter-spacing: 3px;
+  fill: var(--map-context);
+}
+.railMap .terrain {
+  font-size: 10px;
+  fill: var(--map-context);
+  font-weight: 670;
+  letter-spacing: 3px;
+}
+.railMap .placeName {
+  paint-order: stroke fill;
+  stroke: var(--atlas-shadow);
+  stroke-linejoin: round;
+  stroke-width: 3.3;
+  fill: var(--map-secondary);
+  letter-spacing: -0.14px;
+}
+.railMap .cityName {
+  fill: var(--map-ink);
+  stroke-width: 3.6;
+}
+.railMap .chosenPlace {
+  fill: var(--route-ink);
+  stroke-width: 3.8;
+}
+.railMap .stations g:hover text {
+  fill: var(--aqua);
+}
+.localTrain {
+  color: var(--ordinary);
+}
+.rapid {
+  color: var(--express);
+}
+.railMap [data-train]:hover {
+  color: var(--selected-fill);
+}
+.mapTip {
+  pointer-events: none;
+  transform: none;
+  padding: 10px 12px;
+  border-radius: 10px;
+  z-index: 4;
+  font-size: 12px;
+  line-height: 1.3;
+}
+.mapTip div {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.mapTip b,
+.mapTip svg {
+  color: var(--aqua);
+  flex: none;
+}
+.mapTip b {
+  font: 500 11px var(--mono);
+}
+.mapTip span,
+.mapTip strong {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mapTip strong {
+  font-weight: 750;
+}
+.mapTip span {
+  font-size: 11px;
+  margin-top: 5px;
+  color: var(--muted);
+  display: block;
+}
+.scaleBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: absolute;
+  bottom: 16px;
+  left: var(--pad);
+  font: 500 11px var(--mono);
+  color: var(--muted);
+  pointer-events: none;
+  text-shadow: 0 1px 3px var(--atlas-shadow);
+}
+.scaleBar span {
+  display: block;
+  height: 6px;
+  border: 1.5px solid currentColor;
+  border-top: none;
+}
+.wideMap {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  z-index: 15;
+  min-height: 0;
+}
+.wideMap :is(.transport, .mapStats, .trainCard, .searchDock, .finder) {
+  display: none;
+}
+.wideMap .mapKeys {
+  top: 50%;
+}
+@media (max-width: 740px) {
+  .mapKeys {
+    top: 40%;
+    gap: 5px;
+  }
+  .mapKeys button {
+    height: 31px;
+    width: 33px;
+  }
+  .scaleBar {
+    display: none;
+  }
+  .wideMap .scaleBar {
+    display: flex;
+    bottom: 25px;
+  }
+  .railMap .sea {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+}
+@media (max-height: 630px) and (max-width: 740px) {
+  .mapKeys {
+    top: 36%;
+  }
+  .mapKeys button {
+    height: 28px;
+  }
+  .mapKeys > div {
+    border-radius: 8px;
+  }
+}
+@media (max-height: 380px) {
+  .wideMap .mapKeys {
+    display: grid;
+    grid-template-columns: auto auto;
+  }
+}

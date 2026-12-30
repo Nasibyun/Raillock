@@ -1,0 +1,126 @@
+import { test, expect } from '@playwright/test'
+test('route and booking lifecycle', async ({ page }) => {
+  await page.goto('/#/guide')
+  await page.getByRole('button', { name: /Panipat/ }).click()
+  await page.getByText('No overlap').click()
+  await expect(page.getByText(/third passenger/)).toBeVisible()
+  await page.getByRole('link', { name: 'Book seats' }).first().click()
+  await page.locator('.seatGrid button:not(.CONFIRMED):not(.HELD):not(.PAYMENT_PENDING)').first().click()
+  await page.getByRole('button', { name: 'Hold seat' }).click()
+  await expect(page.locator('.ticket em')).toHaveText('HELD')
+  await page.getByText('Simulate payment', { exact: true }).click()
+  await expect(page.locator('.ticket em')).toHaveText('CONFIRMED')
+  await page.getByText('Cancel and refund').click()
+  await expect(page.locator('.ticket em')).toHaveText('REFUNDED')
+})
+test('operator simulation, race, export and faults', async ({ page }) => {
+  await page.goto('/#/simulation')
+  await page.getByLabel('Scenario').selectOption('last')
+  await page.getByRole('button', { name: 'Start simulation' }).click()
+  await expect(page.getByText(/Run .*complete/).first()).toBeVisible({ timeout: 20000 })
+  const file = page.waitForEvent('download')
+  await page.getByText('JSON', { exact: true }).click()
+  expect((await file).suggestedFilename()).toContain('.json')
+  await page.getByRole('button', { name: 'Run experiment' }).click()
+  await expect(page.getByText(/Winner #/)).toBeVisible({ timeout: 20000 })
+  await page.getByText('More', { exact: true }).click()
+  await page.getByRole('link', { name: 'Failure lab' }).click()
+  await page.getByText('Run recovery test').click()
+  await expect(page.getByText('Persisted transitions')).toBeVisible()
+  await page.goto('/#/benchmarks')
+  await page.locator('table button').first().click()
+  await expect(page.getByText('CSV', { exact: true })).toBeVisible()
+})
+test('responsive pages and alternate theme', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  for (const slug of [
+    '',
+    'inventory',
+    'control',
+    'architecture',
+    'failure',
+    'simulation',
+    'booking',
+    'benchmarks',
+  ]) {
+    await page.goto('/#/' + slug)
+    await page.waitForTimeout(600)
+    await expect(page.locator('h1')).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), slug).toBeLessThanOrEqual(390)
+  }
+  await page.getByLabel('Switch theme').click()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
+  await page.getByLabel('Navigation').click()
+  await page.getByText('Train radar', { exact: true }).last().click()
+  await expect(page.locator('.trainTitle h2')).toBeVisible()
+})
+test('clear offline status', async ({ page }) => {
+  await page.route('**/api/v1/readiness', (r) => r.abort())
+  await page.goto('/')
+  await expect(page.getByText('Offline')).toBeVisible()
+})
+test('timetable, day playback, station board and a planned segment', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.locator('.typeBadge')).toContainText('12952')
+  await page.locator('.playback').click()
+  await page.locator('.routeToggle').click()
+  await page.locator('.timetable button').last().click()
+  await expect(page.locator('.status')).toHaveText('Arrived')
+  await page.getByLabel('Save train', { exact: true }).click()
+  await page.getByLabel('Saved trains', { exact: true }).click()
+  await expect(page.locator('.trainRow')).toHaveCount(1)
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
+  await page.getByLabel('Search network').fill('Panipat')
+  await page.locator('.suggest button').first().click()
+  await expect(page.locator('.stationTitle')).toContainText('PNP')
+  await page.getByText('Plan from here', { exact: false }).click()
+  const field = page.locator('.cityPick input').last()
+  await field.focus()
+  await field.fill('KKDE')
+  await field.press('Enter')
+  await expect(page.locator('.finder p').first()).toContainText('direct services')
+  await page.locator('.trainRow').first().click()
+  await page.locator('.reserve').click()
+  await expect(page.locator('.scheduleBand')).toContainText('Panipat')
+  await expect(page.locator('.scheduleBand')).toContainText('Kurukshetra')
+  await page.locator('.picker').click()
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
+  await page.getByLabel('Search network').fill('12626')
+  await page.locator('.trainRow').first().click()
+  await expect(page.locator('.picker')).toContainText('12626')
+  await page.getByRole('link', { name: 'Inventory', exact: true }).first().click()
+  await expect(page.locator('.matrix button').first().locator('span')).not.toHaveCount(6)
+  await expect(page.locator('.matrix button').first()).toBeVisible()
+})
+test('vector map, zoom gestures, full view and direct station and train selection', async ({ page }) => {
+  await page.setViewportSize({ width: 1920, height: 879 })
+  await page.goto('/')
+  await page.locator('.playback').click()
+  const map = page.locator('svg.railMap')
+  await expect(map).toBeVisible()
+  await expect(map.locator('.placeName').first()).toBeVisible()
+  const start = Number(await map.getAttribute('data-zoom'))
+  const c = await page.context().newCDPSession(page)
+  await c.send('Input.synthesizePinchGesture', {
+    x: 1232,
+    y: 417,
+    scaleFactor: 4,
+    relativeSpeed: 2800,
+    gestureSourceType: 'mouse',
+  })
+  await expect.poll(async () => Number(await map.getAttribute('data-zoom'))).toBeGreaterThan(start * 2.5)
+  expect(await page.evaluate(() => visualViewport!.scale)).toBeCloseTo(1)
+  await page.getByLabel('Expand map').click()
+  await expect(page.locator('.trainCard')).toBeHidden()
+  await page.keyboard.press('Escape')
+  await expect(page.locator('.trainCard')).toBeVisible()
+  await page.getByLabel('All India').click()
+  await page.locator('[data-station="NDLS"] text').click()
+  await expect(page.locator('.stationTitle')).toContainText('NDLS')
+  await page.keyboard.press('Escape')
+  const marker = map.locator('.localTrain').first()
+  await marker.hover()
+  const id = await page.locator('.mapTip b').innerText()
+  await marker.click()
+  await expect(page.locator('.typeBadge')).toContainText(id)
+})

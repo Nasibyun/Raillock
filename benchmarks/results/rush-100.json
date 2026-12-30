@@ -1,0 +1,891 @@
+{
+  "config": {
+    "algo": "first",
+    "attempts": 100,
+    "cancel": 0,
+    "coaches": 4,
+    "distribution": "full",
+    "lock": "pessimistic",
+    "rate": 0,
+    "scenario": "rush",
+    "seats": 100,
+    "seed": 2027,
+    "success": 100,
+    "trains": 1,
+    "ttl": 120,
+    "workers": 10
+  },
+  "created": "2026-12-30T14:43:32.282717+00:00",
+  "heartbeat": "2026-12-30T14:43:35.251102+00:00",
+  "id": 51,
+  "report": {
+    "active": 100,
+    "bookingsPerSec": 34.33951820026211,
+    "capacity": 600,
+    "checks": [
+      {
+        "holds": 0,
+        "missing": 0,
+        "orphans": 0,
+        "overlaps": 0,
+        "payments": 0,
+        "transitions": 0,
+        "unfinished": 0,
+        "unreleased": 0,
+        "waitlist": 0,
+        "wrongSpan": 0
+      }
+    ],
+    "completed": 100,
+    "conflicts": 0,
+    "connections": 1,
+    "cpuPercent": 18.523594605176378,
+    "duplicates": 0,
+    "environment": {
+      "build": "Release",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "kernel": "Linux 6.18.64",
+      "logicalCpus": 9,
+      "pool": 16,
+      "postgres": "17.12 (Debian 17.12-0+deb13u1)",
+      "sharedBuffers": "128MB",
+      "warmupSeconds": 0
+    },
+    "errors": 0,
+    "exhausted": 0,
+    "expired": 0,
+    "failed": 0,
+    "fragmentation": 0,
+    "lockQueryMs": 24273.857388999997,
+    "p50": 182.870047,
+    "p95": 1072.048952,
+    "p99": 1127.916695,
+    "peakRssKiB": 11780,
+    "pending": 0,
+    "promoted": 0,
+    "refunded": 0,
+    "rejected": 0,
+    "retries": 0,
+    "rps": 34.33951820026211,
+    "seconds": 2.912096769,
+    "series": [
+      {
+        "accepted": 0,
+        "completed": 0,
+        "t": 0.015300957
+      },
+      {
+        "accepted": 3,
+        "completed": 3,
+        "t": 0.137938947
+      },
+      {
+        "accepted": 5,
+        "completed": 5,
+        "t": 0.25458811800000003
+      },
+      {
+        "accepted": 6,
+        "completed": 6,
+        "t": 0.407975238
+      },
+      {
+        "accepted": 7,
+        "completed": 7,
+        "t": 0.952996892
+      },
+      {
+        "accepted": 14,
+        "completed": 14,
+        "t": 1.2182755589999998
+      },
+      {
+        "accepted": 22,
+        "completed": 22,
+        "t": 1.3242453140000001
+      },
+      {
+        "accepted": 31,
+        "completed": 31,
+        "t": 1.437487161
+      },
+      {
+        "accepted": 38,
+        "completed": 38,
+        "t": 1.562182217
+      },
+      {
+        "accepted": 47,
+        "completed": 47,
+        "t": 1.672780837
+      },
+      {
+        "accepted": 55,
+        "completed": 55,
+        "t": 1.781951584
+      },
+      {
+        "accepted": 61,
+        "completed": 61,
+        "t": 1.9129446330000002
+      },
+      {
+        "accepted": 66,
+        "completed": 66,
+        "t": 2.030306811
+      },
+      {
+        "accepted": 70,
+        "completed": 70,
+        "t": 2.153737254
+      },
+      {
+        "accepted": 74,
+        "completed": 74,
+        "t": 2.289023127
+      },
+      {
+        "accepted": 79,
+        "completed": 79,
+        "t": 2.398742419
+      },
+      {
+        "accepted": 86,
+        "completed": 86,
+        "t": 2.539010193
+      },
+      {
+        "accepted": 91,
+        "completed": 91,
+        "t": 2.655028913
+      },
+      {
+        "accepted": 99,
+        "completed": 99,
+        "t": 2.7901288610000003
+      },
+      {
+        "accepted": 100,
+        "completed": 100,
+        "t": 2.912096769
+      }
+    ],
+    "submitted": 100,
+    "successful": 100,
+    "timeline": [
+      {
+        "at": 54.195686,
+        "id": 1499,
+        "ms": 50.790549,
+        "request": 3,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 94.712045,
+        "id": 1500,
+        "ms": 90.168861,
+        "request": 4,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 121.322815,
+        "id": 1501,
+        "ms": 121.159848,
+        "request": 1,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 156.710878,
+        "id": 1502,
+        "ms": 154.770363,
+        "request": 2,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 240.659698,
+        "id": 1503,
+        "ms": 225.471924,
+        "request": 7,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 310.935936,
+        "id": 1504,
+        "ms": 300.409809,
+        "request": 5,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 837.430527,
+        "id": 1505,
+        "ms": 820.922053,
+        "request": 8,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 998.538048,
+        "id": 1506,
+        "ms": 981.193504,
+        "request": 10,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1140.478638,
+        "id": 1507,
+        "ms": 1127.916695,
+        "request": 6,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1165.229461,
+        "id": 1508,
+        "ms": 1148.568476,
+        "request": 9,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1176.948505,
+        "id": 1509,
+        "ms": 1122.732649,
+        "request": 11,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1187.478017,
+        "id": 1510,
+        "ms": 1090.187495,
+        "request": 12,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1195.019569,
+        "id": 1511,
+        "ms": 1073.658548,
+        "request": 13,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1206.229095,
+        "id": 1512,
+        "ms": 11.188646,
+        "request": 23,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1228.782834,
+        "id": 1513,
+        "ms": 1072.048952,
+        "request": 14,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1248.389449,
+        "id": 1514,
+        "ms": 1007.709161,
+        "request": 15,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1262.058463,
+        "id": 1515,
+        "ms": 951.102928,
+        "request": 16,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1270.928927,
+        "id": 1516,
+        "ms": 8.826268,
+        "request": 27,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1282.838983,
+        "id": 1517,
+        "ms": 445.333226,
+        "request": 17,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1295.140873,
+        "id": 1518,
+        "ms": 296.574633,
+        "request": 18,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1308.089778,
+        "id": 1519,
+        "ms": 167.44877,
+        "request": 19,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1320.359716,
+        "id": 1520,
+        "ms": 155.108773,
+        "request": 20,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1332.373245,
+        "id": 1521,
+        "ms": 155.407295,
+        "request": 21,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1348.825784,
+        "id": 1522,
+        "ms": 161.327577,
+        "request": 22,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1357.214461,
+        "id": 1523,
+        "ms": 150.964404,
+        "request": 24,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1369.423554,
+        "id": 1524,
+        "ms": 140.617525,
+        "request": 25,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1378.214475,
+        "id": 1525,
+        "ms": 129.802713,
+        "request": 26,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1386.240586,
+        "id": 1526,
+        "ms": 115.287574,
+        "request": 28,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1395.641748,
+        "id": 1527,
+        "ms": 112.780402,
+        "request": 29,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1407.797447,
+        "id": 1528,
+        "ms": 112.628083,
+        "request": 30,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1430.551356,
+        "id": 1529,
+        "ms": 121.666974,
+        "request": 31,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1448.439329,
+        "id": 1530,
+        "ms": 128.055707,
+        "request": 32,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1459.533831,
+        "id": 1531,
+        "ms": 127.138022,
+        "request": 33,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1471.957626,
+        "id": 1532,
+        "ms": 123.112543,
+        "request": 34,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1485.200695,
+        "id": 1533,
+        "ms": 127.964803,
+        "request": 35,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1530.976563,
+        "id": 1534,
+        "ms": 161.529656,
+        "request": 36,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1541.07163,
+        "id": 1535,
+        "ms": 162.836245,
+        "request": 37,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1557.304119,
+        "id": 1536,
+        "ms": 171.043092,
+        "request": 38,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1573.010932,
+        "id": 1537,
+        "ms": 177.349325,
+        "request": 39,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1586.99436,
+        "id": 1538,
+        "ms": 179.130545,
+        "request": 40,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1600.010259,
+        "id": 1539,
+        "ms": 169.41593,
+        "request": 41,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1609.211495,
+        "id": 1540,
+        "ms": 160.748883,
+        "request": 42,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1619.165758,
+        "id": 1541,
+        "ms": 159.605328,
+        "request": 43,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1636.268753,
+        "id": 1542,
+        "ms": 164.288043,
+        "request": 44,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1646.91979,
+        "id": 1543,
+        "ms": 161.696542,
+        "request": 45,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1656.657585,
+        "id": 1544,
+        "ms": 125.645659,
+        "request": 46,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1667.01594,
+        "id": 1545,
+        "ms": 125.915206,
+        "request": 47,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1685.489778,
+        "id": 1546,
+        "ms": 128.162946,
+        "request": 48,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1694.313137,
+        "id": 1547,
+        "ms": 121.282486,
+        "request": 49,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1707.249068,
+        "id": 1548,
+        "ms": 120.109093,
+        "request": 50,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1721.039566,
+        "id": 1549,
+        "ms": 121.00435,
+        "request": 51,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1742.920711,
+        "id": 1550,
+        "ms": 21.858311,
+        "request": 61,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1757.052923,
+        "id": 1551,
+        "ms": 147.818454,
+        "request": 52,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1768.89884,
+        "id": 1552,
+        "ms": 149.707984,
+        "request": 53,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1776.093248,
+        "id": 1553,
+        "ms": 139.801982,
+        "request": 54,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1808.325072,
+        "id": 1554,
+        "ms": 160.921026,
+        "request": 55,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1828.373481,
+        "id": 1555,
+        "ms": 171.692532,
+        "request": 56,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1848.474767,
+        "id": 1556,
+        "ms": 181.131224,
+        "request": 57,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1868.385453,
+        "id": 1557,
+        "ms": 182.870047,
+        "request": 58,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1880.043096,
+        "id": 1558,
+        "ms": 185.706585,
+        "request": 59,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1892.708893,
+        "id": 1559,
+        "ms": 185.433877,
+        "request": 60,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1921.771512,
+        "id": 1560,
+        "ms": 178.825054,
+        "request": 62,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1956.642764,
+        "id": 1561,
+        "ms": 199.565114,
+        "request": 63,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 1978.509552,
+        "id": 1562,
+        "ms": 209.584212,
+        "request": 64,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2002.930757,
+        "id": 1563,
+        "ms": 226.813754,
+        "request": 65,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2028.165824,
+        "id": 1564,
+        "ms": 219.81192,
+        "request": 66,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2056.050519,
+        "id": 1565,
+        "ms": 227.647786,
+        "request": 67,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2071.190279,
+        "id": 1566,
+        "ms": 222.694562,
+        "request": 68,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2089.01218,
+        "id": 1567,
+        "ms": 220.602312,
+        "request": 69,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2109.311875,
+        "id": 1568,
+        "ms": 20.274648,
+        "request": 79,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2159.647681,
+        "id": 1569,
+        "ms": 50.307424,
+        "request": 80,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2223.624293,
+        "id": 1570,
+        "ms": 63.953929,
+        "request": 81,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2249.275916,
+        "id": 1571,
+        "ms": 369.201995,
+        "request": 70,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2272.788365,
+        "id": 1572,
+        "ms": 380.053223,
+        "request": 71,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2291.730445,
+        "id": 1573,
+        "ms": 369.938583,
+        "request": 72,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2322.672248,
+        "id": 1574,
+        "ms": 366.000892,
+        "request": 73,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2343.4882,
+        "id": 1575,
+        "ms": 364.949055,
+        "request": 74,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2369.479529,
+        "id": 1576,
+        "ms": 366.521262,
+        "request": 75,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2392.140631,
+        "id": 1577,
+        "ms": 363.947135,
+        "request": 76,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2409.992781,
+        "id": 1578,
+        "ms": 353.911848,
+        "request": 77,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2429.817284,
+        "id": 1579,
+        "ms": 19.793206,
+        "request": 90,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2444.404408,
+        "id": 1580,
+        "ms": 373.189372,
+        "request": 78,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2458.595619,
+        "id": 1581,
+        "ms": 234.941441,
+        "request": 82,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2478.268121,
+        "id": 1582,
+        "ms": 228.897535,
+        "request": 83,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2502.442137,
+        "id": 1583,
+        "ms": 229.623387,
+        "request": 84,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2518.611908,
+        "id": 1584,
+        "ms": 226.855014,
+        "request": 85,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2548.734067,
+        "id": 1585,
+        "ms": 226.038495,
+        "request": 86,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2568.320663,
+        "id": 1586,
+        "ms": 219.712643,
+        "request": 87,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2594.265684,
+        "id": 1587,
+        "ms": 222.9817,
+        "request": 88,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2621.71469,
+        "id": 1588,
+        "ms": 229.550595,
+        "request": 89,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2644.84875,
+        "id": 1589,
+        "ms": 215.007221,
+        "request": 91,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2668.538996,
+        "id": 1590,
+        "ms": 224.110572,
+        "request": 92,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2693.343642,
+        "id": 1591,
+        "ms": 234.723798,
+        "request": 93,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2704.980205,
+        "id": 1592,
+        "ms": 226.685674,
+        "request": 94,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2716.897082,
+        "id": 1593,
+        "ms": 214.428406,
+        "request": 95,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2727.501871,
+        "id": 1594,
+        "ms": 208.865326,
+        "request": 96,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2735.339629,
+        "id": 1595,
+        "ms": 186.564201,
+        "request": 97,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2757.417419,
+        "id": 1596,
+        "ms": 188.59904,
+        "request": 98,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2785.257798,
+        "id": 1597,
+        "ms": 190.966917,
+        "request": 99,
+        "state": "CONFIRMED"
+      },
+      {
+        "at": 2807.374476,
+        "id": 1598,
+        "ms": 185.620528,
+        "request": 100,
+        "state": "CONFIRMED"
+      }
+    ],
+    "transactionMs": 27124.842993,
+    "used": 600,
+    "utilisation": 100.0,
+    "violations": 0,
+    "waitlisted": 0,
+    "winner": {
+      "at": 54.195686,
+      "id": 1499,
+      "ms": 50.790549,
+      "request": 3,
+      "state": "CONFIRMED"
+    }
+  },
+  "status": "complete"
+}

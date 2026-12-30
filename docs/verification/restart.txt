@@ -1,0 +1,5 @@
+{"worker":"lifecycle","state":"retry"}
+{"worker":"simulation","error":true,"id":0}
+{"worker":"simulation","error":true,"id":0}
+PASS: pending payment settled after process restart
+PASS: database outage, liveness, reconnect and durable confirmation

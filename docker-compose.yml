@@ -1,0 +1,80 @@
+name: raillock-radar
+services:
+  credentials:
+    image: alpine:3.22
+    volumes: [credentials:/private]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        if [ ! -s /private/postgres ]; then
+          head -c 36 /dev/urandom | base64 > /private/postgres
+        fi
+        chmod 444 /private/postgres
+  db:
+    image: postgres:17-trixie
+    environment:
+      POSTGRES_USER: rail
+      POSTGRES_DB: rail
+      POSTGRES_PASSWORD_FILE: /private/postgres
+    volumes:
+      - credentials:/private:ro
+      - records:/var/lib/postgresql/data
+      - ./database/migrations/001_core.sql:/docker-entrypoint-initdb.d/01-core.sql:ro
+      - ./database/seeds/001_demo.sql:/docker-entrypoint-initdb.d/02-demo.sql:ro
+    depends_on:
+      credentials:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U rail -d rail"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: "host=db port=5432 dbname=rail user=rail connect_timeout=3"
+      PASSWORD_FILE: /private/postgres
+      RAIL_LOCAL: "${RAIL_LOCAL:-true}"
+      RAIL_SIMULATIONS: "${RAIL_SIMULATIONS:-on}"
+      RAIL_CACHE: "${RAIL_CACHE:-none}"
+      CACHE_HOST: "${CACHE_HOST:-redis}"
+      CACHE_PORT: "${CACHE_PORT:-6379}"
+    volumes: [credentials:/private:ro]
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/api/v1/readiness"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:3000:80"]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 4s
+      retries: 10
+  redis:
+    profiles: [cache]
+    image: redis:8.0-alpine
+    command: ["redis-server","--maxmemory","32mb","--maxmemory-policy","allkeys-lru","--appendonly","no","--save",""]
+  load:
+    profiles: [load]
+    image: grafana/k6:1.2.3
+    environment:
+      RAIL_COMPOSE: "1"
+      K6_NO_USAGE_REPORT: "true"
+    volumes: ["./benchmarks/k6:/work:ro"]
+    command: ["run","/work/hold.js"]
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  credentials:
+  records:

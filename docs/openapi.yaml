@@ -1,0 +1,877 @@
+openapi: 3.1.0
+info:
+  title: RailLock
+  version: 2.0.0
+  description: Synthetic inventory. Exchange an empty JSON object for a guest token.
+    Admin mutations require a trusted local instance or X-Operator on the restricted
+    API.
+servers:
+- url: /api/v1
+components:
+  securitySchemes:
+    guest:
+      type: http
+      scheme: bearer
+    operator:
+      type: apiKey
+      in: header
+      name: X-Operator
+  schemas:
+    Session:
+      type: object
+      properties:
+        token:
+          type: string
+    Hold:
+      type: object
+      properties:
+        run:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+        a:
+          type: integer
+          minimum: 0
+          maximum: 116
+        b:
+          type: integer
+          minimum: 1
+          maximum: 117
+        qty:
+          type: integer
+          minimum: 1
+          maximum: 6
+        seat:
+          type: integer
+          minimum: 0
+          maximum: 200
+        pref:
+          type: string
+          enum:
+          - Any
+          - Window
+          - Aisle
+          - Upper
+          - Lower
+        algo:
+          type: string
+          enum:
+          - first
+          - best
+          - fragment
+        alias:
+          type: string
+          maxLength: 40
+        wait:
+          type: boolean
+      required:
+      - run
+    Payment:
+      type: object
+      properties:
+        booking:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+        mode:
+          type: string
+          enum:
+          - success
+          - fail
+          - duplicate
+          - lost
+          - timeout
+          - delayed
+          - late
+      required:
+      - booking
+    Ticket:
+      type: object
+      properties:
+        id:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+        status:
+          type: string
+          enum:
+          - HELD
+          - CONFIRMED
+          - WAITLISTED
+          - REJECTED
+          - CANCELLED
+          - REFUNDED
+          - PAYMENT_PENDING
+          - FAILED
+          - EXPIRED
+        ref:
+          type: string
+        run:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+        seats:
+          type: array
+          items:
+            type: integer
+            minimum: 1
+            maximum: 2147483647
+        remaining:
+          type:
+          - integer
+          - 'null'
+        position:
+          type:
+          - integer
+          - 'null'
+      required:
+      - status
+    Config:
+      type: object
+      properties:
+        scenario:
+          type: string
+          enum:
+          - normal
+          - morning
+          - rush
+          - last
+          - cancel
+          - delay
+          - duplicate
+          - wait
+          - fragment
+        attempts:
+          type: integer
+          minimum: 1
+          maximum: 10000
+        seats:
+          type: integer
+          minimum: 1
+          maximum: 200
+        workers:
+          type: integer
+          minimum: 1
+          maximum: 12
+        trains:
+          type: integer
+          minimum: 1
+          maximum: 48
+        coaches:
+          type: integer
+          minimum: 1
+          maximum: 5
+        ttl:
+          type: integer
+          minimum: 1
+          maximum: 120
+        rate:
+          type: integer
+          minimum: 0
+          maximum: 10000
+        success:
+          type: integer
+          minimum: 0
+          maximum: 100
+        cancel:
+          type: integer
+          minimum: 0
+          maximum: 100
+        seed:
+          type: integer
+          minimum: 0
+          maximum: 1000000000
+        distribution:
+          type: string
+          enum:
+          - full
+          - mixed
+          - short
+        algo:
+          type: string
+          enum:
+          - first
+          - best
+          - fragment
+        lock:
+          type: string
+          enum:
+          - pessimistic
+          - optimistic
+          - exclusion
+    Failure:
+      type: object
+      properties:
+        mode:
+          type: string
+          enum:
+          - rollback
+          - duplicate
+          - timeout
+          - delayed
+          - outbox
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+        requestId:
+          type: string
+paths:
+  /calendar:
+    get:
+      summary: Refresh the 14-day IST window and return the first day
+      responses:
+        '200':
+          description: ISO date in the start field
+  /trains/{day}:
+    get:
+      summary: Services on a specified origin day offset
+      parameters:
+        - in: path
+          name: day
+          required: true
+          schema: {type: integer, minimum: 0, maximum: 13}
+      responses:
+        '200':
+          description: Dated services and public train numbers
+  /runs/{id}/stops:
+    get:
+      summary: Ordered station codes and indices for one run
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {type: integer, minimum: 1}
+      responses:
+        '200':
+          description: Station list in travel order
+  /sessions:
+    post:
+      summary: Create a synthetic guest
+      parameters: []
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Session'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /stations:
+    get:
+      summary: Read stations
+      parameters: []
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /trains:
+    get:
+      summary: Read trains
+      parameters: []
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /health:
+    get:
+      summary: Read health
+      parameters: []
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /readiness:
+    get:
+      summary: Read readiness
+      parameters: []
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /metrics/summary:
+    get:
+      summary: Read metrics/summary
+      parameters: []
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /runs/{id}/inventory:
+    get:
+      summary: Read runs/{id}/inventory
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /runs/{id}/availability:
+    get:
+      summary: Read runs/{id}/availability
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /runs/{id}/coaches:
+    get:
+      summary: Read runs/{id}/coaches
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /holds:
+    post:
+      summary: Try an atomic hold
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          minLength: 8
+          maxLength: 100
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Hold'
+  /bookings:
+    post:
+      summary: Try an atomic hold
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          minLength: 8
+          maxLength: 100
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Hold'
+    get:
+      summary: Latest 24 guest bookings
+      parameters: []
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /holds/{id}:
+    get:
+      summary: Read booking by booking ID
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /bookings/{id}:
+    get:
+      summary: Read booking by booking ID
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /waitlist/{id}:
+    get:
+      summary: Read booking by booking ID
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /payments/simulate:
+    post:
+      summary: Simulate payment
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          minLength: 8
+          maxLength: 100
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '202':
+          description: Simulated uncertain result. Read the booking again.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Payment'
+  /bookings/{id}/cancel:
+    post:
+      summary: Cancel or refund
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          minLength: 8
+          maxLength: 100
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /simulations:
+    post:
+      summary: Start an isolated workload
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          minLength: 8
+          maxLength: 100
+      security:
+      - guest: []
+        operator: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Config'
+    get:
+      summary: Latest 30 experiments for guest
+      parameters: []
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /simulations/{id}:
+    get:
+      summary: Read snapshot and timeline
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /simulations/{id}/report:
+    get:
+      summary: Read snapshot and timeline
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      security:
+      - guest: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /simulations/{id}/stop:
+    post:
+      summary: Stop scheduling attempts
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 2147483647
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          minLength: 8
+          maxLength: 100
+      security:
+      - guest: []
+        operator: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /failures:
+    post:
+      summary: Local recovery experiment
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          minLength: 8
+          maxLength: 100
+      security:
+      - guest: []
+        operator: []
+      responses:
+        '200':
+          description: Completed. A capacity rejection returns status REJECTED.
+          content:
+            application/json:
+              schema:
+                type: object
+        default:
+          description: Invalid input, unavailable operation, contention or service
+            error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Failure'

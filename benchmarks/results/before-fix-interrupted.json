@@ -1,0 +1,2640 @@
+{
+    "id": 30,
+    "config": {
+        "ttl": 120,
+        "algo": "first",
+        "lock": "exclusion",
+        "rate": 0,
+        "seed": 2027,
+        "seats": 1,
+        "cancel": 0,
+        "trains": 1,
+        "coaches": 1,
+        "success": 100,
+        "workers": 8,
+        "attempts": 100,
+        "scenario": "last",
+        "distribution": "full"
+    },
+    "report": {
+        "p50": 10578.132717,
+        "p95": 19071.453601000001,
+        "p99": 22291.910205,
+        "rps": 0.68603729349861819,
+        "used": 6,
+        "active": 1,
+        "checks": [
+            {
+                "holds": 0,
+                "missing": 0,
+                "orphans": 0,
+                "overlaps": 0,
+                "payments": 0,
+                "waitlist": 0,
+                "wrongSpan": 0,
+                "unfinished": 0,
+                "unreleased": 0,
+                "transitions": 0
+            }
+        ],
+        "errors": 17,
+        "failed": 0,
+        "series": [
+            {
+                "t": 0.0017442059999999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 0.172827223,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 0.32922230499999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 0.48721402899999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 0.66777738899999994,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 0.80632655799999997,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 0.97609150300000003,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 1.1160031879999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 1.260012766,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 1.4399008,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 1.64482266,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 2.0605292739999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 2.2068260190000002,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 2.4111618099999998,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 2.5787320380000001,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 2.7347003540000001,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 2.9076344650000001,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 3.0366895029999998,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 3.2150743670000002,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 3.3933614560000001,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 3.5328299329999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 3.707861421,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 3.8236519309999997,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 3.9432684629999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 4.1030172409999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 4.2554393160000004,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 4.4088686639999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 4.6896222399999994,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.0073133180000005,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.142929294,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.2913046240000003,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.4030738039999999,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.5376299920000003,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.7349922790000001,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.8671317380000003,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 5.9939832589999993,
+                "accepted": 0,
+                "completed": 0
+            },
+            {
+                "t": 6.1294867160000006,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 6.2714111150000003,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 6.3885061280000004,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 6.539989898,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 6.6722583719999999,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 6.7954195989999997,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 6.9363213269999999,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 7.0866325200000002,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 7.2127651400000001,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 7.3174275580000003,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 7.4410143829999997,
+                "accepted": 0,
+                "completed": 1
+            },
+            {
+                "t": 7.6498710700000006,
+                "accepted": 0,
+                "completed": 3
+            },
+            {
+                "t": 7.8091486640000003,
+                "accepted": 0,
+                "completed": 3
+            },
+            {
+                "t": 7.9389026409999994,
+                "accepted": 0,
+                "completed": 3
+            },
+            {
+                "t": 8.0526765190000003,
+                "accepted": 0,
+                "completed": 3
+            },
+            {
+                "t": 8.1696750300000005,
+                "accepted": 0,
+                "completed": 5
+            },
+            {
+                "t": 8.2827591350000009,
+                "accepted": 0,
+                "completed": 5
+            },
+            {
+                "t": 8.484248397,
+                "accepted": 0,
+                "completed": 5
+            },
+            {
+                "t": 8.6379635320000006,
+                "accepted": 0,
+                "completed": 5
+            },
+            {
+                "t": 8.8192082549999995,
+                "accepted": 0,
+                "completed": 6
+            },
+            {
+                "t": 8.980077219,
+                "accepted": 0,
+                "completed": 6
+            },
+            {
+                "t": 9.132411716,
+                "accepted": 0,
+                "completed": 6
+            },
+            {
+                "t": 9.2854720280000009,
+                "accepted": 0,
+                "completed": 7
+            },
+            {
+                "t": 9.5524939819999997,
+                "accepted": 0,
+                "completed": 7
+            },
+            {
+                "t": 9.6909601930000004,
+                "accepted": 0,
+                "completed": 7
+            },
+            {
+                "t": 9.9135149249999994,
+                "accepted": 0,
+                "completed": 7
+            },
+            {
+                "t": 10.097211952,
+                "accepted": 0,
+                "completed": 7
+            },
+            {
+                "t": 11.517580755000001,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 11.881048364,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 12.175157214,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 12.512669110000001,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 12.800027629000001,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 12.956245982,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 13.106544712000002,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 13.302123239,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 13.507959988,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 13.841335924000001,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 14.053998057000001,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 14.287323798999999,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 14.471522601,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 14.672617924000001,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 14.908516714999999,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 15.236306655,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 15.404553439999999,
+                "accepted": 0,
+                "completed": 8
+            },
+            {
+                "t": 15.600503002,
+                "accepted": 0,
+                "completed": 9
+            },
+            {
+                "t": 15.798064635999999,
+                "accepted": 0,
+                "completed": 10
+            },
+            {
+                "t": 16.246986364000001,
+                "accepted": 0,
+                "completed": 11
+            },
+            {
+                "t": 16.450725756000001,
+                "accepted": 0,
+                "completed": 11
+            },
+            {
+                "t": 16.818040930999999,
+                "accepted": 0,
+                "completed": 11
+            },
+            {
+                "t": 16.992204172000001,
+                "accepted": 0,
+                "completed": 11
+            },
+            {
+                "t": 17.217051183999999,
+                "accepted": 0,
+                "completed": 11
+            },
+            {
+                "t": 17.352760987,
+                "accepted": 0,
+                "completed": 11
+            },
+            {
+                "t": 17.562868011999999,
+                "accepted": 0,
+                "completed": 11
+            },
+            {
+                "t": 17.810159178000003,
+                "accepted": 0,
+                "completed": 13
+            },
+            {
+                "t": 17.956503764000001,
+                "accepted": 0,
+                "completed": 13
+            },
+            {
+                "t": 18.16427539,
+                "accepted": 0,
+                "completed": 13
+            },
+            {
+                "t": 18.296716581000002,
+                "accepted": 0,
+                "completed": 14
+            },
+            {
+                "t": 18.486303284000002,
+                "accepted": 0,
+                "completed": 14
+            },
+            {
+                "t": 18.669007409999999,
+                "accepted": 0,
+                "completed": 14
+            },
+            {
+                "t": 18.832654126000001,
+                "accepted": 0,
+                "completed": 14
+            },
+            {
+                "t": 18.987657677999998,
+                "accepted": 0,
+                "completed": 14
+            },
+            {
+                "t": 19.103818631999999,
+                "accepted": 0,
+                "completed": 14
+            },
+            {
+                "t": 19.311678586000003,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 19.489342960999998,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 19.775333751999998,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 19.929578875000001,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 20.070099367999997,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 20.232650596999999,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 20.583210003000001,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 20.745642030999999,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 20.920389373999999,
+                "accepted": 0,
+                "completed": 15
+            },
+            {
+                "t": 21.054134100999999,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 21.244073395000001,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 21.408523232,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 21.557581737,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 21.731959720999999,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 21.86535744,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 22.124609097,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 22.327177077000002,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 22.523129164,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 22.65189655,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 22.838881230999998,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 23.025074572000001,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 23.183818687999999,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 23.320649592000002,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 23.453548674,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 23.586229606,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 23.721661707999999,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 23.957641074999998,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 24.098901745999999,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 24.226145606999999,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 24.364449185000002,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 24.483260303999998,
+                "accepted": 0,
+                "completed": 16
+            },
+            {
+                "t": 24.627472317999999,
+                "accepted": 0,
+                "completed": 17
+            },
+            {
+                "t": 24.804648798999999,
+                "accepted": 0,
+                "completed": 17
+            },
+            {
+                "t": 24.952652352000001,
+                "accepted": 0,
+                "completed": 17
+            },
+            {
+                "t": 25.124257184999998,
+                "accepted": 0,
+                "completed": 17
+            },
+            {
+                "t": 25.333562382,
+                "accepted": 0,
+                "completed": 17
+            },
+            {
+                "t": 25.921873393999999,
+                "accepted": 0,
+                "completed": 17
+            },
+            {
+                "t": 26.715098254000001,
+                "accepted": 0,
+                "completed": 19
+            },
+            {
+                "t": 27.016312494999998,
+                "accepted": 0,
+                "completed": 19
+            },
+            {
+                "t": 27.172894348000003,
+                "accepted": 0,
+                "completed": 19
+            },
+            {
+                "t": 27.355925194000001,
+                "accepted": 0,
+                "completed": 19
+            },
+            {
+                "t": 27.668899281999998,
+                "accepted": 0,
+                "completed": 20
+            },
+            {
+                "t": 27.833171372000002,
+                "accepted": 0,
+                "completed": 20
+            },
+            {
+                "t": 28.075526738000001,
+                "accepted": 0,
+                "completed": 20
+            },
+            {
+                "t": 28.452140829000001,
+                "accepted": 0,
+                "completed": 20
+            },
+            {
+                "t": 28.774286954000001,
+                "accepted": 0,
+                "completed": 20
+            },
+            {
+                "t": 29.099202633000001,
+                "accepted": 0,
+                "completed": 21
+            },
+            {
+                "t": 29.375150774999998,
+                "accepted": 0,
+                "completed": 21
+            },
+            {
+                "t": 29.562427773,
+                "accepted": 0,
+                "completed": 21
+            },
+            {
+                "t": 29.772984595,
+                "accepted": 0,
+                "completed": 21
+            },
+            {
+                "t": 29.985663182,
+                "accepted": 0,
+                "completed": 21
+            },
+            {
+                "t": 30.237579172999997,
+                "accepted": 0,
+                "completed": 22
+            },
+            {
+                "t": 30.377595753000001,
+                "accepted": 0,
+                "completed": 22
+            },
+            {
+                "t": 30.51755262,
+                "accepted": 0,
+                "completed": 22
+            },
+            {
+                "t": 30.706133895000001,
+                "accepted": 0,
+                "completed": 22
+            },
+            {
+                "t": 30.854415961999997,
+                "accepted": 0,
+                "completed": 22
+            },
+            {
+                "t": 31.005457549999999,
+                "accepted": 0,
+                "completed": 22
+            },
+            {
+                "t": 31.180542761000002,
+                "accepted": 0,
+                "completed": 22
+            },
+            {
+                "t": 31.289901365000002,
+                "accepted": 0,
+                "completed": 23
+            },
+            {
+                "t": 31.403328186,
+                "accepted": 0,
+                "completed": 23
+            },
+            {
+                "t": 31.512723096999999,
+                "accepted": 0,
+                "completed": 23
+            },
+            {
+                "t": 31.639747385,
+                "accepted": 0,
+                "completed": 23
+            },
+            {
+                "t": 31.957658861999999,
+                "accepted": 0,
+                "completed": 23
+            },
+            {
+                "t": 32.468375721000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 32.615517238999999,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 32.858630273000003,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 33.001147431999996,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 33.162508971000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 33.322688444000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 33.458983563000004,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 33.603958712000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 33.764174253,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 33.879618729000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 34.064323498,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 34.206566502000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 34.362024542,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 34.738302043000004,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 34.933287139000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 35.073374459,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 35.215247626999997,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 35.402658285999998,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 35.568733557000002,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 35.731172717,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 35.899951084000001,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 36.046739506000002,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 36.160935772999999,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 36.290878751999998,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 36.425968960999995,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 36.544898584000002,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 36.662043571000005,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 36.827576151000002,
+                "accepted": 0,
+                "completed": 24
+            },
+            {
+                "t": 37.147034902999998,
+                "accepted": 0,
+                "completed": 25
+            },
+            {
+                "t": 37.289589130000003,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 37.437581406,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 37.569949676999997,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 37.695434028999998,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 37.807298842999998,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 37.915111685999996,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 38.075041299999995,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 38.21500623,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 38.351366885000004,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 38.506079019999994,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 38.717966395000005,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 38.869814814999998,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 39.092053299999996,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 39.357694309999999,
+                "accepted": 0,
+                "completed": 26
+            },
+            {
+                "t": 39.833173725000002,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 40.070801126999996,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 40.258495097000001,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 40.421365725000001,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 40.718669382999998,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 40.884309606000002,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 41.072743004000003,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 41.217831298999997,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 41.409709620000001,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 41.535496635000001,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 41.682894666999999,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 41.835954270000002,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 41.999058208000001,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 42.118024869000003,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 42.248995039,
+                "accepted": 0,
+                "completed": 28
+            },
+            {
+                "t": 42.411421752999999,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 42.552491142999997,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 42.758114117999995,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 42.874349004999999,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 42.985833495999998,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 43.096584354000001,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 43.208216364000002,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 43.344353137999995,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 43.470190537000001,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 43.616552249000001,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 43.746749620999999,
+                "accepted": 0,
+                "completed": 29
+            },
+            {
+                "t": 43.855557090000005,
+                "accepted": 0,
+                "completed": 30
+            },
+            {
+                "t": 44.028749978999997,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 44.248327625999998,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 44.469376079,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 44.750467586999996,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 44.912758785000001,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 45.058640167,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 45.255226446000002,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 45.421518102,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 45.541683974000001,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 45.710902430000004,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 45.839062936000005,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 45.964444988000004,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 46.118196069,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 46.317986403000006,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 46.540094320999998,
+                "accepted": 0,
+                "completed": 31
+            },
+            {
+                "t": 47.115549907000002,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 47.252489537000002,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 47.406000680999995,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 47.615852444999994,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 47.774999635,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 47.891903081999999,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 48.021207484000001,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 48.159033356000002,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 48.286280482999999,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 48.432164015000005,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 48.583069522999999,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 48.718488178000001,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 48.837935096000002,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 49.028494892000005,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 49.395994346999998,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 50.043270204000002,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 50.409960807000004,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 50.549020325000001,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 50.739263574999995,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 50.947083276000001,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 51.099786290999994,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 51.249219568000001,
+                "accepted": 0,
+                "completed": 34
+            },
+            {
+                "t": 51.764238060000004,
+                "accepted": 0,
+                "completed": 36
+            },
+            {
+                "t": 51.980519076,
+                "accepted": 0,
+                "completed": 36
+            },
+            {
+                "t": 52.103326215000003,
+                "accepted": 0,
+                "completed": 36
+            },
+            {
+                "t": 52.310943135000002,
+                "accepted": 0,
+                "completed": 36
+            },
+            {
+                "t": 52.954273377999996,
+                "accepted": 0,
+                "completed": 36
+            },
+            {
+                "t": 53.313360316000001,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 53.444389817000001,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 53.569813854000003,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 53.701042287999996,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 53.849145276000002,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 53.972755611000004,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 54.115199208999996,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 54.237191179,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 54.376653959000002,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 54.527068692,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 54.675199190000001,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 54.789139645000006,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 54.901304016000005,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.03353774,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.154701533000001,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.277742674000002,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.391251665000006,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.509207343,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.616326332,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.732776937000004,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.848471216,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 55.960664034000004,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.080542139999999,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.195303845000005,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.314463402000001,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.436690935000001,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.571398043999999,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.703957531,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.831027573,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 56.945695344999997,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 57.067236936,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 57.206628342999998,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 57.326940745999998,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 57.436643699999998,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 57.569005021999999,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 57.684384978000004,
+                "accepted": 0,
+                "completed": 37
+            },
+            {
+                "t": 57.798007986999998,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 57.925001311999999,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 58.040265554999998,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 58.158142374000001,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 58.274014020999999,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 58.402692055000003,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 58.520569924,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 58.657499663000003,
+                "accepted": 0,
+                "completed": 38
+            },
+            {
+                "t": 58.769160952,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 58.886866808000001,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.003932218000003,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.117484028999996,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.239098145999996,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.355538413000005,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.480147973000001,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.588618265999997,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.708089118000004,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.825692617000001,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 59.946891190000002,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.057030902999998,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.172765291999994,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.289705466999997,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.403719401000004,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.520861052999997,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.635920280999997,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.751668621,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 60.859058267999998,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 61.039656401000002,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 61.172656471000003,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 61.286559060999998,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 61.398113932999998,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 61.522795629999997,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 61.684305219999999,
+                "accepted": 0,
+                "completed": 39
+            },
+            {
+                "t": 61.831114071999998,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 61.960427619000001,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 62.071058549,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 62.196353741999999,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 62.346798303,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 62.457941721000005,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 62.593550730000004,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 62.722414104000002,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 62.844058022999995,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 63.041689697000002,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 63.247259645,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 63.368691672000004,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 63.493847620000004,
+                "accepted": 0,
+                "completed": 40
+            },
+            {
+                "t": 63.632253341000002,
+                "accepted": 0,
+                "completed": 42
+            },
+            {
+                "t": 63.784032412999998,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 63.896385412000001,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.013077355000007,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.130272242999993,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.244968909000008,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.370167750000007,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.480404734000004,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.607257318000009,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.739876069000005,
+                "accepted": 0,
+                "completed": 43
+            },
+            {
+                "t": 64.866477828000001,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 65.001449640999994,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 65.128955499999989,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 65.291877258,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 65.498330863000007,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 65.617000087999998,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 65.743350365000012,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 65.907966590000001,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.023851535999995,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.137292638000005,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.250065982999999,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.400483709,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.520524590000008,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.63933757800001,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.771027332000003,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 66.891243201999998,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 67.014573246999987,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 67.167162219999994,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 67.337129580999999,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 67.689436735000001,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 67.832894738999997,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 68.038675940999994,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 68.191388226000001,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 68.366090674999995,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 68.532910332,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 68.671140723999997,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 68.821126790999998,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 68.945705587000006,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 69.067338109000005,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 69.201234397999997,
+                "accepted": 0,
+                "completed": 44
+            },
+            {
+                "t": 69.327454907999993,
+                "accepted": 0,
+                "completed": 45
+            },
+            {
+                "t": 69.474674129000007,
+                "accepted": 0,
+                "completed": 45
+            },
+            {
+                "t": 69.604916841000005,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 69.727410235000008,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 69.844892326999997,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 69.962359746000004,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.077453869999999,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.196080170999991,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.316944195999994,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.43302323399999,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.551961144999993,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.67163462100001,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.789531023000009,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 70.908717871000007,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.050722183000005,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.177244684000001,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.297890164999998,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.413910267000006,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.530599166000002,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.649843208999997,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.762619861000005,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.878908509999988,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 71.994733112999995,
+                "accepted": 0,
+                "completed": 46
+            },
+            {
+                "t": 72.114390444999998,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 72.235962715999989,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 72.361046170999998,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 72.482520837999999,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 72.624535088999991,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 72.752133012000002,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 72.874861158999991,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 73.033369931999999,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 73.159662994000001,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 73.289438567000005,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 73.411987148999998,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 73.548649072000003,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 73.802066562999997,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 74.041579700999989,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 74.389434703000006,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 74.531027637000008,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 74.703789258,
+                "accepted": 0,
+                "completed": 48
+            },
+            {
+                "t": 74.864450188000006,
+                "accepted": 0,
+                "completed": 49
+            },
+            {
+                "t": 75.037881557000006,
+                "accepted": 0,
+                "completed": 49
+            },
+            {
+                "t": 75.176781273999993,
+                "accepted": 0,
+                "completed": 49
+            },
+            {
+                "t": 75.321505391000002,
+                "accepted": 0,
+                "completed": 49
+            },
+            {
+                "t": 75.439337839000004,
+                "accepted": 0,
+                "completed": 49
+            },
+            {
+                "t": 75.578699628999999,
+                "accepted": 0,
+                "completed": 49
+            },
+            {
+                "t": 75.884515143000002,
+                "accepted": 0,
+                "completed": 49
+            },
+            {
+                "t": 76.03353034700001,
+                "accepted": 0,
+                "completed": 50
+            },
+            {
+                "t": 76.384474530999995,
+                "accepted": 0,
+                "completed": 50
+            },
+            {
+                "t": 76.734121191,
+                "accepted": 0,
+                "completed": 51
+            },
+            {
+                "t": 77.255275336000011,
+                "accepted": 1,
+                "completed": 53
+            }
+        ],
+        "winner": {
+            "at": 77144.933829000001,
+            "id": 1385,
+            "ms": 12385.215118,
+            "state": "CONFIRMED",
+            "request": 52
+        },
+        "expired": 0,
+        "pending": 0,
+        "retries": 220,
+        "seconds": 77.255275336000011,
+        "capacity": 6,
+        "promoted": 0,
+        "refunded": 0,
+        "rejected": 0,
+        "timeline": [
+            {
+                "at": 6044.404176,
+                "ms": 6042.5534280000002,
+                "state": "ERROR",
+                "request": 3
+            },
+            {
+                "at": 7554.6569280000003,
+                "ms": 7552.8100400000003,
+                "state": "BUSY",
+                "request": 2
+            },
+            {
+                "at": 7572.7305159999996,
+                "ms": 7557.8658249999999,
+                "state": "BUSY",
+                "request": 8
+            },
+            {
+                "at": 8087.1970799999999,
+                "ms": 8084.6259229999996,
+                "state": "BUSY",
+                "request": 5
+            },
+            {
+                "at": 8107.3341229999996,
+                "ms": 8102.8784930000002,
+                "state": "BUSY",
+                "request": 7
+            },
+            {
+                "at": 8655.792265,
+                "ms": 8652.1969150000004,
+                "state": "BUSY",
+                "request": 6
+            },
+            {
+                "at": 9158.5992100000003,
+                "ms": 9156.2115740000008,
+                "state": "BUSY",
+                "request": 4
+            },
+            {
+                "at": 11360.738401000001,
+                "ms": 11359.118734,
+                "state": "ERROR",
+                "request": 1
+            },
+            {
+                "at": 15584.520751,
+                "ms": 9540.1035159999992,
+                "state": "BUSY",
+                "request": 9
+            },
+            {
+                "at": 15790.981011,
+                "ms": 8236.3075489999992,
+                "state": "BUSY",
+                "request": 10
+            },
+            {
+                "at": 16179.291964,
+                "ms": 8606.5437519999996,
+                "state": "ERROR",
+                "request": 11
+            },
+            {
+                "at": 17670.362461000001,
+                "ms": 9563.0095299999994,
+                "state": "BUSY",
+                "request": 13
+            },
+            {
+                "at": 17700.982629999999,
+                "ms": 9613.7710490000009,
+                "state": "BUSY",
+                "request": 12
+            },
+            {
+                "at": 18234.082289000002,
+                "ms": 9075.3999459999995,
+                "state": "BUSY",
+                "request": 15
+            },
+            {
+                "at": 19260.768026000002,
+                "ms": 7899.9977079999999,
+                "state": "BUSY",
+                "request": 16
+            },
+            {
+                "at": 21040.766148999999,
+                "ms": 12384.916499999999,
+                "state": "ERROR",
+                "request": 14
+            },
+            {
+                "at": 24577.544209,
+                "ms": 8786.5461130000003,
+                "state": "BUSY",
+                "request": 18
+            },
+            {
+                "at": 26162.671875,
+                "ms": 10578.132717,
+                "state": "BUSY",
+                "request": 17
+            },
+            {
+                "at": 26423.276777999999,
+                "ms": 10243.965375,
+                "state": "ERROR",
+                "request": 19
+            },
+            {
+                "at": 27450.479909999998,
+                "ms": 9778.8642089999994,
+                "state": "BUSY",
+                "request": 20
+            },
+            {
+                "at": 29089.884782000001,
+                "ms": 11388.884296,
+                "state": "BUSY",
+                "request": 21
+            },
+            {
+                "at": 30078.910541000001,
+                "ms": 10818.123947,
+                "state": "BUSY",
+                "request": 23
+            },
+            {
+                "at": 31280.964486000001,
+                "ms": 10240.176074000001,
+                "state": "BUSY",
+                "request": 24
+            },
+            {
+                "at": 32209.034369000001,
+                "ms": 13974.752254999999,
+                "state": "ERROR",
+                "request": 22
+            },
+            {
+                "at": 36906.564736,
+                "ms": 12328.903904000001,
+                "state": "BUSY",
+                "request": 25
+            },
+            {
+                "at": 37255.695054000003,
+                "ms": 8165.7848640000002,
+                "state": "ERROR",
+                "request": 29
+            },
+            {
+                "at": 39775.656042000002,
+                "ms": 12310.753972,
+                "state": "BUSY",
+                "request": 28
+            },
+            {
+                "at": 39782.300004999997,
+                "ms": 13338.647473999999,
+                "state": "BUSY",
+                "request": 27
+            },
+            {
+                "at": 42332.753272000002,
+                "ms": 16170.064372000001,
+                "state": "ERROR",
+                "request": 26
+            },
+            {
+                "at": 43836.366342000001,
+                "ms": 13757.438195000001,
+                "state": "BUSY",
+                "request": 30
+            },
+            {
+                "at": 43866.928569000003,
+                "ms": 12585.944995,
+                "state": "BUSY",
+                "request": 31
+            },
+            {
+                "at": 46941.68262,
+                "ms": 10035.008922000001,
+                "state": "BUSY",
+                "request": 33
+            },
+            {
+                "at": 46966.996281,
+                "ms": 9711.2842020000007,
+                "state": "BUSY",
+                "request": 34
+            },
+            {
+                "at": 46976.524064999998,
+                "ms": 14767.471708999999,
+                "state": "ERROR",
+                "request": 32
+            },
+            {
+                "at": 51650.991662,
+                "ms": 11868.670725,
+                "state": "BUSY",
+                "request": 36
+            },
+            {
+                "at": 51655.225483000002,
+                "ms": 11879.547538000001,
+                "state": "BUSY",
+                "request": 35
+            },
+            {
+                "at": 52989.338978,
+                "ms": 6047.6022789999997,
+                "state": "ERROR",
+                "request": 40
+            },
+            {
+                "at": 57752.682045000001,
+                "ms": 15419.909545,
+                "state": "ERROR",
+                "request": 37
+            },
+            {
+                "at": 58752.738971999999,
+                "ms": 14885.789502,
+                "state": "BUSY",
+                "request": 39
+            },
+            {
+                "at": 61767.070154000001,
+                "ms": 17930.686226000002,
+                "state": "BUSY",
+                "request": 38
+            },
+            {
+                "at": 63548.740690999999,
+                "ms": 11897.730712,
+                "state": "ERROR",
+                "request": 43
+            },
+            {
+                "at": 63551.092125000003,
+                "ms": 16584.076735999999,
+                "state": "ERROR",
+                "request": 41
+            },
+            {
+                "at": 63756.606096000003,
+                "ms": 6003.9053839999997,
+                "state": "ERROR",
+                "request": 46
+            },
+            {
+                "at": 64759.687766000003,
+                "ms": 6006.9283930000001,
+                "state": "ERROR",
+                "request": 47
+            },
+            {
+                "at": 69268.474719999998,
+                "ms": 22291.910205,
+                "state": "BUSY",
+                "request": 42
+            },
+            {
+                "at": 69557.236174999998,
+                "ms": 6008.4766060000002,
+                "state": "ERROR",
+                "request": 49
+            },
+            {
+                "at": 72060.834541999997,
+                "ms": 19071.453601000001,
+                "state": "BUSY",
+                "request": 45
+            },
+            {
+                "at": 72064.756101999999,
+                "ms": 20409.512422,
+                "state": "BUSY",
+                "request": 44
+            },
+            {
+                "at": 74846.347366999995,
+                "ms": 11295.235212,
+                "state": "ERROR",
+                "request": 50
+            },
+            {
+                "at": 75930.181326000005,
+                "ms": 12173.556482,
+                "state": "BUSY",
+                "request": 51
+            },
+            {
+                "at": 76389.310211999997,
+                "ms": 14622.221278999999,
+                "state": "BUSY",
+                "request": 48
+            },
+            {
+                "at": 76996.269503000003,
+                "ms": 7727.6437509999996,
+                "state": "BUSY",
+                "request": 53
+            },
+            {
+                "at": 77144.933829000001,
+                "id": 1385,
+                "ms": 12385.215118,
+                "state": "CONFIRMED",
+                "request": 52
+            }
+        ],
+        "completed": 53,
+        "conflicts": 255,
+        "exhausted": 35,
+        "submitted": 53,
+        "cpuPercent": 16.338089463928537,
+        "duplicates": 0,
+        "peakRssKiB": 16020,
+        "successful": 1,
+        "violations": 0,
+        "waitlisted": 0,
+        "connections": 1,
+        "environment": {
+            "cpu": "AMD EPYC 9V74 80-Core Processor",
+            "pool": 16,
+            "build": "Release",
+            "kernel": "Linux 6.18.64",
+            "postgres": "17.12 (Debian 17.12-0+deb13u1)",
+            "logicalCpus": 9,
+            "sharedBuffers": "128MB",
+            "warmupSeconds": 0
+        },
+        "lockQueryMs": 0.0,
+        "utilisation": 100.0,
+        "fragmentation": 0,
+        "transactionMs": 490988.12857800006,
+        "bookingsPerSec": 0.012944099877332419
+    },
+    "status": "stopped",
+    "created": "2026-12-30T14:39:35.13501+00:00",
+    "heartbeat": "2026-12-30T14:40:52.579492+00:00"
+}

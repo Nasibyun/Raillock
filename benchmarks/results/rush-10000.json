@@ -1,0 +1,4706 @@
+{
+  "config": {
+    "algo": "first",
+    "attempts": 10000,
+    "cancel": 0,
+    "coaches": 4,
+    "distribution": "full",
+    "lock": "pessimistic",
+    "rate": 0,
+    "scenario": "rush",
+    "seats": 100,
+    "seed": 2027,
+    "success": 100,
+    "trains": 1,
+    "ttl": 120,
+    "workers": 10
+  },
+  "created": "2026-12-30T14:43:49.762182+00:00",
+  "heartbeat": "2026-12-30T14:45:29.862378+00:00",
+  "id": 53,
+  "report": {
+    "active": 100,
+    "bookingsPerSec": 0.9994463654709809,
+    "capacity": 600,
+    "checks": [
+      {
+        "holds": 0,
+        "missing": 0,
+        "orphans": 0,
+        "overlaps": 0,
+        "payments": 0,
+        "transitions": 0,
+        "unfinished": 0,
+        "unreleased": 0,
+        "waitlist": 0,
+        "wrongSpan": 0
+      }
+    ],
+    "completed": 10000,
+    "conflicts": 0,
+    "connections": 1,
+    "cpuPercent": 42.36672832324887,
+    "duplicates": 0,
+    "environment": {
+      "build": "Release",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "kernel": "Linux 6.18.64",
+      "logicalCpus": 9,
+      "pool": 16,
+      "postgres": "17.12 (Debian 17.12-0+deb13u1)",
+      "sharedBuffers": "128MB",
+      "warmupSeconds": 0
+    },
+    "errors": 0,
+    "exhausted": 0,
+    "expired": 0,
+    "failed": 0,
+    "fragmentation": 0,
+    "lockQueryMs": 884427.2372020015,
+    "p50": 88.573678,
+    "p95": 252.027859,
+    "p99": 406.529537,
+    "peakRssKiB": 25304,
+    "pending": 0,
+    "promoted": 0,
+    "refunded": 0,
+    "rejected": 9900,
+    "retries": 0,
+    "rps": 99.94463654709809,
+    "seconds": 100.055394121,
+    "series": [
+      {
+        "accepted": 0,
+        "completed": 0,
+        "t": 0.000957183
+      },
+      {
+        "accepted": 4,
+        "completed": 4,
+        "t": 0.142151214
+      },
+      {
+        "accepted": 11,
+        "completed": 11,
+        "t": 0.282204486
+      },
+      {
+        "accepted": 17,
+        "completed": 17,
+        "t": 0.398788625
+      },
+      {
+        "accepted": 25,
+        "completed": 25,
+        "t": 0.5200510070000001
+      },
+      {
+        "accepted": 34,
+        "completed": 34,
+        "t": 0.630282472
+      },
+      {
+        "accepted": 47,
+        "completed": 47,
+        "t": 0.735976842
+      },
+      {
+        "accepted": 56,
+        "completed": 56,
+        "t": 0.849507573
+      },
+      {
+        "accepted": 66,
+        "completed": 66,
+        "t": 0.9615510279999999
+      },
+      {
+        "accepted": 73,
+        "completed": 73,
+        "t": 1.083651983
+      },
+      {
+        "accepted": 82,
+        "completed": 82,
+        "t": 1.200307888
+      },
+      {
+        "accepted": 91,
+        "completed": 91,
+        "t": 1.311665501
+      },
+      {
+        "accepted": 100,
+        "completed": 110,
+        "t": 1.4323606500000001
+      },
+      {
+        "accepted": 100,
+        "completed": 128,
+        "t": 1.543225644
+      },
+      {
+        "accepted": 100,
+        "completed": 142,
+        "t": 1.6657708359999999
+      },
+      {
+        "accepted": 100,
+        "completed": 161,
+        "t": 1.7807444170000002
+      },
+      {
+        "accepted": 100,
+        "completed": 178,
+        "t": 1.924377
+      },
+      {
+        "accepted": 100,
+        "completed": 179,
+        "t": 2.071238154
+      },
+      {
+        "accepted": 100,
+        "completed": 183,
+        "t": 2.587081783
+      },
+      {
+        "accepted": 100,
+        "completed": 194,
+        "t": 2.826956929
+      },
+      {
+        "accepted": 100,
+        "completed": 212,
+        "t": 2.951292368
+      },
+      {
+        "accepted": 100,
+        "completed": 237,
+        "t": 3.071311804
+      },
+      {
+        "accepted": 100,
+        "completed": 244,
+        "t": 3.185504627
+      },
+      {
+        "accepted": 100,
+        "completed": 261,
+        "t": 3.311056522
+      },
+      {
+        "accepted": 100,
+        "completed": 273,
+        "t": 3.4331173170000002
+      },
+      {
+        "accepted": 100,
+        "completed": 288,
+        "t": 3.5498439910000004
+      },
+      {
+        "accepted": 100,
+        "completed": 303,
+        "t": 3.6695600450000003
+      },
+      {
+        "accepted": 100,
+        "completed": 318,
+        "t": 3.802339527
+      },
+      {
+        "accepted": 100,
+        "completed": 329,
+        "t": 3.948960472
+      },
+      {
+        "accepted": 100,
+        "completed": 335,
+        "t": 4.149297593
+      },
+      {
+        "accepted": 100,
+        "completed": 353,
+        "t": 4.279531657000001
+      },
+      {
+        "accepted": 100,
+        "completed": 368,
+        "t": 4.39893914
+      },
+      {
+        "accepted": 100,
+        "completed": 380,
+        "t": 4.528479213
+      },
+      {
+        "accepted": 100,
+        "completed": 400,
+        "t": 4.646284609
+      },
+      {
+        "accepted": 100,
+        "completed": 419,
+        "t": 4.772937872000001
+      },
+      {
+        "accepted": 100,
+        "completed": 426,
+        "t": 4.948944571
+      },
+      {
+        "accepted": 100,
+        "completed": 432,
+        "t": 5.401509226999999
+      },
+      {
+        "accepted": 100,
+        "completed": 450,
+        "t": 5.5232047380000004
+      },
+      {
+        "accepted": 100,
+        "completed": 464,
+        "t": 5.6379821549999996
+      },
+      {
+        "accepted": 100,
+        "completed": 479,
+        "t": 5.757564244999999
+      },
+      {
+        "accepted": 100,
+        "completed": 493,
+        "t": 5.8744753460000005
+      },
+      {
+        "accepted": 100,
+        "completed": 509,
+        "t": 6.044453084
+      },
+      {
+        "accepted": 100,
+        "completed": 526,
+        "t": 6.191039453
+      },
+      {
+        "accepted": 100,
+        "completed": 537,
+        "t": 6.308826248
+      },
+      {
+        "accepted": 100,
+        "completed": 553,
+        "t": 6.440812834
+      },
+      {
+        "accepted": 100,
+        "completed": 569,
+        "t": 6.5584092069999995
+      },
+      {
+        "accepted": 100,
+        "completed": 588,
+        "t": 6.67152494
+      },
+      {
+        "accepted": 100,
+        "completed": 607,
+        "t": 6.7923961440000005
+      },
+      {
+        "accepted": 100,
+        "completed": 644,
+        "t": 6.908186345
+      },
+      {
+        "accepted": 100,
+        "completed": 680,
+        "t": 7.019816194
+      },
+      {
+        "accepted": 100,
+        "completed": 716,
+        "t": 7.13923328
+      },
+      {
+        "accepted": 100,
+        "completed": 749,
+        "t": 7.2556999310000005
+      },
+      {
+        "accepted": 100,
+        "completed": 777,
+        "t": 7.363822711
+      },
+      {
+        "accepted": 100,
+        "completed": 783,
+        "t": 7.474126742
+      },
+      {
+        "accepted": 100,
+        "completed": 784,
+        "t": 7.607476988
+      },
+      {
+        "accepted": 100,
+        "completed": 786,
+        "t": 8.133366136
+      },
+      {
+        "accepted": 100,
+        "completed": 791,
+        "t": 8.395603335
+      },
+      {
+        "accepted": 100,
+        "completed": 800,
+        "t": 8.53134404
+      },
+      {
+        "accepted": 100,
+        "completed": 815,
+        "t": 8.652702759
+      },
+      {
+        "accepted": 100,
+        "completed": 831,
+        "t": 8.776927634
+      },
+      {
+        "accepted": 100,
+        "completed": 842,
+        "t": 8.891416885
+      },
+      {
+        "accepted": 100,
+        "completed": 856,
+        "t": 9.026199611
+      },
+      {
+        "accepted": 100,
+        "completed": 879,
+        "t": 9.135895377999999
+      },
+      {
+        "accepted": 100,
+        "completed": 898,
+        "t": 9.256213676
+      },
+      {
+        "accepted": 100,
+        "completed": 916,
+        "t": 9.375839550999999
+      },
+      {
+        "accepted": 100,
+        "completed": 933,
+        "t": 9.5052716
+      },
+      {
+        "accepted": 100,
+        "completed": 949,
+        "t": 9.633219443
+      },
+      {
+        "accepted": 100,
+        "completed": 962,
+        "t": 9.762362536000001
+      },
+      {
+        "accepted": 100,
+        "completed": 976,
+        "t": 9.87847912
+      },
+      {
+        "accepted": 100,
+        "completed": 985,
+        "t": 10.000487623000001
+      },
+      {
+        "accepted": 100,
+        "completed": 999,
+        "t": 10.146639716
+      },
+      {
+        "accepted": 100,
+        "completed": 1007,
+        "t": 10.282511844
+      },
+      {
+        "accepted": 100,
+        "completed": 1009,
+        "t": 10.465393224
+      },
+      {
+        "accepted": 100,
+        "completed": 1018,
+        "t": 10.872159303
+      },
+      {
+        "accepted": 100,
+        "completed": 1032,
+        "t": 10.987217105
+      },
+      {
+        "accepted": 100,
+        "completed": 1044,
+        "t": 11.114453460999998
+      },
+      {
+        "accepted": 100,
+        "completed": 1059,
+        "t": 11.247983141
+      },
+      {
+        "accepted": 100,
+        "completed": 1077,
+        "t": 11.359907505999999
+      },
+      {
+        "accepted": 100,
+        "completed": 1090,
+        "t": 11.471981802
+      },
+      {
+        "accepted": 100,
+        "completed": 1111,
+        "t": 11.595832018
+      },
+      {
+        "accepted": 100,
+        "completed": 1126,
+        "t": 11.720523917000001
+      },
+      {
+        "accepted": 100,
+        "completed": 1141,
+        "t": 11.843613208999999
+      },
+      {
+        "accepted": 100,
+        "completed": 1162,
+        "t": 11.961887851
+      },
+      {
+        "accepted": 100,
+        "completed": 1176,
+        "t": 12.070518482999999
+      },
+      {
+        "accepted": 100,
+        "completed": 1190,
+        "t": 12.185007575
+      },
+      {
+        "accepted": 100,
+        "completed": 1204,
+        "t": 12.328660433
+      },
+      {
+        "accepted": 100,
+        "completed": 1217,
+        "t": 12.449703904
+      },
+      {
+        "accepted": 100,
+        "completed": 1228,
+        "t": 12.590608864
+      },
+      {
+        "accepted": 100,
+        "completed": 1240,
+        "t": 12.7153874
+      },
+      {
+        "accepted": 100,
+        "completed": 1252,
+        "t": 12.838516551000001
+      },
+      {
+        "accepted": 100,
+        "completed": 1256,
+        "t": 12.99253817
+      },
+      {
+        "accepted": 100,
+        "completed": 1259,
+        "t": 13.241294
+      },
+      {
+        "accepted": 100,
+        "completed": 1278,
+        "t": 13.384875682
+      },
+      {
+        "accepted": 100,
+        "completed": 1296,
+        "t": 13.504040198999999
+      },
+      {
+        "accepted": 100,
+        "completed": 1315,
+        "t": 13.620504288
+      },
+      {
+        "accepted": 100,
+        "completed": 1326,
+        "t": 13.734941944000001
+      },
+      {
+        "accepted": 100,
+        "completed": 1344,
+        "t": 13.844048043999999
+      },
+      {
+        "accepted": 100,
+        "completed": 1354,
+        "t": 13.974914024
+      },
+      {
+        "accepted": 100,
+        "completed": 1369,
+        "t": 14.086810378000001
+      },
+      {
+        "accepted": 100,
+        "completed": 1391,
+        "t": 14.204510262
+      },
+      {
+        "accepted": 100,
+        "completed": 1410,
+        "t": 14.333980966999999
+      },
+      {
+        "accepted": 100,
+        "completed": 1423,
+        "t": 14.448305046
+      },
+      {
+        "accepted": 100,
+        "completed": 1437,
+        "t": 14.582520077
+      },
+      {
+        "accepted": 100,
+        "completed": 1452,
+        "t": 14.704230873
+      },
+      {
+        "accepted": 100,
+        "completed": 1467,
+        "t": 14.826871182000001
+      },
+      {
+        "accepted": 100,
+        "completed": 1482,
+        "t": 14.960785970000002
+      },
+      {
+        "accepted": 100,
+        "completed": 1499,
+        "t": 15.080222198
+      },
+      {
+        "accepted": 100,
+        "completed": 1518,
+        "t": 15.205008536
+      },
+      {
+        "accepted": 100,
+        "completed": 1528,
+        "t": 15.346797431
+      },
+      {
+        "accepted": 100,
+        "completed": 1538,
+        "t": 15.65155694
+      },
+      {
+        "accepted": 100,
+        "completed": 1555,
+        "t": 15.778099992
+      },
+      {
+        "accepted": 100,
+        "completed": 1573,
+        "t": 15.907981254000001
+      },
+      {
+        "accepted": 100,
+        "completed": 1594,
+        "t": 16.02661744
+      },
+      {
+        "accepted": 100,
+        "completed": 1605,
+        "t": 16.144981345
+      },
+      {
+        "accepted": 100,
+        "completed": 1624,
+        "t": 16.270275583
+      },
+      {
+        "accepted": 100,
+        "completed": 1639,
+        "t": 16.388177755
+      },
+      {
+        "accepted": 100,
+        "completed": 1663,
+        "t": 16.507650992
+      },
+      {
+        "accepted": 100,
+        "completed": 1683,
+        "t": 16.629064494999998
+      },
+      {
+        "accepted": 100,
+        "completed": 1704,
+        "t": 16.743075110000003
+      },
+      {
+        "accepted": 100,
+        "completed": 1717,
+        "t": 16.882505914000003
+      },
+      {
+        "accepted": 100,
+        "completed": 1730,
+        "t": 16.989105675999998
+      },
+      {
+        "accepted": 100,
+        "completed": 1745,
+        "t": 17.113919981
+      },
+      {
+        "accepted": 100,
+        "completed": 1762,
+        "t": 17.228396845
+      },
+      {
+        "accepted": 100,
+        "completed": 1775,
+        "t": 17.353506649
+      },
+      {
+        "accepted": 100,
+        "completed": 1788,
+        "t": 17.471032415
+      },
+      {
+        "accepted": 100,
+        "completed": 1803,
+        "t": 17.604397598
+      },
+      {
+        "accepted": 100,
+        "completed": 1811,
+        "t": 17.742149449
+      },
+      {
+        "accepted": 100,
+        "completed": 1814,
+        "t": 17.913607489
+      },
+      {
+        "accepted": 100,
+        "completed": 1817,
+        "t": 18.079976381
+      },
+      {
+        "accepted": 100,
+        "completed": 1830,
+        "t": 18.198144806000002
+      },
+      {
+        "accepted": 100,
+        "completed": 1847,
+        "t": 18.31034384
+      },
+      {
+        "accepted": 100,
+        "completed": 1864,
+        "t": 18.429934439
+      },
+      {
+        "accepted": 100,
+        "completed": 1877,
+        "t": 18.547770992999997
+      },
+      {
+        "accepted": 100,
+        "completed": 1895,
+        "t": 18.667894910999998
+      },
+      {
+        "accepted": 100,
+        "completed": 1906,
+        "t": 18.782427793
+      },
+      {
+        "accepted": 100,
+        "completed": 1916,
+        "t": 19.067640137999998
+      },
+      {
+        "accepted": 100,
+        "completed": 1931,
+        "t": 19.182168258999997
+      },
+      {
+        "accepted": 100,
+        "completed": 1946,
+        "t": 19.310286942999998
+      },
+      {
+        "accepted": 100,
+        "completed": 1960,
+        "t": 19.428359563
+      },
+      {
+        "accepted": 100,
+        "completed": 1974,
+        "t": 19.544083244000003
+      },
+      {
+        "accepted": 100,
+        "completed": 1986,
+        "t": 19.663912959
+      },
+      {
+        "accepted": 100,
+        "completed": 2006,
+        "t": 19.792155723
+      },
+      {
+        "accepted": 100,
+        "completed": 2027,
+        "t": 19.902706321999997
+      },
+      {
+        "accepted": 100,
+        "completed": 2045,
+        "t": 20.02544261
+      },
+      {
+        "accepted": 100,
+        "completed": 2060,
+        "t": 20.151335630000002
+      },
+      {
+        "accepted": 100,
+        "completed": 2079,
+        "t": 20.270956878
+      },
+      {
+        "accepted": 100,
+        "completed": 2099,
+        "t": 20.394179369
+      },
+      {
+        "accepted": 100,
+        "completed": 2115,
+        "t": 20.502949921
+      },
+      {
+        "accepted": 100,
+        "completed": 2140,
+        "t": 20.623209356
+      },
+      {
+        "accepted": 100,
+        "completed": 2157,
+        "t": 20.735287277
+      },
+      {
+        "accepted": 100,
+        "completed": 2165,
+        "t": 20.85794178
+      },
+      {
+        "accepted": 100,
+        "completed": 2179,
+        "t": 21.020716924000002
+      },
+      {
+        "accepted": 100,
+        "completed": 2187,
+        "t": 21.186916915999998
+      },
+      {
+        "accepted": 100,
+        "completed": 2204,
+        "t": 21.476602967999998
+      },
+      {
+        "accepted": 100,
+        "completed": 2220,
+        "t": 21.631806993999998
+      },
+      {
+        "accepted": 100,
+        "completed": 2233,
+        "t": 21.744281615
+      },
+      {
+        "accepted": 100,
+        "completed": 2246,
+        "t": 21.872383785999997
+      },
+      {
+        "accepted": 100,
+        "completed": 2259,
+        "t": 22.007057551000003
+      },
+      {
+        "accepted": 100,
+        "completed": 2276,
+        "t": 22.134980553000002
+      },
+      {
+        "accepted": 100,
+        "completed": 2289,
+        "t": 22.252514064
+      },
+      {
+        "accepted": 100,
+        "completed": 2311,
+        "t": 22.368809025999997
+      },
+      {
+        "accepted": 100,
+        "completed": 2330,
+        "t": 22.487229226
+      },
+      {
+        "accepted": 100,
+        "completed": 2351,
+        "t": 22.60436543
+      },
+      {
+        "accepted": 100,
+        "completed": 2374,
+        "t": 22.715555374
+      },
+      {
+        "accepted": 100,
+        "completed": 2399,
+        "t": 22.829987376000002
+      },
+      {
+        "accepted": 100,
+        "completed": 2424,
+        "t": 22.938971993
+      },
+      {
+        "accepted": 100,
+        "completed": 2445,
+        "t": 23.057765153000002
+      },
+      {
+        "accepted": 100,
+        "completed": 2463,
+        "t": 23.177474692
+      },
+      {
+        "accepted": 100,
+        "completed": 2487,
+        "t": 23.290820004
+      },
+      {
+        "accepted": 100,
+        "completed": 2508,
+        "t": 23.403466328
+      },
+      {
+        "accepted": 100,
+        "completed": 2530,
+        "t": 23.514806323000002
+      },
+      {
+        "accepted": 100,
+        "completed": 2549,
+        "t": 23.632898149
+      },
+      {
+        "accepted": 100,
+        "completed": 2564,
+        "t": 23.747982043
+      },
+      {
+        "accepted": 100,
+        "completed": 2582,
+        "t": 23.863903593
+      },
+      {
+        "accepted": 100,
+        "completed": 2605,
+        "t": 23.99024539
+      },
+      {
+        "accepted": 100,
+        "completed": 2616,
+        "t": 24.10415549
+      },
+      {
+        "accepted": 100,
+        "completed": 2629,
+        "t": 24.22978458
+      },
+      {
+        "accepted": 100,
+        "completed": 2642,
+        "t": 24.353892498
+      },
+      {
+        "accepted": 100,
+        "completed": 2655,
+        "t": 24.475501778
+      },
+      {
+        "accepted": 100,
+        "completed": 2672,
+        "t": 24.594884439
+      },
+      {
+        "accepted": 100,
+        "completed": 2701,
+        "t": 24.716219432000003
+      },
+      {
+        "accepted": 100,
+        "completed": 2735,
+        "t": 24.832257406
+      },
+      {
+        "accepted": 100,
+        "completed": 2764,
+        "t": 24.949670558999998
+      },
+      {
+        "accepted": 100,
+        "completed": 2796,
+        "t": 25.057677553
+      },
+      {
+        "accepted": 100,
+        "completed": 2819,
+        "t": 25.170053718
+      },
+      {
+        "accepted": 100,
+        "completed": 2839,
+        "t": 25.286626209999998
+      },
+      {
+        "accepted": 100,
+        "completed": 2862,
+        "t": 25.404540503
+      },
+      {
+        "accepted": 100,
+        "completed": 2885,
+        "t": 25.512752019
+      },
+      {
+        "accepted": 100,
+        "completed": 2900,
+        "t": 25.624864805
+      },
+      {
+        "accepted": 100,
+        "completed": 2916,
+        "t": 25.756009094
+      },
+      {
+        "accepted": 100,
+        "completed": 2941,
+        "t": 25.920872713
+      },
+      {
+        "accepted": 100,
+        "completed": 2957,
+        "t": 26.035539601
+      },
+      {
+        "accepted": 100,
+        "completed": 2977,
+        "t": 26.155523283999997
+      },
+      {
+        "accepted": 100,
+        "completed": 2996,
+        "t": 26.277457072
+      },
+      {
+        "accepted": 100,
+        "completed": 3016,
+        "t": 26.402549865
+      },
+      {
+        "accepted": 100,
+        "completed": 3035,
+        "t": 26.523838636
+      },
+      {
+        "accepted": 100,
+        "completed": 3053,
+        "t": 26.642919217
+      },
+      {
+        "accepted": 100,
+        "completed": 3069,
+        "t": 26.757766957
+      },
+      {
+        "accepted": 100,
+        "completed": 3091,
+        "t": 26.879360053
+      },
+      {
+        "accepted": 100,
+        "completed": 3107,
+        "t": 26.992719771
+      },
+      {
+        "accepted": 100,
+        "completed": 3127,
+        "t": 27.113451389999998
+      },
+      {
+        "accepted": 100,
+        "completed": 3141,
+        "t": 27.235595735
+      },
+      {
+        "accepted": 100,
+        "completed": 3152,
+        "t": 27.376846072
+      },
+      {
+        "accepted": 100,
+        "completed": 3170,
+        "t": 27.492193806
+      },
+      {
+        "accepted": 100,
+        "completed": 3186,
+        "t": 27.607101755
+      },
+      {
+        "accepted": 100,
+        "completed": 3202,
+        "t": 27.722923554
+      },
+      {
+        "accepted": 100,
+        "completed": 3219,
+        "t": 27.845490358
+      },
+      {
+        "accepted": 100,
+        "completed": 3240,
+        "t": 27.963302325
+      },
+      {
+        "accepted": 100,
+        "completed": 3258,
+        "t": 28.084051815
+      },
+      {
+        "accepted": 100,
+        "completed": 3284,
+        "t": 28.239643610999998
+      },
+      {
+        "accepted": 100,
+        "completed": 3305,
+        "t": 28.360208763
+      },
+      {
+        "accepted": 100,
+        "completed": 3328,
+        "t": 28.477828297
+      },
+      {
+        "accepted": 100,
+        "completed": 3356,
+        "t": 28.590035858
+      },
+      {
+        "accepted": 100,
+        "completed": 3384,
+        "t": 28.703537771
+      },
+      {
+        "accepted": 100,
+        "completed": 3413,
+        "t": 28.81364429
+      },
+      {
+        "accepted": 100,
+        "completed": 3430,
+        "t": 28.919978999999998
+      },
+      {
+        "accepted": 100,
+        "completed": 3450,
+        "t": 29.030229200999997
+      },
+      {
+        "accepted": 100,
+        "completed": 3467,
+        "t": 29.143695621
+      },
+      {
+        "accepted": 100,
+        "completed": 3488,
+        "t": 29.253853437
+      },
+      {
+        "accepted": 100,
+        "completed": 3509,
+        "t": 29.369264619000003
+      },
+      {
+        "accepted": 100,
+        "completed": 3529,
+        "t": 29.483605100000002
+      },
+      {
+        "accepted": 100,
+        "completed": 3547,
+        "t": 29.608586765
+      },
+      {
+        "accepted": 100,
+        "completed": 3561,
+        "t": 29.726275931
+      },
+      {
+        "accepted": 100,
+        "completed": 3573,
+        "t": 29.862430193
+      },
+      {
+        "accepted": 100,
+        "completed": 3598,
+        "t": 29.975401773
+      },
+      {
+        "accepted": 100,
+        "completed": 3617,
+        "t": 30.085458308
+      },
+      {
+        "accepted": 100,
+        "completed": 3639,
+        "t": 30.21198846
+      },
+      {
+        "accepted": 100,
+        "completed": 3643,
+        "t": 30.337806931
+      },
+      {
+        "accepted": 100,
+        "completed": 3653,
+        "t": 30.473826263
+      },
+      {
+        "accepted": 100,
+        "completed": 3662,
+        "t": 30.60302793
+      },
+      {
+        "accepted": 100,
+        "completed": 3672,
+        "t": 30.771812005
+      },
+      {
+        "accepted": 100,
+        "completed": 3683,
+        "t": 30.914682205000002
+      },
+      {
+        "accepted": 100,
+        "completed": 3688,
+        "t": 31.050149924000003
+      },
+      {
+        "accepted": 100,
+        "completed": 3700,
+        "t": 31.204059244
+      },
+      {
+        "accepted": 100,
+        "completed": 3712,
+        "t": 31.326524693
+      },
+      {
+        "accepted": 100,
+        "completed": 3728,
+        "t": 31.462961573
+      },
+      {
+        "accepted": 100,
+        "completed": 3737,
+        "t": 31.580647584999998
+      },
+      {
+        "accepted": 100,
+        "completed": 3753,
+        "t": 31.713290623000002
+      },
+      {
+        "accepted": 100,
+        "completed": 3761,
+        "t": 31.828785288
+      },
+      {
+        "accepted": 100,
+        "completed": 3773,
+        "t": 31.979188622000002
+      },
+      {
+        "accepted": 100,
+        "completed": 3780,
+        "t": 32.116143077000004
+      },
+      {
+        "accepted": 100,
+        "completed": 3791,
+        "t": 32.290654638
+      },
+      {
+        "accepted": 100,
+        "completed": 3804,
+        "t": 32.432136336
+      },
+      {
+        "accepted": 100,
+        "completed": 3813,
+        "t": 32.57028629
+      },
+      {
+        "accepted": 100,
+        "completed": 3827,
+        "t": 32.697467147
+      },
+      {
+        "accepted": 100,
+        "completed": 3842,
+        "t": 32.807952817
+      },
+      {
+        "accepted": 100,
+        "completed": 3855,
+        "t": 32.923337659999994
+      },
+      {
+        "accepted": 100,
+        "completed": 3869,
+        "t": 33.051692857
+      },
+      {
+        "accepted": 100,
+        "completed": 3875,
+        "t": 33.254306719
+      },
+      {
+        "accepted": 100,
+        "completed": 3886,
+        "t": 33.38864194
+      },
+      {
+        "accepted": 100,
+        "completed": 3899,
+        "t": 33.516572734
+      },
+      {
+        "accepted": 100,
+        "completed": 3904,
+        "t": 33.702648976999996
+      },
+      {
+        "accepted": 100,
+        "completed": 3911,
+        "t": 33.849675588
+      },
+      {
+        "accepted": 100,
+        "completed": 3917,
+        "t": 34.077694054
+      },
+      {
+        "accepted": 100,
+        "completed": 3922,
+        "t": 34.204364476
+      },
+      {
+        "accepted": 100,
+        "completed": 3931,
+        "t": 34.378382935000005
+      },
+      {
+        "accepted": 100,
+        "completed": 3944,
+        "t": 34.564999378
+      },
+      {
+        "accepted": 100,
+        "completed": 3956,
+        "t": 34.693077876000004
+      },
+      {
+        "accepted": 100,
+        "completed": 3966,
+        "t": 34.819781924000004
+      },
+      {
+        "accepted": 100,
+        "completed": 3976,
+        "t": 34.943006233
+      },
+      {
+        "accepted": 100,
+        "completed": 3986,
+        "t": 35.07321733
+      },
+      {
+        "accepted": 100,
+        "completed": 3996,
+        "t": 35.209695382
+      },
+      {
+        "accepted": 100,
+        "completed": 4009,
+        "t": 35.340003986000006
+      },
+      {
+        "accepted": 100,
+        "completed": 4020,
+        "t": 35.463610861
+      },
+      {
+        "accepted": 100,
+        "completed": 4027,
+        "t": 35.594272813
+      },
+      {
+        "accepted": 100,
+        "completed": 4040,
+        "t": 35.717103207
+      },
+      {
+        "accepted": 100,
+        "completed": 4050,
+        "t": 35.887599645
+      },
+      {
+        "accepted": 100,
+        "completed": 4063,
+        "t": 36.035621377000005
+      },
+      {
+        "accepted": 100,
+        "completed": 4073,
+        "t": 36.158626552
+      },
+      {
+        "accepted": 100,
+        "completed": 4083,
+        "t": 36.29348855400001
+      },
+      {
+        "accepted": 100,
+        "completed": 4094,
+        "t": 36.419072752
+      },
+      {
+        "accepted": 100,
+        "completed": 4104,
+        "t": 36.545765419000006
+      },
+      {
+        "accepted": 100,
+        "completed": 4126,
+        "t": 36.826974146
+      },
+      {
+        "accepted": 100,
+        "completed": 4135,
+        "t": 36.951857725
+      },
+      {
+        "accepted": 100,
+        "completed": 4147,
+        "t": 37.090633521
+      },
+      {
+        "accepted": 100,
+        "completed": 4161,
+        "t": 37.22033382
+      },
+      {
+        "accepted": 100,
+        "completed": 4166,
+        "t": 37.356650323000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4177,
+        "t": 37.538973321
+      },
+      {
+        "accepted": 100,
+        "completed": 4186,
+        "t": 37.671013234
+      },
+      {
+        "accepted": 100,
+        "completed": 4194,
+        "t": 37.809317313
+      },
+      {
+        "accepted": 100,
+        "completed": 4206,
+        "t": 38.005821981000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4219,
+        "t": 38.198927755
+      },
+      {
+        "accepted": 100,
+        "completed": 4234,
+        "t": 38.350352537999996
+      },
+      {
+        "accepted": 100,
+        "completed": 4240,
+        "t": 38.543488892
+      },
+      {
+        "accepted": 100,
+        "completed": 4247,
+        "t": 38.744165712000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4254,
+        "t": 38.908378131999996
+      },
+      {
+        "accepted": 100,
+        "completed": 4259,
+        "t": 39.084401177
+      },
+      {
+        "accepted": 100,
+        "completed": 4265,
+        "t": 39.25168752
+      },
+      {
+        "accepted": 100,
+        "completed": 4272,
+        "t": 39.465579729
+      },
+      {
+        "accepted": 100,
+        "completed": 4280,
+        "t": 39.611129270999996
+      },
+      {
+        "accepted": 100,
+        "completed": 4288,
+        "t": 39.786778804
+      },
+      {
+        "accepted": 100,
+        "completed": 4299,
+        "t": 39.920131687
+      },
+      {
+        "accepted": 100,
+        "completed": 4311,
+        "t": 40.055142896999996
+      },
+      {
+        "accepted": 100,
+        "completed": 4321,
+        "t": 40.19657133
+      },
+      {
+        "accepted": 100,
+        "completed": 4329,
+        "t": 40.377948639
+      },
+      {
+        "accepted": 100,
+        "completed": 4336,
+        "t": 40.511680401999996
+      },
+      {
+        "accepted": 100,
+        "completed": 4344,
+        "t": 40.69788818
+      },
+      {
+        "accepted": 100,
+        "completed": 4350,
+        "t": 40.860882511999996
+      },
+      {
+        "accepted": 100,
+        "completed": 4353,
+        "t": 41.033977588
+      },
+      {
+        "accepted": 100,
+        "completed": 4363,
+        "t": 41.257823854
+      },
+      {
+        "accepted": 100,
+        "completed": 4367,
+        "t": 41.447513255
+      },
+      {
+        "accepted": 100,
+        "completed": 4379,
+        "t": 41.604708979
+      },
+      {
+        "accepted": 100,
+        "completed": 4392,
+        "t": 41.727764917
+      },
+      {
+        "accepted": 100,
+        "completed": 4403,
+        "t": 41.851968218
+      },
+      {
+        "accepted": 100,
+        "completed": 4414,
+        "t": 41.976082939
+      },
+      {
+        "accepted": 100,
+        "completed": 4421,
+        "t": 42.109625731
+      },
+      {
+        "accepted": 100,
+        "completed": 4432,
+        "t": 42.240949707
+      },
+      {
+        "accepted": 100,
+        "completed": 4439,
+        "t": 42.473113686999994
+      },
+      {
+        "accepted": 100,
+        "completed": 4451,
+        "t": 42.594559129000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4474,
+        "t": 42.721665695000006
+      },
+      {
+        "accepted": 100,
+        "completed": 4493,
+        "t": 42.836535576
+      },
+      {
+        "accepted": 100,
+        "completed": 4509,
+        "t": 42.961248878
+      },
+      {
+        "accepted": 100,
+        "completed": 4526,
+        "t": 43.085382313000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4545,
+        "t": 43.211226084
+      },
+      {
+        "accepted": 100,
+        "completed": 4570,
+        "t": 43.33188593
+      },
+      {
+        "accepted": 100,
+        "completed": 4588,
+        "t": 43.451062605
+      },
+      {
+        "accepted": 100,
+        "completed": 4595,
+        "t": 43.592984900000005
+      },
+      {
+        "accepted": 100,
+        "completed": 4611,
+        "t": 43.717545676
+      },
+      {
+        "accepted": 100,
+        "completed": 4636,
+        "t": 43.831807835
+      },
+      {
+        "accepted": 100,
+        "completed": 4644,
+        "t": 43.9742664
+      },
+      {
+        "accepted": 100,
+        "completed": 4662,
+        "t": 44.095377461999995
+      },
+      {
+        "accepted": 100,
+        "completed": 4683,
+        "t": 44.203810102000006
+      },
+      {
+        "accepted": 100,
+        "completed": 4708,
+        "t": 44.32513479
+      },
+      {
+        "accepted": 100,
+        "completed": 4720,
+        "t": 44.480685599999994
+      },
+      {
+        "accepted": 100,
+        "completed": 4724,
+        "t": 44.644629656
+      },
+      {
+        "accepted": 100,
+        "completed": 4728,
+        "t": 44.84463761
+      },
+      {
+        "accepted": 100,
+        "completed": 4735,
+        "t": 45.063005533
+      },
+      {
+        "accepted": 100,
+        "completed": 4744,
+        "t": 45.193468151
+      },
+      {
+        "accepted": 100,
+        "completed": 4751,
+        "t": 45.323484287
+      },
+      {
+        "accepted": 100,
+        "completed": 4764,
+        "t": 45.471066635
+      },
+      {
+        "accepted": 100,
+        "completed": 4778,
+        "t": 45.606001681
+      },
+      {
+        "accepted": 100,
+        "completed": 4791,
+        "t": 45.745392817
+      },
+      {
+        "accepted": 100,
+        "completed": 4806,
+        "t": 45.894299544
+      },
+      {
+        "accepted": 100,
+        "completed": 4816,
+        "t": 46.030817496999994
+      },
+      {
+        "accepted": 100,
+        "completed": 4828,
+        "t": 46.164681491
+      },
+      {
+        "accepted": 100,
+        "completed": 4838,
+        "t": 46.302854577
+      },
+      {
+        "accepted": 100,
+        "completed": 4849,
+        "t": 46.424476147
+      },
+      {
+        "accepted": 100,
+        "completed": 4857,
+        "t": 46.588656580000006
+      },
+      {
+        "accepted": 100,
+        "completed": 4871,
+        "t": 46.713868386
+      },
+      {
+        "accepted": 100,
+        "completed": 4883,
+        "t": 46.866494063
+      },
+      {
+        "accepted": 100,
+        "completed": 4896,
+        "t": 46.991332517000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4900,
+        "t": 47.179457538
+      },
+      {
+        "accepted": 100,
+        "completed": 4902,
+        "t": 47.376655562
+      },
+      {
+        "accepted": 100,
+        "completed": 4913,
+        "t": 47.565934762
+      },
+      {
+        "accepted": 100,
+        "completed": 4934,
+        "t": 47.681562957000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4944,
+        "t": 47.824520799
+      },
+      {
+        "accepted": 100,
+        "completed": 4949,
+        "t": 48.017506180999995
+      },
+      {
+        "accepted": 100,
+        "completed": 4955,
+        "t": 48.191158151
+      },
+      {
+        "accepted": 100,
+        "completed": 4958,
+        "t": 48.407591518000004
+      },
+      {
+        "accepted": 100,
+        "completed": 4969,
+        "t": 48.589437958000005
+      },
+      {
+        "accepted": 100,
+        "completed": 4983,
+        "t": 48.710924138
+      },
+      {
+        "accepted": 100,
+        "completed": 5000,
+        "t": 48.836276987
+      },
+      {
+        "accepted": 100,
+        "completed": 5018,
+        "t": 48.95122348
+      },
+      {
+        "accepted": 100,
+        "completed": 5030,
+        "t": 49.078170163
+      },
+      {
+        "accepted": 100,
+        "completed": 5048,
+        "t": 49.215919685
+      },
+      {
+        "accepted": 100,
+        "completed": 5072,
+        "t": 49.361874596
+      },
+      {
+        "accepted": 100,
+        "completed": 5091,
+        "t": 49.527490223
+      },
+      {
+        "accepted": 100,
+        "completed": 5111,
+        "t": 49.660203507
+      },
+      {
+        "accepted": 100,
+        "completed": 5127,
+        "t": 49.811418806
+      },
+      {
+        "accepted": 100,
+        "completed": 5142,
+        "t": 49.944922956
+      },
+      {
+        "accepted": 100,
+        "completed": 5155,
+        "t": 50.067965040000004
+      },
+      {
+        "accepted": 100,
+        "completed": 5169,
+        "t": 50.203553598
+      },
+      {
+        "accepted": 100,
+        "completed": 5179,
+        "t": 50.325294484
+      },
+      {
+        "accepted": 100,
+        "completed": 5191,
+        "t": 50.465196674
+      },
+      {
+        "accepted": 100,
+        "completed": 5203,
+        "t": 50.738667650000004
+      },
+      {
+        "accepted": 100,
+        "completed": 5216,
+        "t": 50.998491271
+      },
+      {
+        "accepted": 100,
+        "completed": 5228,
+        "t": 51.126578041
+      },
+      {
+        "accepted": 100,
+        "completed": 5243,
+        "t": 51.284529409
+      },
+      {
+        "accepted": 100,
+        "completed": 5255,
+        "t": 51.424256123
+      },
+      {
+        "accepted": 100,
+        "completed": 5274,
+        "t": 51.544251456
+      },
+      {
+        "accepted": 100,
+        "completed": 5290,
+        "t": 51.689578875
+      },
+      {
+        "accepted": 100,
+        "completed": 5304,
+        "t": 51.819207997999996
+      },
+      {
+        "accepted": 100,
+        "completed": 5323,
+        "t": 51.935634997
+      },
+      {
+        "accepted": 100,
+        "completed": 5337,
+        "t": 52.068037231000005
+      },
+      {
+        "accepted": 100,
+        "completed": 5354,
+        "t": 52.188790311
+      },
+      {
+        "accepted": 100,
+        "completed": 5366,
+        "t": 52.320559335
+      },
+      {
+        "accepted": 100,
+        "completed": 5372,
+        "t": 52.481719205000005
+      },
+      {
+        "accepted": 100,
+        "completed": 5375,
+        "t": 52.636438854
+      },
+      {
+        "accepted": 100,
+        "completed": 5388,
+        "t": 52.784603395
+      },
+      {
+        "accepted": 100,
+        "completed": 5398,
+        "t": 52.916758527999995
+      },
+      {
+        "accepted": 100,
+        "completed": 5410,
+        "t": 53.055978405000005
+      },
+      {
+        "accepted": 100,
+        "completed": 5428,
+        "t": 53.218933023999995
+      },
+      {
+        "accepted": 100,
+        "completed": 5442,
+        "t": 53.345473302
+      },
+      {
+        "accepted": 100,
+        "completed": 5454,
+        "t": 53.470888165999995
+      },
+      {
+        "accepted": 100,
+        "completed": 5468,
+        "t": 53.604389794
+      },
+      {
+        "accepted": 100,
+        "completed": 5483,
+        "t": 53.726561709
+      },
+      {
+        "accepted": 100,
+        "completed": 5496,
+        "t": 53.849825723
+      },
+      {
+        "accepted": 100,
+        "completed": 5508,
+        "t": 53.978783916
+      },
+      {
+        "accepted": 100,
+        "completed": 5518,
+        "t": 54.103075538
+      },
+      {
+        "accepted": 100,
+        "completed": 5528,
+        "t": 54.232647473
+      },
+      {
+        "accepted": 100,
+        "completed": 5546,
+        "t": 54.363505952
+      },
+      {
+        "accepted": 100,
+        "completed": 5557,
+        "t": 54.491806037
+      },
+      {
+        "accepted": 100,
+        "completed": 5567,
+        "t": 54.629370669000004
+      },
+      {
+        "accepted": 100,
+        "completed": 5576,
+        "t": 54.805204883
+      },
+      {
+        "accepted": 100,
+        "completed": 5588,
+        "t": 54.980539245
+      },
+      {
+        "accepted": 100,
+        "completed": 5619,
+        "t": 55.414942533
+      },
+      {
+        "accepted": 100,
+        "completed": 5633,
+        "t": 55.542585421000005
+      },
+      {
+        "accepted": 100,
+        "completed": 5645,
+        "t": 55.674713399
+      },
+      {
+        "accepted": 100,
+        "completed": 5658,
+        "t": 55.806930937
+      },
+      {
+        "accepted": 100,
+        "completed": 5670,
+        "t": 56.011031355
+      },
+      {
+        "accepted": 100,
+        "completed": 5679,
+        "t": 56.155941474
+      },
+      {
+        "accepted": 100,
+        "completed": 5690,
+        "t": 56.300413807
+      },
+      {
+        "accepted": 100,
+        "completed": 5699,
+        "t": 56.447338185
+      },
+      {
+        "accepted": 100,
+        "completed": 5712,
+        "t": 56.813778052
+      },
+      {
+        "accepted": 100,
+        "completed": 5723,
+        "t": 56.972702476
+      },
+      {
+        "accepted": 100,
+        "completed": 5731,
+        "t": 57.099891242
+      },
+      {
+        "accepted": 100,
+        "completed": 5742,
+        "t": 57.326516205
+      },
+      {
+        "accepted": 100,
+        "completed": 5747,
+        "t": 57.481935337
+      },
+      {
+        "accepted": 100,
+        "completed": 5755,
+        "t": 57.606807853
+      },
+      {
+        "accepted": 100,
+        "completed": 5763,
+        "t": 57.735268868
+      },
+      {
+        "accepted": 100,
+        "completed": 5772,
+        "t": 58.001760578
+      },
+      {
+        "accepted": 100,
+        "completed": 5782,
+        "t": 58.128615523
+      },
+      {
+        "accepted": 100,
+        "completed": 5793,
+        "t": 58.317174651
+      },
+      {
+        "accepted": 100,
+        "completed": 5801,
+        "t": 58.448399822
+      },
+      {
+        "accepted": 100,
+        "completed": 5812,
+        "t": 58.584309260000005
+      },
+      {
+        "accepted": 100,
+        "completed": 5823,
+        "t": 58.711066631
+      },
+      {
+        "accepted": 100,
+        "completed": 5831,
+        "t": 58.842600143999995
+      },
+      {
+        "accepted": 100,
+        "completed": 5838,
+        "t": 58.965517012
+      },
+      {
+        "accepted": 100,
+        "completed": 5849,
+        "t": 59.090330955999995
+      },
+      {
+        "accepted": 100,
+        "completed": 5861,
+        "t": 59.283609735999995
+      },
+      {
+        "accepted": 100,
+        "completed": 5865,
+        "t": 59.41475546
+      },
+      {
+        "accepted": 100,
+        "completed": 5875,
+        "t": 59.561651269
+      },
+      {
+        "accepted": 100,
+        "completed": 5884,
+        "t": 59.708473655
+      },
+      {
+        "accepted": 100,
+        "completed": 5893,
+        "t": 59.871607943
+      },
+      {
+        "accepted": 100,
+        "completed": 5904,
+        "t": 60.023588951
+      },
+      {
+        "accepted": 100,
+        "completed": 5918,
+        "t": 60.167294438999996
+      },
+      {
+        "accepted": 100,
+        "completed": 5934,
+        "t": 60.293341268999995
+      },
+      {
+        "accepted": 100,
+        "completed": 5946,
+        "t": 60.431683967
+      },
+      {
+        "accepted": 100,
+        "completed": 5959,
+        "t": 60.555151122000005
+      },
+      {
+        "accepted": 100,
+        "completed": 5968,
+        "t": 60.686208752
+      },
+      {
+        "accepted": 100,
+        "completed": 5976,
+        "t": 60.838220575
+      },
+      {
+        "accepted": 100,
+        "completed": 5982,
+        "t": 60.997872130999994
+      },
+      {
+        "accepted": 100,
+        "completed": 5990,
+        "t": 61.130265072
+      },
+      {
+        "accepted": 100,
+        "completed": 5997,
+        "t": 61.259043577
+      },
+      {
+        "accepted": 100,
+        "completed": 6019,
+        "t": 61.571889458
+      },
+      {
+        "accepted": 100,
+        "completed": 6031,
+        "t": 61.721339658
+      },
+      {
+        "accepted": 100,
+        "completed": 6042,
+        "t": 61.842285991
+      },
+      {
+        "accepted": 100,
+        "completed": 6054,
+        "t": 61.969674773
+      },
+      {
+        "accepted": 100,
+        "completed": 6068,
+        "t": 62.096530377
+      },
+      {
+        "accepted": 100,
+        "completed": 6081,
+        "t": 62.248937144
+      },
+      {
+        "accepted": 100,
+        "completed": 6095,
+        "t": 62.379718543
+      },
+      {
+        "accepted": 100,
+        "completed": 6104,
+        "t": 62.502520378
+      },
+      {
+        "accepted": 100,
+        "completed": 6116,
+        "t": 62.637644719
+      },
+      {
+        "accepted": 100,
+        "completed": 6128,
+        "t": 62.77479538199999
+      },
+      {
+        "accepted": 100,
+        "completed": 6137,
+        "t": 62.919566042999996
+      },
+      {
+        "accepted": 100,
+        "completed": 6148,
+        "t": 63.062992492999996
+      },
+      {
+        "accepted": 100,
+        "completed": 6159,
+        "t": 63.186939759
+      },
+      {
+        "accepted": 100,
+        "completed": 6167,
+        "t": 63.317712004
+      },
+      {
+        "accepted": 100,
+        "completed": 6176,
+        "t": 63.456516668999996
+      },
+      {
+        "accepted": 100,
+        "completed": 6198,
+        "t": 63.577887792
+      },
+      {
+        "accepted": 100,
+        "completed": 6207,
+        "t": 63.714336308
+      },
+      {
+        "accepted": 100,
+        "completed": 6220,
+        "t": 63.862456349
+      },
+      {
+        "accepted": 100,
+        "completed": 6234,
+        "t": 63.999465468000004
+      },
+      {
+        "accepted": 100,
+        "completed": 6244,
+        "t": 64.126220136
+      },
+      {
+        "accepted": 100,
+        "completed": 6258,
+        "t": 64.25368166599999
+      },
+      {
+        "accepted": 100,
+        "completed": 6274,
+        "t": 64.378960278
+      },
+      {
+        "accepted": 100,
+        "completed": 6285,
+        "t": 64.531288709
+      },
+      {
+        "accepted": 100,
+        "completed": 6295,
+        "t": 64.70632565700001
+      },
+      {
+        "accepted": 100,
+        "completed": 6301,
+        "t": 64.842940453
+      },
+      {
+        "accepted": 100,
+        "completed": 6319,
+        "t": 64.967746238
+      },
+      {
+        "accepted": 100,
+        "completed": 6334,
+        "t": 65.114922495
+      },
+      {
+        "accepted": 100,
+        "completed": 6350,
+        "t": 65.242245857
+      },
+      {
+        "accepted": 100,
+        "completed": 6364,
+        "t": 65.368919499
+      },
+      {
+        "accepted": 100,
+        "completed": 6381,
+        "t": 65.499603984
+      },
+      {
+        "accepted": 100,
+        "completed": 6398,
+        "t": 65.62101790000001
+      },
+      {
+        "accepted": 100,
+        "completed": 6417,
+        "t": 65.749104448
+      },
+      {
+        "accepted": 100,
+        "completed": 6435,
+        "t": 65.876222387
+      },
+      {
+        "accepted": 100,
+        "completed": 6455,
+        "t": 66.002425965
+      },
+      {
+        "accepted": 100,
+        "completed": 6471,
+        "t": 66.121089289
+      },
+      {
+        "accepted": 100,
+        "completed": 6494,
+        "t": 66.239298953
+      },
+      {
+        "accepted": 100,
+        "completed": 6511,
+        "t": 66.359043343
+      },
+      {
+        "accepted": 100,
+        "completed": 6530,
+        "t": 66.479244628
+      },
+      {
+        "accepted": 100,
+        "completed": 6545,
+        "t": 66.595247894
+      },
+      {
+        "accepted": 100,
+        "completed": 6577,
+        "t": 66.711127588
+      },
+      {
+        "accepted": 100,
+        "completed": 6605,
+        "t": 66.825994595
+      },
+      {
+        "accepted": 100,
+        "completed": 6627,
+        "t": 66.93796490599999
+      },
+      {
+        "accepted": 100,
+        "completed": 6642,
+        "t": 67.056853223
+      },
+      {
+        "accepted": 100,
+        "completed": 6655,
+        "t": 67.181389636
+      },
+      {
+        "accepted": 100,
+        "completed": 6670,
+        "t": 67.351082217
+      },
+      {
+        "accepted": 100,
+        "completed": 6681,
+        "t": 67.49524223899999
+      },
+      {
+        "accepted": 100,
+        "completed": 6694,
+        "t": 67.62525448800001
+      },
+      {
+        "accepted": 100,
+        "completed": 6705,
+        "t": 67.751478147
+      },
+      {
+        "accepted": 100,
+        "completed": 6721,
+        "t": 67.88295569499999
+      },
+      {
+        "accepted": 100,
+        "completed": 6730,
+        "t": 68.02983596300001
+      },
+      {
+        "accepted": 100,
+        "completed": 6746,
+        "t": 68.154213646
+      },
+      {
+        "accepted": 100,
+        "completed": 6758,
+        "t": 68.28671114100001
+      },
+      {
+        "accepted": 100,
+        "completed": 6767,
+        "t": 68.415923398
+      },
+      {
+        "accepted": 100,
+        "completed": 6786,
+        "t": 68.52780957899999
+      },
+      {
+        "accepted": 100,
+        "completed": 6805,
+        "t": 68.644524837
+      },
+      {
+        "accepted": 100,
+        "completed": 6822,
+        "t": 68.766415943
+      },
+      {
+        "accepted": 100,
+        "completed": 6843,
+        "t": 68.88987834
+      },
+      {
+        "accepted": 100,
+        "completed": 6857,
+        "t": 69.01339534600001
+      },
+      {
+        "accepted": 100,
+        "completed": 6874,
+        "t": 69.135804278
+      },
+      {
+        "accepted": 100,
+        "completed": 6891,
+        "t": 69.26010846800001
+      },
+      {
+        "accepted": 100,
+        "completed": 6908,
+        "t": 69.407342288
+      },
+      {
+        "accepted": 100,
+        "completed": 6921,
+        "t": 69.525023347
+      },
+      {
+        "accepted": 100,
+        "completed": 6945,
+        "t": 69.67023692900001
+      },
+      {
+        "accepted": 100,
+        "completed": 6961,
+        "t": 69.79109046399999
+      },
+      {
+        "accepted": 100,
+        "completed": 6982,
+        "t": 69.91059336800001
+      },
+      {
+        "accepted": 100,
+        "completed": 7005,
+        "t": 70.044262022
+      },
+      {
+        "accepted": 100,
+        "completed": 7027,
+        "t": 70.16829177
+      },
+      {
+        "accepted": 100,
+        "completed": 7049,
+        "t": 70.306862423
+      },
+      {
+        "accepted": 100,
+        "completed": 7071,
+        "t": 70.434159768
+      },
+      {
+        "accepted": 100,
+        "completed": 7087,
+        "t": 70.55071504
+      },
+      {
+        "accepted": 100,
+        "completed": 7109,
+        "t": 70.669875358
+      },
+      {
+        "accepted": 100,
+        "completed": 7129,
+        "t": 70.794918514
+      },
+      {
+        "accepted": 100,
+        "completed": 7147,
+        "t": 70.92413372899999
+      },
+      {
+        "accepted": 100,
+        "completed": 7159,
+        "t": 71.04199641199999
+      },
+      {
+        "accepted": 100,
+        "completed": 7179,
+        "t": 71.24270560699999
+      },
+      {
+        "accepted": 100,
+        "completed": 7192,
+        "t": 71.36628905799999
+      },
+      {
+        "accepted": 100,
+        "completed": 7208,
+        "t": 71.513940128
+      },
+      {
+        "accepted": 100,
+        "completed": 7225,
+        "t": 71.64732385
+      },
+      {
+        "accepted": 100,
+        "completed": 7241,
+        "t": 71.79060801199999
+      },
+      {
+        "accepted": 100,
+        "completed": 7250,
+        "t": 71.940150196
+      },
+      {
+        "accepted": 100,
+        "completed": 7260,
+        "t": 72.095578892
+      },
+      {
+        "accepted": 100,
+        "completed": 7265,
+        "t": 72.26767389599999
+      },
+      {
+        "accepted": 100,
+        "completed": 7275,
+        "t": 72.419834736
+      },
+      {
+        "accepted": 100,
+        "completed": 7282,
+        "t": 72.592031692
+      },
+      {
+        "accepted": 100,
+        "completed": 7295,
+        "t": 72.735924523
+      },
+      {
+        "accepted": 100,
+        "completed": 7309,
+        "t": 72.926319722
+      },
+      {
+        "accepted": 100,
+        "completed": 7324,
+        "t": 73.14161983700001
+      },
+      {
+        "accepted": 100,
+        "completed": 7331,
+        "t": 73.260896889
+      },
+      {
+        "accepted": 100,
+        "completed": 7347,
+        "t": 73.392561362
+      },
+      {
+        "accepted": 100,
+        "completed": 7359,
+        "t": 73.517896179
+      },
+      {
+        "accepted": 100,
+        "completed": 7374,
+        "t": 73.71019260599999
+      },
+      {
+        "accepted": 100,
+        "completed": 7386,
+        "t": 73.83817347
+      },
+      {
+        "accepted": 100,
+        "completed": 7395,
+        "t": 74.010698236
+      },
+      {
+        "accepted": 100,
+        "completed": 7408,
+        "t": 74.16010670600001
+      },
+      {
+        "accepted": 100,
+        "completed": 7425,
+        "t": 74.29156694800001
+      },
+      {
+        "accepted": 100,
+        "completed": 7439,
+        "t": 74.426235428
+      },
+      {
+        "accepted": 100,
+        "completed": 7454,
+        "t": 74.58676603699999
+      },
+      {
+        "accepted": 100,
+        "completed": 7461,
+        "t": 74.736445312
+      },
+      {
+        "accepted": 100,
+        "completed": 7473,
+        "t": 74.871695977
+      },
+      {
+        "accepted": 100,
+        "completed": 7487,
+        "t": 75.015272761
+      },
+      {
+        "accepted": 100,
+        "completed": 7502,
+        "t": 75.18329881999999
+      },
+      {
+        "accepted": 100,
+        "completed": 7516,
+        "t": 75.309175936
+      },
+      {
+        "accepted": 100,
+        "completed": 7529,
+        "t": 75.442713264
+      },
+      {
+        "accepted": 100,
+        "completed": 7542,
+        "t": 75.581314521
+      },
+      {
+        "accepted": 100,
+        "completed": 7546,
+        "t": 75.714079665
+      },
+      {
+        "accepted": 100,
+        "completed": 7559,
+        "t": 75.922129958
+      },
+      {
+        "accepted": 100,
+        "completed": 7564,
+        "t": 76.088775744
+      },
+      {
+        "accepted": 100,
+        "completed": 7573,
+        "t": 76.288110867
+      },
+      {
+        "accepted": 100,
+        "completed": 7578,
+        "t": 76.482269322
+      },
+      {
+        "accepted": 100,
+        "completed": 7581,
+        "t": 76.64356053499999
+      },
+      {
+        "accepted": 100,
+        "completed": 7590,
+        "t": 76.807529963
+      },
+      {
+        "accepted": 100,
+        "completed": 7601,
+        "t": 76.947225406
+      },
+      {
+        "accepted": 100,
+        "completed": 7613,
+        "t": 77.10068584400001
+      },
+      {
+        "accepted": 100,
+        "completed": 7620,
+        "t": 77.278033679
+      },
+      {
+        "accepted": 100,
+        "completed": 7625,
+        "t": 77.43525409600001
+      },
+      {
+        "accepted": 100,
+        "completed": 7639,
+        "t": 77.589402711
+      },
+      {
+        "accepted": 100,
+        "completed": 7652,
+        "t": 77.710970079
+      },
+      {
+        "accepted": 100,
+        "completed": 7665,
+        "t": 77.829138116
+      },
+      {
+        "accepted": 100,
+        "completed": 7677,
+        "t": 77.955414582
+      },
+      {
+        "accepted": 100,
+        "completed": 7690,
+        "t": 78.091179555
+      },
+      {
+        "accepted": 100,
+        "completed": 7710,
+        "t": 78.213953952
+      },
+      {
+        "accepted": 100,
+        "completed": 7724,
+        "t": 78.365558702
+      },
+      {
+        "accepted": 100,
+        "completed": 7738,
+        "t": 78.51120545500001
+      },
+      {
+        "accepted": 100,
+        "completed": 7761,
+        "t": 78.635161035
+      },
+      {
+        "accepted": 100,
+        "completed": 7778,
+        "t": 78.747296953
+      },
+      {
+        "accepted": 100,
+        "completed": 7794,
+        "t": 78.862076595
+      },
+      {
+        "accepted": 100,
+        "completed": 7806,
+        "t": 78.994251584
+      },
+      {
+        "accepted": 100,
+        "completed": 7824,
+        "t": 79.135006272
+      },
+      {
+        "accepted": 100,
+        "completed": 7843,
+        "t": 79.25433579199999
+      },
+      {
+        "accepted": 100,
+        "completed": 7863,
+        "t": 79.371190778
+      },
+      {
+        "accepted": 100,
+        "completed": 7880,
+        "t": 79.493972036
+      },
+      {
+        "accepted": 100,
+        "completed": 7891,
+        "t": 79.61436472
+      },
+      {
+        "accepted": 100,
+        "completed": 7898,
+        "t": 79.744656114
+      },
+      {
+        "accepted": 100,
+        "completed": 7906,
+        "t": 79.86868387199999
+      },
+      {
+        "accepted": 100,
+        "completed": 7914,
+        "t": 79.995461631
+      },
+      {
+        "accepted": 100,
+        "completed": 7924,
+        "t": 80.135030568
+      },
+      {
+        "accepted": 100,
+        "completed": 7934,
+        "t": 80.298565258
+      },
+      {
+        "accepted": 100,
+        "completed": 7950,
+        "t": 80.436110036
+      },
+      {
+        "accepted": 100,
+        "completed": 7966,
+        "t": 80.591110961
+      },
+      {
+        "accepted": 100,
+        "completed": 7980,
+        "t": 80.720467705
+      },
+      {
+        "accepted": 100,
+        "completed": 7994,
+        "t": 80.84383863699999
+      },
+      {
+        "accepted": 100,
+        "completed": 8003,
+        "t": 81.03545531799999
+      },
+      {
+        "accepted": 100,
+        "completed": 8012,
+        "t": 81.19116150400001
+      },
+      {
+        "accepted": 100,
+        "completed": 8021,
+        "t": 81.31915394
+      },
+      {
+        "accepted": 100,
+        "completed": 8031,
+        "t": 81.475852459
+      },
+      {
+        "accepted": 100,
+        "completed": 8041,
+        "t": 81.671932418
+      },
+      {
+        "accepted": 100,
+        "completed": 8049,
+        "t": 81.828585508
+      },
+      {
+        "accepted": 100,
+        "completed": 8057,
+        "t": 82.01096605800001
+      },
+      {
+        "accepted": 100,
+        "completed": 8064,
+        "t": 82.175921152
+      },
+      {
+        "accepted": 100,
+        "completed": 8071,
+        "t": 82.336339276
+      },
+      {
+        "accepted": 100,
+        "completed": 8078,
+        "t": 82.486451312
+      },
+      {
+        "accepted": 100,
+        "completed": 8086,
+        "t": 82.657853728
+      },
+      {
+        "accepted": 100,
+        "completed": 8094,
+        "t": 82.823596771
+      },
+      {
+        "accepted": 100,
+        "completed": 8105,
+        "t": 82.97034243499999
+      },
+      {
+        "accepted": 100,
+        "completed": 8114,
+        "t": 83.114237519
+      },
+      {
+        "accepted": 100,
+        "completed": 8124,
+        "t": 83.239456706
+      },
+      {
+        "accepted": 100,
+        "completed": 8133,
+        "t": 83.388517558
+      },
+      {
+        "accepted": 100,
+        "completed": 8139,
+        "t": 83.55688192699999
+      },
+      {
+        "accepted": 100,
+        "completed": 8145,
+        "t": 83.731134524
+      },
+      {
+        "accepted": 100,
+        "completed": 8154,
+        "t": 83.899786501
+      },
+      {
+        "accepted": 100,
+        "completed": 8165,
+        "t": 84.04141252500001
+      },
+      {
+        "accepted": 100,
+        "completed": 8173,
+        "t": 84.163323186
+      },
+      {
+        "accepted": 100,
+        "completed": 8182,
+        "t": 84.30101610199999
+      },
+      {
+        "accepted": 100,
+        "completed": 8194,
+        "t": 84.438955494
+      },
+      {
+        "accepted": 100,
+        "completed": 8201,
+        "t": 84.61284304
+      },
+      {
+        "accepted": 100,
+        "completed": 8207,
+        "t": 84.790871594
+      },
+      {
+        "accepted": 100,
+        "completed": 8218,
+        "t": 84.97776277
+      },
+      {
+        "accepted": 100,
+        "completed": 8227,
+        "t": 85.114708483
+      },
+      {
+        "accepted": 100,
+        "completed": 8232,
+        "t": 85.36858388099999
+      },
+      {
+        "accepted": 100,
+        "completed": 8246,
+        "t": 85.504890606
+      },
+      {
+        "accepted": 100,
+        "completed": 8262,
+        "t": 85.645847902
+      },
+      {
+        "accepted": 100,
+        "completed": 8272,
+        "t": 85.762992612
+      },
+      {
+        "accepted": 100,
+        "completed": 8280,
+        "t": 85.881563811
+      },
+      {
+        "accepted": 100,
+        "completed": 8294,
+        "t": 86.00313282699999
+      },
+      {
+        "accepted": 100,
+        "completed": 8307,
+        "t": 86.130414149
+      },
+      {
+        "accepted": 100,
+        "completed": 8319,
+        "t": 86.266500843
+      },
+      {
+        "accepted": 100,
+        "completed": 8331,
+        "t": 86.40071884800001
+      },
+      {
+        "accepted": 100,
+        "completed": 8340,
+        "t": 86.545866297
+      },
+      {
+        "accepted": 100,
+        "completed": 8357,
+        "t": 86.668016462
+      },
+      {
+        "accepted": 100,
+        "completed": 8371,
+        "t": 86.790363793
+      },
+      {
+        "accepted": 100,
+        "completed": 8389,
+        "t": 86.907518451
+      },
+      {
+        "accepted": 100,
+        "completed": 8408,
+        "t": 87.036074079
+      },
+      {
+        "accepted": 100,
+        "completed": 8422,
+        "t": 87.155113001
+      },
+      {
+        "accepted": 100,
+        "completed": 8435,
+        "t": 87.305933987
+      },
+      {
+        "accepted": 100,
+        "completed": 8448,
+        "t": 87.440569458
+      },
+      {
+        "accepted": 100,
+        "completed": 8461,
+        "t": 87.588372684
+      },
+      {
+        "accepted": 100,
+        "completed": 8480,
+        "t": 87.728853162
+      },
+      {
+        "accepted": 100,
+        "completed": 8500,
+        "t": 87.854664268
+      },
+      {
+        "accepted": 100,
+        "completed": 8518,
+        "t": 87.981406042
+      },
+      {
+        "accepted": 100,
+        "completed": 8533,
+        "t": 88.106688343
+      },
+      {
+        "accepted": 100,
+        "completed": 8549,
+        "t": 88.23664531
+      },
+      {
+        "accepted": 100,
+        "completed": 8562,
+        "t": 88.370703939
+      },
+      {
+        "accepted": 100,
+        "completed": 8571,
+        "t": 88.49812364099999
+      },
+      {
+        "accepted": 100,
+        "completed": 8586,
+        "t": 88.629900296
+      },
+      {
+        "accepted": 100,
+        "completed": 8602,
+        "t": 88.745201307
+      },
+      {
+        "accepted": 100,
+        "completed": 8618,
+        "t": 88.87660627800001
+      },
+      {
+        "accepted": 100,
+        "completed": 8627,
+        "t": 89.006896438
+      },
+      {
+        "accepted": 100,
+        "completed": 8641,
+        "t": 89.13975603099999
+      },
+      {
+        "accepted": 100,
+        "completed": 8663,
+        "t": 89.253994358
+      },
+      {
+        "accepted": 100,
+        "completed": 8671,
+        "t": 89.373804247
+      },
+      {
+        "accepted": 100,
+        "completed": 8700,
+        "t": 89.502232557
+      },
+      {
+        "accepted": 100,
+        "completed": 8713,
+        "t": 89.618482325
+      },
+      {
+        "accepted": 100,
+        "completed": 8717,
+        "t": 89.858592848
+      },
+      {
+        "accepted": 100,
+        "completed": 8731,
+        "t": 90.10393587099999
+      },
+      {
+        "accepted": 100,
+        "completed": 8749,
+        "t": 90.248329948
+      },
+      {
+        "accepted": 100,
+        "completed": 8756,
+        "t": 90.372253401
+      },
+      {
+        "accepted": 100,
+        "completed": 8770,
+        "t": 90.62756479000001
+      },
+      {
+        "accepted": 100,
+        "completed": 8778,
+        "t": 90.76957729600001
+      },
+      {
+        "accepted": 100,
+        "completed": 8782,
+        "t": 90.89994693599999
+      },
+      {
+        "accepted": 100,
+        "completed": 8802,
+        "t": 91.013232395
+      },
+      {
+        "accepted": 100,
+        "completed": 8822,
+        "t": 91.131252445
+      },
+      {
+        "accepted": 100,
+        "completed": 8836,
+        "t": 91.25667129
+      },
+      {
+        "accepted": 100,
+        "completed": 8852,
+        "t": 91.381783402
+      },
+      {
+        "accepted": 100,
+        "completed": 8869,
+        "t": 91.497073731
+      },
+      {
+        "accepted": 100,
+        "completed": 8882,
+        "t": 91.613702166
+      },
+      {
+        "accepted": 100,
+        "completed": 8895,
+        "t": 91.73248988900001
+      },
+      {
+        "accepted": 100,
+        "completed": 8910,
+        "t": 91.866031069
+      },
+      {
+        "accepted": 100,
+        "completed": 8927,
+        "t": 91.991986977
+      },
+      {
+        "accepted": 100,
+        "completed": 8947,
+        "t": 92.123941282
+      },
+      {
+        "accepted": 100,
+        "completed": 8959,
+        "t": 92.243171869
+      },
+      {
+        "accepted": 100,
+        "completed": 8973,
+        "t": 92.366011546
+      },
+      {
+        "accepted": 100,
+        "completed": 8988,
+        "t": 92.48456803799999
+      },
+      {
+        "accepted": 100,
+        "completed": 9007,
+        "t": 92.614074529
+      },
+      {
+        "accepted": 100,
+        "completed": 9019,
+        "t": 92.770400232
+      },
+      {
+        "accepted": 100,
+        "completed": 9040,
+        "t": 92.884773336
+      },
+      {
+        "accepted": 100,
+        "completed": 9055,
+        "t": 93.01218133900001
+      },
+      {
+        "accepted": 100,
+        "completed": 9070,
+        "t": 93.15365121500001
+      },
+      {
+        "accepted": 100,
+        "completed": 9084,
+        "t": 93.279125201
+      },
+      {
+        "accepted": 100,
+        "completed": 9100,
+        "t": 93.412029109
+      },
+      {
+        "accepted": 100,
+        "completed": 9118,
+        "t": 93.541333171
+      },
+      {
+        "accepted": 100,
+        "completed": 9138,
+        "t": 93.66001932500001
+      },
+      {
+        "accepted": 100,
+        "completed": 9150,
+        "t": 93.779652897
+      },
+      {
+        "accepted": 100,
+        "completed": 9168,
+        "t": 93.900633008
+      },
+      {
+        "accepted": 100,
+        "completed": 9184,
+        "t": 94.050283844
+      },
+      {
+        "accepted": 100,
+        "completed": 9197,
+        "t": 94.176227635
+      },
+      {
+        "accepted": 100,
+        "completed": 9210,
+        "t": 94.298567183
+      },
+      {
+        "accepted": 100,
+        "completed": 9229,
+        "t": 94.432025509
+      },
+      {
+        "accepted": 100,
+        "completed": 9244,
+        "t": 94.561909387
+      },
+      {
+        "accepted": 100,
+        "completed": 9263,
+        "t": 94.681972413
+      },
+      {
+        "accepted": 100,
+        "completed": 9283,
+        "t": 94.798375135
+      },
+      {
+        "accepted": 100,
+        "completed": 9297,
+        "t": 94.92101715
+      },
+      {
+        "accepted": 100,
+        "completed": 9315,
+        "t": 95.042487755
+      },
+      {
+        "accepted": 100,
+        "completed": 9338,
+        "t": 95.16345215300001
+      },
+      {
+        "accepted": 100,
+        "completed": 9356,
+        "t": 95.282374475
+      },
+      {
+        "accepted": 100,
+        "completed": 9376,
+        "t": 95.394650138
+      },
+      {
+        "accepted": 100,
+        "completed": 9404,
+        "t": 95.51119873
+      },
+      {
+        "accepted": 100,
+        "completed": 9439,
+        "t": 95.626471119
+      },
+      {
+        "accepted": 100,
+        "completed": 9464,
+        "t": 95.738085747
+      },
+      {
+        "accepted": 100,
+        "completed": 9488,
+        "t": 95.87037289
+      },
+      {
+        "accepted": 100,
+        "completed": 9513,
+        "t": 96.000528897
+      },
+      {
+        "accepted": 100,
+        "completed": 9537,
+        "t": 96.114938202
+      },
+      {
+        "accepted": 100,
+        "completed": 9569,
+        "t": 96.22569316900001
+      },
+      {
+        "accepted": 100,
+        "completed": 9600,
+        "t": 96.342952061
+      },
+      {
+        "accepted": 100,
+        "completed": 9619,
+        "t": 96.45688632400001
+      },
+      {
+        "accepted": 100,
+        "completed": 9651,
+        "t": 96.58318829999999
+      },
+      {
+        "accepted": 100,
+        "completed": 9689,
+        "t": 96.69991112999999
+      },
+      {
+        "accepted": 100,
+        "completed": 9704,
+        "t": 96.833578202
+      },
+      {
+        "accepted": 100,
+        "completed": 9718,
+        "t": 96.998614846
+      },
+      {
+        "accepted": 100,
+        "completed": 9735,
+        "t": 97.133520887
+      },
+      {
+        "accepted": 100,
+        "completed": 9751,
+        "t": 97.291888583
+      },
+      {
+        "accepted": 100,
+        "completed": 9772,
+        "t": 97.425238606
+      },
+      {
+        "accepted": 100,
+        "completed": 9787,
+        "t": 97.547336434
+      },
+      {
+        "accepted": 100,
+        "completed": 9802,
+        "t": 97.710705585
+      },
+      {
+        "accepted": 100,
+        "completed": 9815,
+        "t": 97.888749597
+      },
+      {
+        "accepted": 100,
+        "completed": 9827,
+        "t": 98.050645202
+      },
+      {
+        "accepted": 100,
+        "completed": 9842,
+        "t": 98.19628748699999
+      },
+      {
+        "accepted": 100,
+        "completed": 9853,
+        "t": 98.34145668299999
+      },
+      {
+        "accepted": 100,
+        "completed": 9864,
+        "t": 98.48411207699999
+      },
+      {
+        "accepted": 100,
+        "completed": 9885,
+        "t": 98.62130908200001
+      },
+      {
+        "accepted": 100,
+        "completed": 9906,
+        "t": 98.819133902
+      },
+      {
+        "accepted": 100,
+        "completed": 9924,
+        "t": 98.988715131
+      },
+      {
+        "accepted": 100,
+        "completed": 9935,
+        "t": 99.119056183
+      },
+      {
+        "accepted": 100,
+        "completed": 9947,
+        "t": 99.250000191
+      },
+      {
+        "accepted": 100,
+        "completed": 9959,
+        "t": 99.37839628
+      },
+      {
+        "accepted": 100,
+        "completed": 9969,
+        "t": 99.515651381
+      },
+      {
+        "accepted": 100,
+        "completed": 9979,
+        "t": 99.638942313
+      },
+      {
+        "accepted": 100,
+        "completed": 9990,
+        "t": 99.771259829
+      },
+      {
+        "accepted": 100,
+        "completed": 9999,
+        "t": 99.91452922100001
+      },
+      {
+        "accepted": 100,
+        "completed": 10000,
+        "t": 100.055394121
+      }
+    ],
+    "submitted": 10000,
+    "successful": 100,
+    "timeline": [
+      {
+        "at": 98316.128952,
+        "id": 0,
+        "ms": 128.534942,
+        "request": 9851,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98326.94212,
+        "id": 0,
+        "ms": 145.402781,
+        "request": 9850,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98333.850891,
+        "id": 0,
+        "ms": 138.640726,
+        "request": 9852,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98357.203446,
+        "id": 0,
+        "ms": 23.138809,
+        "request": 9863,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98373.109454,
+        "id": 0,
+        "ms": 14.613739,
+        "request": 9864,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98384.72131,
+        "id": 0,
+        "ms": 179.746084,
+        "request": 9853,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98398.505575,
+        "id": 0,
+        "ms": 176.176043,
+        "request": 9854,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98409.349888,
+        "id": 0,
+        "ms": 160.678058,
+        "request": 9855,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98420.417242,
+        "id": 0,
+        "ms": 158.537597,
+        "request": 9856,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98429.844472,
+        "id": 0,
+        "ms": 154.382621,
+        "request": 9857,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98440.128418,
+        "id": 0,
+        "ms": 138.286092,
+        "request": 9859,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98442.779613,
+        "id": 0,
+        "ms": 134.266336,
+        "request": 9860,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98449.382603,
+        "id": 0,
+        "ms": 6.415183,
+        "request": 9872,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98476.89483,
+        "id": 0,
+        "ms": 27.301526,
+        "request": 9873,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98491.570491,
+        "id": 0,
+        "ms": 12.267666,
+        "request": 9874,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98501.658808,
+        "id": 0,
+        "ms": 185.250914,
+        "request": 9861,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98516.787488,
+        "id": 0,
+        "ms": 189.505296,
+        "request": 9862,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98521.91581,
+        "id": 0,
+        "ms": 148.525762,
+        "request": 9865,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98526.793813,
+        "id": 0,
+        "ms": 4.655785,
+        "request": 9878,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98529.786212,
+        "id": 0,
+        "ms": 2.798062,
+        "request": 9879,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98532.46672,
+        "id": 0,
+        "ms": 2.469246,
+        "request": 9880,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98538.404629,
+        "id": 0,
+        "ms": 5.754157,
+        "request": 9881,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98545.544813,
+        "id": 0,
+        "ms": 6.918297,
+        "request": 9882,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98553.502153,
+        "id": 0,
+        "ms": 168.556032,
+        "request": 9866,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98559.577845,
+        "id": 0,
+        "ms": 160.864854,
+        "request": 9867,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98563.322735,
+        "id": 0,
+        "ms": 153.728395,
+        "request": 9868,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98566.315724,
+        "id": 0,
+        "ms": 2.811492,
+        "request": 9886,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98573.448427,
+        "id": 0,
+        "ms": 152.81065,
+        "request": 9869,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98576.333858,
+        "id": 0,
+        "ms": 146.274559,
+        "request": 9870,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98582.476969,
+        "id": 0,
+        "ms": 142.082638,
+        "request": 9871,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98588.841377,
+        "id": 0,
+        "ms": 95.972038,
+        "request": 9875,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98596.283747,
+        "id": 0,
+        "ms": 94.352637,
+        "request": 9876,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98606.326827,
+        "id": 0,
+        "ms": 89.288188,
+        "request": 9877,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98611.641285,
+        "id": 0,
+        "ms": 65.475625,
+        "request": 9883,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98615.83611,
+        "id": 0,
+        "ms": 3.922653,
+        "request": 9894,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98627.445483,
+        "id": 0,
+        "ms": 73.642215,
+        "request": 9884,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98650.805678,
+        "id": 0,
+        "ms": 89.383119,
+        "request": 9885,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98661.553479,
+        "id": 0,
+        "ms": 10.492043,
+        "request": 9897,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98730.105827,
+        "id": 0,
+        "ms": 68.24845,
+        "request": 9898,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98736.439891,
+        "id": 0,
+        "ms": 169.84861,
+        "request": 9887,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98739.349007,
+        "id": 0,
+        "ms": 2.697072,
+        "request": 9900,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98744.117388,
+        "id": 0,
+        "ms": 170.410109,
+        "request": 9888,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98751.173577,
+        "id": 0,
+        "ms": 6.836135,
+        "request": 9902,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98756.860645,
+        "id": 0,
+        "ms": 180.248356,
+        "request": 9889,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98761.014759,
+        "id": 0,
+        "ms": 175.570829,
+        "request": 9890,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98765.55214,
+        "id": 0,
+        "ms": 176.298765,
+        "request": 9891,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98769.689008,
+        "id": 0,
+        "ms": 3.879438,
+        "request": 9906,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98773.644519,
+        "id": 0,
+        "ms": 3.714105,
+        "request": 9907,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98777.581604,
+        "id": 0,
+        "ms": 3.682869,
+        "request": 9908,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98781.593678,
+        "id": 0,
+        "ms": 3.736968,
+        "request": 9909,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98787.080751,
+        "id": 0,
+        "ms": 5.230824,
+        "request": 9910,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98790.502644,
+        "id": 0,
+        "ms": 3.197732,
+        "request": 9911,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98797.941699,
+        "id": 0,
+        "ms": 201.398378,
+        "request": 9892,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98804.499412,
+        "id": 0,
+        "ms": 197.963907,
+        "request": 9893,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98814.293214,
+        "id": 0,
+        "ms": 192.39999,
+        "request": 9895,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98817.190923,
+        "id": 0,
+        "ms": 189.472186,
+        "request": 9896,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98845.995569,
+        "id": 0,
+        "ms": 115.618501,
+        "request": 9899,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98876.962266,
+        "id": 0,
+        "ms": 30.672413,
+        "request": 9917,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98888.040124,
+        "id": 0,
+        "ms": 148.333379,
+        "request": 9901,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98891.942737,
+        "id": 0,
+        "ms": 3.682718,
+        "request": 9919,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98894.698696,
+        "id": 0,
+        "ms": 2.565679,
+        "request": 9920,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98897.613671,
+        "id": 0,
+        "ms": 2.697884,
+        "request": 9921,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98902.372958,
+        "id": 0,
+        "ms": 4.537941,
+        "request": 9922,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98911.994897,
+        "id": 0,
+        "ms": 9.38625,
+        "request": 9923,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98917.299479,
+        "id": 0,
+        "ms": 4.989658,
+        "request": 9924,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98930.903106,
+        "id": 0,
+        "ms": 179.468062,
+        "request": 9903,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98940.005407,
+        "id": 0,
+        "ms": 182.623452,
+        "request": 9904,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98951.158586,
+        "id": 0,
+        "ms": 10.940885,
+        "request": 9927,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98955.283356,
+        "id": 0,
+        "ms": 193.913422,
+        "request": 9905,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98962.081424,
+        "id": 0,
+        "ms": 171.295302,
+        "request": 9912,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98965.064669,
+        "id": 0,
+        "ms": 2.72205,
+        "request": 9930,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98972.897115,
+        "id": 0,
+        "ms": 174.685447,
+        "request": 9913,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98977.93947,
+        "id": 0,
+        "ms": 173.045096,
+        "request": 9914,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98982.155406,
+        "id": 0,
+        "ms": 3.996612,
+        "request": 9933,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98990.307793,
+        "id": 0,
+        "ms": 175.6836,
+        "request": 9915,
+        "state": "REJECTED"
+      },
+      {
+        "at": 98998.410348,
+        "id": 0,
+        "ms": 121.129361,
+        "request": 9918,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99029.359277,
+        "id": 0,
+        "ms": 211.912607,
+        "request": 9916,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99033.795407,
+        "id": 0,
+        "ms": 116.215463,
+        "request": 9925,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99046.824706,
+        "id": 0,
+        "ms": 17.252045,
+        "request": 9937,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99055.09631,
+        "id": 0,
+        "ms": 123.934231,
+        "request": 9926,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99069.711311,
+        "id": 0,
+        "ms": 14.344581,
+        "request": 9940,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99084.186675,
+        "id": 0,
+        "ms": 14.183183,
+        "request": 9941,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99099.246112,
+        "id": 0,
+        "ms": 147.874072,
+        "request": 9928,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99106.774839,
+        "id": 0,
+        "ms": 151.163007,
+        "request": 9929,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99116.014382,
+        "id": 0,
+        "ms": 149.815427,
+        "request": 9931,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99124.97927,
+        "id": 0,
+        "ms": 151.817685,
+        "request": 9932,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99152.703787,
+        "id": 0,
+        "ms": 170.323109,
+        "request": 9934,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99157.93351,
+        "id": 0,
+        "ms": 167.407735,
+        "request": 9935,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99170.396423,
+        "id": 0,
+        "ms": 171.716267,
+        "request": 9936,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99175.940499,
+        "id": 0,
+        "ms": 141.804119,
+        "request": 9938,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99185.705378,
+        "id": 0,
+        "ms": 137.88396,
+        "request": 9939,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99198.177429,
+        "id": 0,
+        "ms": 113.725472,
+        "request": 9942,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99202.101628,
+        "id": 0,
+        "ms": 102.598798,
+        "request": 9943,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99212.947063,
+        "id": 0,
+        "ms": 105.841956,
+        "request": 9944,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99226.003482,
+        "id": 0,
+        "ms": 109.77255,
+        "request": 9945,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99234.290859,
+        "id": 0,
+        "ms": 104.508588,
+        "request": 9946,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99244.82544,
+        "id": 0,
+        "ms": 91.900166,
+        "request": 9947,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99252.747152,
+        "id": 0,
+        "ms": 93.078098,
+        "request": 9948,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99262.388533,
+        "id": 0,
+        "ms": 91.784034,
+        "request": 9949,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99270.162443,
+        "id": 0,
+        "ms": 92.893382,
+        "request": 9950,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99280.17383,
+        "id": 0,
+        "ms": 94.222028,
+        "request": 9951,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99294.932748,
+        "id": 0,
+        "ms": 96.499211,
+        "request": 9952,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99306.751029,
+        "id": 0,
+        "ms": 103.313327,
+        "request": 9953,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99320.895575,
+        "id": 0,
+        "ms": 107.247226,
+        "request": 9954,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99331.283423,
+        "id": 0,
+        "ms": 105.058674,
+        "request": 9955,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99339.633294,
+        "id": 0,
+        "ms": 105.118353,
+        "request": 9956,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99352.419103,
+        "id": 0,
+        "ms": 107.384013,
+        "request": 9957,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99361.370961,
+        "id": 0,
+        "ms": 107.270982,
+        "request": 9958,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99369.479573,
+        "id": 0,
+        "ms": 106.872337,
+        "request": 9959,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99382.028935,
+        "id": 0,
+        "ms": 108.319435,
+        "request": 9960,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99393.293368,
+        "id": 0,
+        "ms": 112.908707,
+        "request": 9961,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99416.771655,
+        "id": 0,
+        "ms": 121.572654,
+        "request": 9962,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99425.349381,
+        "id": 0,
+        "ms": 8.360265,
+        "request": 9972,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99431.286589,
+        "id": 0,
+        "ms": 123.56716,
+        "request": 9963,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99440.534484,
+        "id": 0,
+        "ms": 117.85865,
+        "request": 9964,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99469.416631,
+        "id": 0,
+        "ms": 137.894535,
+        "request": 9965,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99484.521875,
+        "id": 0,
+        "ms": 14.832151,
+        "request": 9976,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99494.146938,
+        "id": 0,
+        "ms": 153.350837,
+        "request": 9966,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99508.68852,
+        "id": 0,
+        "ms": 156.036964,
+        "request": 9967,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99544.172396,
+        "id": 0,
+        "ms": 182.471426,
+        "request": 9968,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99555.945159,
+        "id": 0,
+        "ms": 186.225751,
+        "request": 9969,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99566.076645,
+        "id": 0,
+        "ms": 183.84444,
+        "request": 9970,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99579.189973,
+        "id": 0,
+        "ms": 185.630773,
+        "request": 9971,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99589.261895,
+        "id": 0,
+        "ms": 163.697466,
+        "request": 9973,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99596.321299,
+        "id": 0,
+        "ms": 163.732106,
+        "request": 9974,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99610.657157,
+        "id": 0,
+        "ms": 169.814739,
+        "request": 9975,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99613.858805,
+        "id": 0,
+        "ms": 129.064848,
+        "request": 9977,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99622.751726,
+        "id": 0,
+        "ms": 127.804487,
+        "request": 9978,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99628.879985,
+        "id": 0,
+        "ms": 119.923318,
+        "request": 9979,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99642.303035,
+        "id": 0,
+        "ms": 97.921091,
+        "request": 9980,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99662.686584,
+        "id": 0,
+        "ms": 106.517554,
+        "request": 9981,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99665.399364,
+        "id": 0,
+        "ms": 98.988576,
+        "request": 9982,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99672.181695,
+        "id": 0,
+        "ms": 92.547476,
+        "request": 9983,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99679.959238,
+        "id": 0,
+        "ms": 83.013317,
+        "request": 9985,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99693.893965,
+        "id": 0,
+        "ms": 104.371375,
+        "request": 9984,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99706.771696,
+        "id": 0,
+        "ms": 95.822237,
+        "request": 9986,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99717.503506,
+        "id": 0,
+        "ms": 103.431187,
+        "request": 9987,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99725.358084,
+        "id": 0,
+        "ms": 102.352413,
+        "request": 9988,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99751.121151,
+        "id": 0,
+        "ms": 121.947283,
+        "request": 9989,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99763.322273,
+        "id": 0,
+        "ms": 120.372613,
+        "request": 9990,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99778.38926,
+        "id": 0,
+        "ms": 114.896927,
+        "request": 9991,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99793.989726,
+        "id": 0,
+        "ms": 128.434792,
+        "request": 9992,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99810.609672,
+        "id": 0,
+        "ms": 138.244266,
+        "request": 9993,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99818.577108,
+        "id": 0,
+        "ms": 137.551885,
+        "request": 9994,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99826.465595,
+        "id": 0,
+        "ms": 131.896914,
+        "request": 9995,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99843.400701,
+        "id": 0,
+        "ms": 136.082148,
+        "request": 9996,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99866.394469,
+        "id": 0,
+        "ms": 148.487987,
+        "request": 9997,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99892.076841,
+        "id": 0,
+        "ms": 166.496939,
+        "request": 9998,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99904.78791,
+        "id": 0,
+        "ms": 152.38475,
+        "request": 9999,
+        "state": "REJECTED"
+      },
+      {
+        "at": 99941.839932,
+        "id": 0,
+        "ms": 178.299266,
+        "request": 10000,
+        "state": "REJECTED"
+      }
+    ],
+    "transactionMs": 991947.3215399967,
+    "used": 600,
+    "utilisation": 100.0,
+    "violations": 0,
+    "waitlisted": 0,
+    "winner": {
+      "at": 60.067105,
+      "id": 1699,
+      "ms": 59.545901,
+      "request": 3,
+      "state": "CONFIRMED"
+    }
+  },
+  "status": "complete"
+}

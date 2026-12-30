@@ -1,0 +1,38 @@
+{
+  "name": "raillock-console",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "offline": "python -X utf8 offline/build.py",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run src",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.7",
+    "@fontsource/ibm-plex-mono": "5.2.7",
+    "@tanstack/react-query": "5.90.21",
+    "echarts": "6.0.0",
+    "framer-motion": "12.23.26",
+    "lucide-react": "0.577.0",
+    "motion-dom": "12.23.23",
+    "motion-utils": "12.23.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@tailwindcss/vite": "4.2.1",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.4",
+    "prettier": "3.8.1",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "vitest": "4.0.18"
+  }
+}

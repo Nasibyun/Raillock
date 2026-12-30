@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.sql text eol=lf
+*.png binary
+*.mp4 binary
+*.cmd text eol=crlf
+*.bin binary

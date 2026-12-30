@@ -1,0 +1,1591 @@
+{
+  "config": {
+    "algo": "first",
+    "attempts": 1000,
+    "cancel": 0,
+    "coaches": 4,
+    "distribution": "full",
+    "lock": "pessimistic",
+    "rate": 0,
+    "scenario": "rush",
+    "seats": 100,
+    "seed": 2027,
+    "success": 100,
+    "trains": 1,
+    "ttl": 120,
+    "workers": 10
+  },
+  "created": "2026-12-30T14:43:35.37071+00:00",
+  "heartbeat": "2026-12-30T14:43:49.314123+00:00",
+  "id": 52,
+  "report": {
+    "active": 100,
+    "bookingsPerSec": 7.313120866085521,
+    "capacity": 600,
+    "checks": [
+      {
+        "holds": 0,
+        "missing": 0,
+        "orphans": 0,
+        "overlaps": 0,
+        "payments": 0,
+        "transitions": 0,
+        "unfinished": 0,
+        "unreleased": 0,
+        "waitlist": 0,
+        "wrongSpan": 0
+      }
+    ],
+    "completed": 1000,
+    "conflicts": 0,
+    "connections": 1,
+    "cpuPercent": 31.92188959039716,
+    "duplicates": 0,
+    "environment": {
+      "build": "Release",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "kernel": "Linux 6.18.64",
+      "logicalCpus": 9,
+      "pool": 16,
+      "postgres": "17.12 (Debian 17.12-0+deb13u1)",
+      "sharedBuffers": "128MB",
+      "warmupSeconds": 0
+    },
+    "errors": 0,
+    "exhausted": 0,
+    "expired": 0,
+    "failed": 0,
+    "fragmentation": 0,
+    "lockQueryMs": 120818.07772900029,
+    "p50": 98.173483,
+    "p95": 392.355019,
+    "p99": 802.041965,
+    "peakRssKiB": 11780,
+    "pending": 0,
+    "promoted": 0,
+    "refunded": 0,
+    "rejected": 900,
+    "retries": 0,
+    "rps": 73.13120866085521,
+    "seconds": 13.674052683,
+    "series": [
+      {
+        "accepted": 0,
+        "completed": 0,
+        "t": 0.018516777999999998
+      },
+      {
+        "accepted": 0,
+        "completed": 0,
+        "t": 0.16344937999999998
+      },
+      {
+        "accepted": 3,
+        "completed": 3,
+        "t": 0.5063205040000001
+      },
+      {
+        "accepted": 9,
+        "completed": 9,
+        "t": 0.629566507
+      },
+      {
+        "accepted": 14,
+        "completed": 14,
+        "t": 0.748959436
+      },
+      {
+        "accepted": 18,
+        "completed": 18,
+        "t": 0.870477042
+      },
+      {
+        "accepted": 22,
+        "completed": 22,
+        "t": 0.9944174259999999
+      },
+      {
+        "accepted": 24,
+        "completed": 24,
+        "t": 1.118460496
+      },
+      {
+        "accepted": 28,
+        "completed": 28,
+        "t": 1.24424709
+      },
+      {
+        "accepted": 31,
+        "completed": 31,
+        "t": 1.354470215
+      },
+      {
+        "accepted": 38,
+        "completed": 38,
+        "t": 1.473881617
+      },
+      {
+        "accepted": 45,
+        "completed": 45,
+        "t": 1.588718117
+      },
+      {
+        "accepted": 53,
+        "completed": 53,
+        "t": 1.702873703
+      },
+      {
+        "accepted": 59,
+        "completed": 59,
+        "t": 1.814757856
+      },
+      {
+        "accepted": 66,
+        "completed": 66,
+        "t": 1.9222188980000001
+      },
+      {
+        "accepted": 73,
+        "completed": 73,
+        "t": 2.032551669
+      },
+      {
+        "accepted": 77,
+        "completed": 77,
+        "t": 2.1482684009999997
+      },
+      {
+        "accepted": 83,
+        "completed": 83,
+        "t": 2.264106586
+      },
+      {
+        "accepted": 86,
+        "completed": 86,
+        "t": 2.374064804
+      },
+      {
+        "accepted": 90,
+        "completed": 90,
+        "t": 2.496642076
+      },
+      {
+        "accepted": 91,
+        "completed": 91,
+        "t": 2.860794703
+      },
+      {
+        "accepted": 93,
+        "completed": 93,
+        "t": 3.673160453
+      },
+      {
+        "accepted": 97,
+        "completed": 97,
+        "t": 3.7964147589999997
+      },
+      {
+        "accepted": 100,
+        "completed": 105,
+        "t": 3.9335010969999997
+      },
+      {
+        "accepted": 100,
+        "completed": 125,
+        "t": 4.048148264
+      },
+      {
+        "accepted": 100,
+        "completed": 145,
+        "t": 4.160121619
+      },
+      {
+        "accepted": 100,
+        "completed": 159,
+        "t": 4.290948645
+      },
+      {
+        "accepted": 100,
+        "completed": 171,
+        "t": 4.406177441
+      },
+      {
+        "accepted": 100,
+        "completed": 180,
+        "t": 4.5260826960000005
+      },
+      {
+        "accepted": 100,
+        "completed": 190,
+        "t": 4.656467299
+      },
+      {
+        "accepted": 100,
+        "completed": 197,
+        "t": 4.810435078
+      },
+      {
+        "accepted": 100,
+        "completed": 210,
+        "t": 4.9492554570000005
+      },
+      {
+        "accepted": 100,
+        "completed": 219,
+        "t": 5.068644385
+      },
+      {
+        "accepted": 100,
+        "completed": 230,
+        "t": 5.189918953
+      },
+      {
+        "accepted": 100,
+        "completed": 240,
+        "t": 5.321642838
+      },
+      {
+        "accepted": 100,
+        "completed": 249,
+        "t": 5.462401829
+      },
+      {
+        "accepted": 100,
+        "completed": 257,
+        "t": 5.591432243
+      },
+      {
+        "accepted": 100,
+        "completed": 263,
+        "t": 5.739122418
+      },
+      {
+        "accepted": 100,
+        "completed": 265,
+        "t": 6.014066269
+      },
+      {
+        "accepted": 100,
+        "completed": 280,
+        "t": 6.489299267000001
+      },
+      {
+        "accepted": 100,
+        "completed": 293,
+        "t": 6.613271352
+      },
+      {
+        "accepted": 100,
+        "completed": 306,
+        "t": 6.742909142
+      },
+      {
+        "accepted": 100,
+        "completed": 320,
+        "t": 6.860953937000001
+      },
+      {
+        "accepted": 100,
+        "completed": 334,
+        "t": 6.973723087000001
+      },
+      {
+        "accepted": 100,
+        "completed": 342,
+        "t": 7.098577951999999
+      },
+      {
+        "accepted": 100,
+        "completed": 347,
+        "t": 7.233185514
+      },
+      {
+        "accepted": 100,
+        "completed": 354,
+        "t": 7.3841685649999995
+      },
+      {
+        "accepted": 100,
+        "completed": 364,
+        "t": 7.510980074
+      },
+      {
+        "accepted": 100,
+        "completed": 379,
+        "t": 7.640117909
+      },
+      {
+        "accepted": 100,
+        "completed": 397,
+        "t": 7.75361676
+      },
+      {
+        "accepted": 100,
+        "completed": 414,
+        "t": 7.863176661000001
+      },
+      {
+        "accepted": 100,
+        "completed": 435,
+        "t": 7.976918312
+      },
+      {
+        "accepted": 100,
+        "completed": 444,
+        "t": 8.103864999999999
+      },
+      {
+        "accepted": 100,
+        "completed": 448,
+        "t": 8.256519749999999
+      },
+      {
+        "accepted": 100,
+        "completed": 457,
+        "t": 8.399842503
+      },
+      {
+        "accepted": 100,
+        "completed": 465,
+        "t": 8.530858711
+      },
+      {
+        "accepted": 100,
+        "completed": 468,
+        "t": 9.025645607
+      },
+      {
+        "accepted": 100,
+        "completed": 478,
+        "t": 9.330728844
+      },
+      {
+        "accepted": 100,
+        "completed": 489,
+        "t": 9.459774378
+      },
+      {
+        "accepted": 100,
+        "completed": 495,
+        "t": 9.578905157
+      },
+      {
+        "accepted": 100,
+        "completed": 502,
+        "t": 9.702981959999999
+      },
+      {
+        "accepted": 100,
+        "completed": 519,
+        "t": 9.815739069
+      },
+      {
+        "accepted": 100,
+        "completed": 538,
+        "t": 9.936199552
+      },
+      {
+        "accepted": 100,
+        "completed": 554,
+        "t": 10.055911299
+      },
+      {
+        "accepted": 100,
+        "completed": 572,
+        "t": 10.177742095
+      },
+      {
+        "accepted": 100,
+        "completed": 586,
+        "t": 10.293575536
+      },
+      {
+        "accepted": 100,
+        "completed": 604,
+        "t": 10.407900469
+      },
+      {
+        "accepted": 100,
+        "completed": 623,
+        "t": 10.532810146
+      },
+      {
+        "accepted": 100,
+        "completed": 640,
+        "t": 10.662376354
+      },
+      {
+        "accepted": 100,
+        "completed": 653,
+        "t": 10.787616138999999
+      },
+      {
+        "accepted": 100,
+        "completed": 662,
+        "t": 10.921452977000001
+      },
+      {
+        "accepted": 100,
+        "completed": 670,
+        "t": 11.072605442
+      },
+      {
+        "accepted": 100,
+        "completed": 671,
+        "t": 11.367489731
+      },
+      {
+        "accepted": 100,
+        "completed": 679,
+        "t": 11.674532473
+      },
+      {
+        "accepted": 100,
+        "completed": 693,
+        "t": 11.815773508
+      },
+      {
+        "accepted": 100,
+        "completed": 711,
+        "t": 11.945950728
+      },
+      {
+        "accepted": 100,
+        "completed": 730,
+        "t": 12.090129141
+      },
+      {
+        "accepted": 100,
+        "completed": 745,
+        "t": 12.209838470000001
+      },
+      {
+        "accepted": 100,
+        "completed": 763,
+        "t": 12.329882463
+      },
+      {
+        "accepted": 100,
+        "completed": 782,
+        "t": 12.447007776
+      },
+      {
+        "accepted": 100,
+        "completed": 805,
+        "t": 12.561066477
+      },
+      {
+        "accepted": 100,
+        "completed": 829,
+        "t": 12.685141786
+      },
+      {
+        "accepted": 100,
+        "completed": 853,
+        "t": 12.809337284
+      },
+      {
+        "accepted": 100,
+        "completed": 874,
+        "t": 12.938678189
+      },
+      {
+        "accepted": 100,
+        "completed": 912,
+        "t": 13.048086022
+      },
+      {
+        "accepted": 100,
+        "completed": 945,
+        "t": 13.16242029
+      },
+      {
+        "accepted": 100,
+        "completed": 965,
+        "t": 13.285915965000001
+      },
+      {
+        "accepted": 100,
+        "completed": 974,
+        "t": 13.399373157
+      },
+      {
+        "accepted": 100,
+        "completed": 988,
+        "t": 13.553810146
+      },
+      {
+        "accepted": 100,
+        "completed": 1000,
+        "t": 13.674052683
+      }
+    ],
+    "submitted": 1000,
+    "successful": 100,
+    "timeline": [
+      {
+        "at": 12794.826979,
+        "id": 0,
+        "ms": 3.083713,
+        "request": 860,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12797.483222,
+        "id": 0,
+        "ms": 2.463438,
+        "request": 861,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12799.94711,
+        "id": 0,
+        "ms": 2.253388,
+        "request": 862,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12815.942102,
+        "id": 0,
+        "ms": 198.782947,
+        "request": 825,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12833.073437,
+        "id": 0,
+        "ms": 201.985507,
+        "request": 827,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12843.036487,
+        "id": 0,
+        "ms": 208.321367,
+        "request": 828,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12849.767786,
+        "id": 0,
+        "ms": 209.553646,
+        "request": 830,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12855.118006,
+        "id": 0,
+        "ms": 206.522692,
+        "request": 831,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12863.228041,
+        "id": 0,
+        "ms": 211.05277,
+        "request": 832,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12868.919764,
+        "id": 0,
+        "ms": 13.534483,
+        "request": 868,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12872.129304,
+        "id": 0,
+        "ms": 2.998948,
+        "request": 870,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12882.977656,
+        "id": 0,
+        "ms": 225.874689,
+        "request": 833,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12884.838994,
+        "id": 0,
+        "ms": 209.520192,
+        "request": 837,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12888.893851,
+        "id": 0,
+        "ms": 151.134714,
+        "request": 847,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12905.191385,
+        "id": 0,
+        "ms": 104.865827,
+        "request": 863,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12908.518698,
+        "id": 0,
+        "ms": 3.071995,
+        "request": 875,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12911.765998,
+        "id": 0,
+        "ms": 95.251512,
+        "request": 864,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12914.500856,
+        "id": 0,
+        "ms": 2.546851,
+        "request": 877,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12916.994362,
+        "id": 0,
+        "ms": 2.308824,
+        "request": 878,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12920.763863,
+        "id": 0,
+        "ms": 87.423863,
+        "request": 865,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12922.901825,
+        "id": 0,
+        "ms": 72.924499,
+        "request": 867,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12925.973666,
+        "id": 0,
+        "ms": 5.000394,
+        "request": 880,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12929.73205,
+        "id": 0,
+        "ms": 86.487616,
+        "request": 866,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12933.652779,
+        "id": 0,
+        "ms": 70.167499,
+        "request": 869,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12940.198119,
+        "id": 0,
+        "ms": 67.615275,
+        "request": 871,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12944.097,
+        "id": 0,
+        "ms": 59.043769,
+        "request": 873,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12948.416278,
+        "id": 0,
+        "ms": 64.921708,
+        "request": 872,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12951.623093,
+        "id": 0,
+        "ms": 62.478911,
+        "request": 874,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12954.82452,
+        "id": 0,
+        "ms": 46.05392,
+        "request": 876,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12957.505458,
+        "id": 0,
+        "ms": 2.504047,
+        "request": 889,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12959.79596,
+        "id": 0,
+        "ms": 2.094493,
+        "request": 890,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12962.400306,
+        "id": 0,
+        "ms": 2.428897,
+        "request": 891,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12964.813218,
+        "id": 0,
+        "ms": 2.239356,
+        "request": 892,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12967.498463,
+        "id": 0,
+        "ms": 2.513261,
+        "request": 893,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12969.931555,
+        "id": 0,
+        "ms": 2.259256,
+        "request": 894,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12972.297038,
+        "id": 0,
+        "ms": 2.195813,
+        "request": 895,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12974.558548,
+        "id": 0,
+        "ms": 2.072681,
+        "request": 896,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12976.712218,
+        "id": 0,
+        "ms": 1.982919,
+        "request": 897,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12979.545121,
+        "id": 0,
+        "ms": 62.313328,
+        "request": 879,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12982.176766,
+        "id": 0,
+        "ms": 2.446512,
+        "request": 899,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12984.322635,
+        "id": 0,
+        "ms": 1.950329,
+        "request": 900,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12986.857112,
+        "id": 0,
+        "ms": 63.769853,
+        "request": 881,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12989.330829,
+        "id": 0,
+        "ms": 63.070319,
+        "request": 882,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12991.693988,
+        "id": 0,
+        "ms": 2.151817,
+        "request": 903,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12994.253317,
+        "id": 0,
+        "ms": 2.3707,
+        "request": 904,
+        "state": "REJECTED"
+      },
+      {
+        "at": 12996.464572,
+        "id": 0,
+        "ms": 2.000104,
+        "request": 905,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13000.050677,
+        "id": 0,
+        "ms": 70.099533,
+        "request": 883,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13005.519292,
+        "id": 0,
+        "ms": 71.603354,
+        "request": 884,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13009.236836,
+        "id": 0,
+        "ms": 68.402237,
+        "request": 885,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13011.60006,
+        "id": 0,
+        "ms": 67.193333,
+        "request": 886,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13015.095707,
+        "id": 0,
+        "ms": 65.896683,
+        "request": 887,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13018.766852,
+        "id": 0,
+        "ms": 66.934631,
+        "request": 888,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13022.012765,
+        "id": 0,
+        "ms": 45.136875,
+        "request": 898,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13024.997242,
+        "id": 0,
+        "ms": 40.451307,
+        "request": 901,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13027.54246,
+        "id": 0,
+        "ms": 2.354326,
+        "request": 914,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13029.809437,
+        "id": 0,
+        "ms": 2.074943,
+        "request": 915,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13032.084526,
+        "id": 0,
+        "ms": 2.100632,
+        "request": 916,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13034.58611,
+        "id": 0,
+        "ms": 2.323441,
+        "request": 917,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13037.175333,
+        "id": 0,
+        "ms": 2.403659,
+        "request": 918,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13039.431344,
+        "id": 0,
+        "ms": 2.015526,
+        "request": 919,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13042.860647,
+        "id": 0,
+        "ms": 3.262677,
+        "request": 920,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13045.870141,
+        "id": 0,
+        "ms": 2.83062,
+        "request": 921,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13050.870984,
+        "id": 0,
+        "ms": 4.813467,
+        "request": 922,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13054.062067,
+        "id": 0,
+        "ms": 3.022694,
+        "request": 923,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13058.137665,
+        "id": 0,
+        "ms": 3.877505,
+        "request": 924,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13062.135878,
+        "id": 0,
+        "ms": 3.598683,
+        "request": 925,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13064.964935,
+        "id": 0,
+        "ms": 77.929509,
+        "request": 902,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13067.60583,
+        "id": 0,
+        "ms": 70.967922,
+        "request": 906,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13071.617908,
+        "id": 0,
+        "ms": 71.338894,
+        "request": 907,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13075.173944,
+        "id": 0,
+        "ms": 69.38258,
+        "request": 908,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13078.660667,
+        "id": 0,
+        "ms": 69.143507,
+        "request": 909,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13082.429887,
+        "id": 0,
+        "ms": 70.592948,
+        "request": 910,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13086.296987,
+        "id": 0,
+        "ms": 3.576,
+        "request": 932,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13089.551913,
+        "id": 0,
+        "ms": 2.990486,
+        "request": 933,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13091.902449,
+        "id": 0,
+        "ms": 76.603031,
+        "request": 911,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13094.881858,
+        "id": 0,
+        "ms": 2.7635,
+        "request": 935,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13097.618809,
+        "id": 0,
+        "ms": 2.543585,
+        "request": 936,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13100.243364,
+        "id": 0,
+        "ms": 2.433053,
+        "request": 937,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13102.977902,
+        "id": 0,
+        "ms": 2.494934,
+        "request": 938,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13105.930692,
+        "id": 0,
+        "ms": 2.761077,
+        "request": 939,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13108.70631,
+        "id": 0,
+        "ms": 2.573029,
+        "request": 940,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13111.283926,
+        "id": 0,
+        "ms": 2.390099,
+        "request": 941,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13113.85355,
+        "id": 0,
+        "ms": 2.345373,
+        "request": 942,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13116.863995,
+        "id": 0,
+        "ms": 2.827705,
+        "request": 943,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13119.460289,
+        "id": 0,
+        "ms": 2.398452,
+        "request": 944,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13122.017875,
+        "id": 0,
+        "ms": 2.375487,
+        "request": 945,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13124.893631,
+        "id": 0,
+        "ms": 2.690102,
+        "request": 946,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13127.728747,
+        "id": 0,
+        "ms": 2.646708,
+        "request": 947,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13131.118257,
+        "id": 0,
+        "ms": 111.936513,
+        "request": 912,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13135.231996,
+        "id": 0,
+        "ms": 113.019546,
+        "request": 913,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13137.71353,
+        "id": 0,
+        "ms": 75.306482,
+        "request": 926,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13140.286344,
+        "id": 0,
+        "ms": 75.08517,
+        "request": 927,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13145.557391,
+        "id": 0,
+        "ms": 5.047978,
+        "request": 952,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13148.034424,
+        "id": 0,
+        "ms": 80.172697,
+        "request": 928,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13155.314699,
+        "id": 0,
+        "ms": 83.485889,
+        "request": 929,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13165.550231,
+        "id": 0,
+        "ms": 88.418657,
+        "request": 930,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13176.183867,
+        "id": 0,
+        "ms": 97.128478,
+        "request": 931,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13180.528157,
+        "id": 0,
+        "ms": 90.705854,
+        "request": 934,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13183.526334,
+        "id": 0,
+        "ms": 2.726656,
+        "request": 958,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13186.000117,
+        "id": 0,
+        "ms": 2.293826,
+        "request": 959,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13188.263799,
+        "id": 0,
+        "ms": 2.095384,
+        "request": 960,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13190.678504,
+        "id": 0,
+        "ms": 2.187901,
+        "request": 961,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13195.004552,
+        "id": 0,
+        "ms": 4.099773,
+        "request": 962,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13198.033169,
+        "id": 0,
+        "ms": 69.925762,
+        "request": 948,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13200.56049,
+        "id": 0,
+        "ms": 2.374596,
+        "request": 964,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13204.04113,
+        "id": 0,
+        "ms": 72.323117,
+        "request": 949,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13211.368308,
+        "id": 0,
+        "ms": 75.84386,
+        "request": 950,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13218.498947,
+        "id": 0,
+        "ms": 80.548067,
+        "request": 951,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13224.471085,
+        "id": 0,
+        "ms": 78.537528,
+        "request": 953,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13235.909704,
+        "id": 0,
+        "ms": 86.71019,
+        "request": 954,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13251.182655,
+        "id": 0,
+        "ms": 95.492833,
+        "request": 955,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13261.27749,
+        "id": 0,
+        "ms": 94.619018,
+        "request": 956,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13276.451535,
+        "id": 0,
+        "ms": 99.98453,
+        "request": 957,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13280.84034,
+        "id": 0,
+        "ms": 84.966235,
+        "request": 963,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13283.692402,
+        "id": 0,
+        "ms": 2.661439,
+        "request": 974,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13296.327918,
+        "id": 0,
+        "ms": 12.445656,
+        "request": 975,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13303.455292,
+        "id": 0,
+        "ms": 102.660856,
+        "request": 965,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13316.183104,
+        "id": 0,
+        "ms": 12.487468,
+        "request": 977,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13336.534684,
+        "id": 0,
+        "ms": 132.026525,
+        "request": 966,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13344.858525,
+        "id": 0,
+        "ms": 125.877606,
+        "request": 968,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13352.49787,
+        "id": 0,
+        "ms": 140.927403,
+        "request": 967,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13386.390538,
+        "id": 0,
+        "ms": 161.661632,
+        "request": 969,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13390.655004,
+        "id": 0,
+        "ms": 4.057251,
+        "request": 982,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13397.021294,
+        "id": 0,
+        "ms": 5.12744,
+        "request": 983,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13403.559218,
+        "id": 0,
+        "ms": 6.328285,
+        "request": 984,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13414.792263,
+        "id": 0,
+        "ms": 11.034873,
+        "request": 985,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13429.063836,
+        "id": 0,
+        "ms": 14.064247,
+        "request": 986,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13438.049724,
+        "id": 0,
+        "ms": 8.776619,
+        "request": 987,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13459.544912,
+        "id": 0,
+        "ms": 223.314385,
+        "request": 970,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13475.000903,
+        "id": 0,
+        "ms": 223.574057,
+        "request": 971,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13486.263372,
+        "id": 0,
+        "ms": 224.736754,
+        "request": 972,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13500.777553,
+        "id": 0,
+        "ms": 222.020373,
+        "request": 973,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13504.285031,
+        "id": 0,
+        "ms": 207.699764,
+        "request": 976,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13521.113019,
+        "id": 0,
+        "ms": 204.214879,
+        "request": 978,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13528.945473,
+        "id": 0,
+        "ms": 7.539111,
+        "request": 994,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13536.404527,
+        "id": 0,
+        "ms": 199.57631,
+        "request": 979,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13542.282722,
+        "id": 0,
+        "ms": 197.143803,
+        "request": 980,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13547.284487,
+        "id": 0,
+        "ms": 4.770263,
+        "request": 997,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13555.21067,
+        "id": 0,
+        "ms": 7.042098,
+        "request": 998,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13574.036497,
+        "id": 0,
+        "ms": 221.141906,
+        "request": 981,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13577.596268,
+        "id": 0,
+        "ms": 139.292238,
+        "request": 988,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13587.461163,
+        "id": 0,
+        "ms": 127.65793,
+        "request": 989,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13594.479291,
+        "id": 0,
+        "ms": 119.195801,
+        "request": 990,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13603.954571,
+        "id": 0,
+        "ms": 117.332099,
+        "request": 991,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13607.94646,
+        "id": 0,
+        "ms": 106.837858,
+        "request": 992,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13614.453758,
+        "id": 0,
+        "ms": 109.941962,
+        "request": 993,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13622.608234,
+        "id": 0,
+        "ms": 93.360835,
+        "request": 995,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13634.751995,
+        "id": 0,
+        "ms": 98.098611,
+        "request": 996,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13641.300173,
+        "id": 0,
+        "ms": 85.950889,
+        "request": 999,
+        "state": "REJECTED"
+      },
+      {
+        "at": 13649.577425,
+        "id": 0,
+        "ms": 75.263749,
+        "request": 1000,
+        "state": "REJECTED"
+      }
+    ],
+    "transactionMs": 135382.40468099987,
+    "used": 600,
+    "utilisation": 100.0,
+    "violations": 0,
+    "waitlisted": 0,
+    "winner": {
+      "at": 175.800969,
+      "id": 1599,
+      "ms": 160.841965,
+      "request": 4,
+      "state": "CONFIRMED"
+    }
+  },
+  "status": "complete"
+}

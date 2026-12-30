@@ -1,0 +1,6 @@
+Running 4 tests using 1 worker
+  ✓  1 tests/app.spec.ts:2:1 › route and booking lifecycle (10.7s)
+  ✓  2 tests/app.spec.ts:16:1 › operator simulation, race, export and faults (9.6s)
+  ✓  3 tests/app.spec.ts:34:1 › responsive pages and alternate theme (12.4s)
+  ✓  4 tests/app.spec.ts:57:1 › clear offline status (4.1s)
+  4 passed (46.7s)

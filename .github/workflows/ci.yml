@@ -1,0 +1,30 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: docker compose config -q && docker compose up --build -d --wait
+      - run: docker compose run --rm -e RAIL_TEST=yes api /srv/postgres_tests
+      - run: |
+          docker compose run -d --name second -p 127.0.0.1:8081:8080 api
+          curl --retry 10 --retry-connrefused -fsS http://127.0.0.1:8081/api/v1/readiness
+          python3 scripts/integration.py
+          python3 scripts/radar_test.py
+      - working-directory: frontend
+        run: |
+          npm ci
+          npm test
+          npx playwright install --with-deps chromium
+          npm run dev &
+          curl --retry 10 --retry-connrefused -fsS http://127.0.0.1:5173/
+          npm run e2e
+      - if: always()
+        run: |
+          docker rm -f second || true
+          docker compose down --volumes

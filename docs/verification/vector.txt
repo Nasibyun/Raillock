@@ -1,0 +1,44 @@
+RailLock vector map checks
+
+Data build
+track legs 15499
+8411 stations, 12352 services, 92 timing corrections 238447 stops
+3.2M	frontend/src/tracks.json
+
+Client unit tests
+> raillock-console@1.0.0 test
+> vitest run src
+ RUN  v4.0.18 project/Radar/RailLock/frontend
+ ✓ src/data.test.ts (3 tests) 86ms
+ ✓ src/network.test.ts (4 tests) 1110ms
+   ✓ preserves masked origin dates and service identifiers through booking  725ms
+ ✓ src/vector.test.ts (3 tests) 92ms
+ Test Files  3 passed (3)
+      Tests  10 passed (10)
+   Start at  16:31:25
+   Duration  13.30s (transform 16.73s, setup 0ms, import 34.63s, tests 1.29s, environment 2ms)
+
+Chromium against native API and PostgreSQL
+> raillock-console@1.0.0 e2e
+> playwright test
+Running 6 tests using 1 worker
+  ✓  1 tests/app.spec.ts:2:1 › route and booking lifecycle (16.2s)
+  ✓  2 tests/app.spec.ts:16:1 › operator simulation, race, export and faults (18.1s)
+  ✓  3 tests/app.spec.ts:34:1 › responsive pages and alternate theme (20.9s)
+  ✓  4 tests/app.spec.ts:57:1 › clear offline status (11.1s)
+  ✓  5 tests/app.spec.ts:62:1 › timetable, day playback, station board and a planned segment (21.1s)
+  ✓  6 tests/app.spec.ts:95:1 › vector map, zoom gestures, full view and direct station and train selection (26.7s)
+  6 passed (2.0m)
+
+Standalone HTML in offline Chromium
+PASS offline vector layers, 4x zoom, map expansion and reset
+Long service Route & stops
+118
+booking Book a seat 390
+guide One seat.
+Multiple journeys.
+Zero conflicts. 390
+benchmarks Benchmarks 390
+architecture System architecture 390
+ RailLock train radar 390
+PASS offline file, no network requests, long route hold / payment / refund, saved trains and mobile navigation
