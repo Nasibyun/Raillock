@@ -976,6 +976,41 @@ em.REFUNDED {
   margin-top: 12px;
   font-size: 13px;
 }
+.diagram {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+.diagram button {
+  position: relative;
+  border-radius: 8px;
+  padding: 22px 10px;
+  flex-direction: column;
+  background: var(--soft);
+  font-size: 14px;
+  text-align: center;
+}
+.diagram button[aria-pressed='true'] {
+  color: white;
+  background: #2457d6;
+}
+.diagram button:not(:last-child):after {
+  content: '';
+  position: absolute;
+  right: -18px;
+  width: 18px;
+  height: 2px;
+  background: var(--muted);
+}
+.detail {
+  display: flex;
+  gap: 18px;
+  padding: 28px 8px 0;
+  max-width: 840px;
+}
+.detail > svg {
+  color: var(--blue);
+}
 footer {
   padding: 26px 0;
   font-size: 13px;
@@ -1099,6 +1134,20 @@ footer {
   }
   .panel.demo {
     padding-bottom: 0;
+  }
+  .diagram {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .diagram button {
+    padding: 12px;
+    flex-direction: row;
+  }
+  .diagram button:after {
+    display: none;
+  }
+  .details {
+    padding: 20px 0;
   }
   .head h1 {
     font-size: 38px;

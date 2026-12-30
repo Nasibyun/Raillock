@@ -33,6 +33,7 @@ s=s[:s.index('export const nav =')]+'''export const nav = [
   ['inventory', 'Inventory'],
   ['guide','How it works'],
   ['benchmarks','Benchmarks'],
+  ['architecture','Architecture']
 ]
 '''+s[s.index('const NavIcon'):]
 status = "{health.error ? 'Offline' : health.data ? 'System online' : 'Connecting'}"
@@ -41,12 +42,13 @@ if status not in s:
 s=s.replace(status, 'Demo mode' if hosted else 'Offline preview')
 p.write_text(s)
 p=root/'main.tsx'
-s=re.sub(r"import '.*css'\n","",p.read_text()).replace("import { Lab, Benchmarks }", "import { Benchmarks }").replace("import { Failure } from './Systems'", "")
+s=re.sub(r"import '.*css'\n","",p.read_text()).replace("import { Lab, Benchmarks }", "import { Benchmarks }").replace("import { Architecture, Failure }","import { Architecture }")
 s=re.sub('  (failure|simulation|control): .*\n','',s)
 s=s.replace('      <main className=', '''      {page==='booking'&&<div className="demoNotice">Browser demo · Reservations reset on reload.</div>}{page==='benchmarks'&&<div className="demoNotice">Archived PostgreSQL runs from the original benchmark corridor.</div>}
       <main className=''')
 p.write_text(s)
 p=root/'Home.tsx';s=p.read_text().replace('href="#/simulation"','href="#/booking"').replace('Launch simulator','Try a booking');p.write_text(s)
+p=root/'Systems.tsx';s=p.read_text().replace('to="failure">Test recovery','to="benchmarks">See measured results');p.write_text(s)
 p=root/'Lab.tsx'
 s=p.read_text().replace("import { useEffect","import reports from './reports.json'\nimport { useEffect")
 s=s[:s.index('export function Race')]+'''export function Race(){

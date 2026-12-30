@@ -1,9 +1,29 @@
 import { useRef } from 'react'
-import { Search, Radar, Tickets, Boxes, Activity, FlaskConical, ChartColumn, BookOpen } from 'lucide-react'
+import {
+  Search,
+  Radar,
+  Tickets,
+  Boxes,
+  Activity,
+  FlaskConical,
+  ChartColumn,
+  BookOpen,
+  Waypoints,
+} from 'lucide-react'
 import Finder from './Finder'
 import { nameOf, clock, plus, shift, runsFor, type ServiceInfo } from './network'
 import { useState, type ReactNode } from 'react'
-import { ArrowRight, ChevronDown, Menu, Moon, Sun, X, RefreshCw, TrainFront } from 'lucide-react'
+import {
+  ArrowRight,
+  ChevronDown,
+  Menu,
+  Moon,
+  Sun,
+  X,
+  RefreshCw,
+  TrainFront,
+  ArrowUpRight,
+} from 'lucide-react'
 import { useHealth, type Event, type Train, type Span } from './data'
 import { SymbolMark } from './Express'
 export const nav = [
@@ -14,6 +34,7 @@ export const nav = [
   ['simulation', 'Simulation lab'],
   ['guide', 'How it works'],
   ['failure', 'Failure lab'],
+  ['architecture', 'Architecture'],
   ['benchmarks', 'Benchmarks'],
 ]
 const NavIcon = ({ type: Icon }: { type: any }) => <Icon size={17} />
@@ -29,6 +50,7 @@ export function Header({ page }: { page: string }) {
     simulation: FlaskConical,
     benchmarks: ChartColumn,
     guide: BookOpen,
+    architecture: Waypoints,
   }
   const links = nav.map(([slug, name]) => (
     <a key={slug} onClick={() => set(false)} className={page === slug ? 'current' : ''} href={'#/' + slug}>
@@ -45,15 +67,13 @@ export function Header({ page }: { page: string }) {
         </a>
         <nav>
           {links.slice(0, 5)}
-          {links.length > 5 && (
-            <button
-              onClick={() => set(!menu)}
-              aria-expanded={menu}
-              className={nav.slice(5).some((n) => n[0] === page) ? 'current' : ''}
-            >
-              More <ChevronDown size={15} />
-            </button>
-          )}
+          <button
+            onClick={() => set(!menu)}
+            aria-expanded={menu}
+            className={nav.slice(5).some((n) => n[0] === page) ? 'current' : ''}
+          >
+            More <ChevronDown size={15} />
+          </button>
         </nav>
         <div className="flex items-center gap-4">
           <span className={'live ' + (health.error ? 'off' : '')}>
@@ -248,6 +268,9 @@ export function Footer() {
           <TrainFront size={17} /> RailLock · Independent engineering project
         </span>
         <span>Synthetic inventory only</span>
+        <a href="#/architecture">
+          System design <ArrowUpRight size={15} />
+        </a>
       </div>
     </footer>
   )
