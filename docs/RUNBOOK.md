@@ -26,9 +26,22 @@ docker compose --profile load run --rm load
 
 To stop services and preserve data use `docker compose down`. Keep both the records and credentials volumes. Removing only the credentials volume will break access to existing data. The credentials container generates a random password at first boot. Only the database and API mount it. Docker owners can read it, so use an external secret manager on a shared host.
 
-The Radar seed uses PostgreSQL COPY through psql. Run it once on a fresh database. A calendar function refreshes departure dates automatically. The Compose name raillock-radar isolates older volumes. To regenerate the web data and database seed, follow the [network notes](../network/README.md). From frontend, run `npm ci`, `npm run build` and `python -X utf8 offline/build.py` to regenerate the standalone HTML.
+The Radar seed uses PostgreSQL COPY through psql. Run it once on a fresh database. A calendar function refreshes departure dates automatically. The Compose name raillock-radar isolates older volumes. To regenerate the web data and database seed, follow the [network notes](../network/README.md).
 
 If a dependency fails to build, inspect `docker compose logs db api web` and confirm ports 3000 and 8080 are free. Compose runs migrations only on a new data volume. For a future migration, back up first, then apply the new numbered file exactly once. Do not replay the initial schema on an existing database.
+
+## Build the offline preview
+
+With Node.js 24, npm and Python 3.11+ installed, run these commands from the repository root.
+
+```sh
+cd frontend
+npm ci
+npm run build
+npm run offline
+```
+
+Open the generated `RailLock-Vector.html` in the repository root with Chrome or Edge. The file works without a server. Bookings reset when you reload the page, and benchmarks use archived results. Git ignores this local build.
 
 ## Native development on Debian 13 or WSL
 

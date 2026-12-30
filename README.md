@@ -4,21 +4,17 @@ Track a timetable across **8,411 stations and 12,352 train services**, plan a jo
 
 ![RailLock radar and selected Mumbai Tejas Rajdhani service](docs/images/home.png)
 
-[Watch the vector map](docs/RailLock-Zoom.mp4) · [Earlier booking walkthrough](docs/RailLock-demo.mp4) · [Data and attribution](network/README.md) · [Engineering](docs/ENGINEERING.md) · [Benchmarks](docs/MEASUREMENTS.md)
+[Data and attribution](network/README.md) · [Engineering](docs/ENGINEERING.md) · [Benchmarks](docs/MEASUREMENTS.md)
 
 **Simulation only.** The timetable is a fixed 20 December 2026 TrainRadar snapshot. Train positions are interpolated. All inventory, reservations and payments are fictional. RailLock does not connect to railway ticketing or live location systems.
 
 ## Windows quick start
 
-Extract the whole archive. For an instant browser-only preview, open **RailLock-Vector.html** in Chrome or Edge. It models bookings in this tab and lets you inspect archived benchmark reports. Reloading clears preview bookings.
+1. Clone the repository or extract the ZIP. Open the folder containing `docker-compose.yml`.
+2. Start Docker Desktop in Linux container mode. Keep ports 3000 and 8080 free.
+3. Double-click **Start-RailLock.cmd**. Leave the window open while Docker downloads dependencies and builds the app. The launcher checks the web console and database before opening your browser.
 
-**Map controls.** Roll the wheel or pinch directly over the map to zoom around the pointer. Drag to pan. The top button on the right expands the map and **Esc** brings the panels back. **Centre train** moves to the selected service and **All India** resets the view. With the map focused you can use the arrow keys, **+**, **−** and **Home**. Click a station name for its departures or a train for its timetable.
-
-For the full application, start Docker Desktop with Linux containers and double-click **Start-RailLock.cmd**. Leave the window open during the initial build. The launcher checks both the page and database readiness through the web proxy before opening the browser. Use **Stop-RailLock.cmd** to stop this stack while retaining the volumes.
-
-The loopback address works only on the PC where these services are running. This launcher has been inspected but has not been executed on Windows.
-
-The Radar edition uses a separate Compose project and volumes. Stop any old RailLock stack first to release ports 3000 and 8080. Old reservations stay in the old volume. The first Docker build downloads dependencies and needs internet access. The HTML version requires only a modern desktop browser.
+Use **Stop-RailLock.cmd** to stop the local services and keep your data. For a browser-only demo, see [Build the offline preview](docs/RUNBOOK.md#build-the-offline-preview).
 
 ## Manual startup
 
@@ -34,10 +30,12 @@ For native development, Windows troubleshooting, optional Redis, a second API pr
 
 ## A three-minute tour
 
+**Map controls.** Roll the wheel or pinch directly over the map to zoom around the pointer. Drag to pan. The top button on the right expands the map and **Esc** brings the panels back. **Centre train** moves to the selected service and **All India** resets the view. With the map focused you can use the arrow keys, **+**, **−** and **Home**. Click a station name for its departures or a train for its timetable.
+
 1. Open **Train radar**. Click a train to inspect it. Use the right-side controls to focus the route, centre the train or show the whole network. Pause, scrub the clock, adjust speed and switch journey days.
 2. Press **Ctrl K**. Search for **Panipat** and select the station chip to see departures. Choose **Plan from here** and type **Kurukshetra**. Select a train, choose an available origin date and click **Book seats**. The selected segment follows you into the coach.
 3. Hold a free seat, simulate payment, then inspect the same seat in **Inventory**. A second journey can reuse it from the station where the first traveller leaves. Try the seven-stop illustration under **How it works**.
-4. With the full stack, open **Simulation lab**. Run **The Last Seat** or compare different allocation strategies. **Benchmarks** lets you inspect session results and export reports. The standalone HTML includes archived trials.
+4. With the full stack, open **Simulation lab**. Run **The Last Seat** or compare different allocation strategies. **Benchmarks** lets you inspect session results and export reports.
 5. In **Failure lab**, try a duplicate callback. Check the payment count and compare it with the transaction feed in **Control room**.
 
 ![Observed single-seat race](docs/images/last-seat.png)
@@ -113,7 +111,7 @@ docker compose run --rm -e RAIL_TEST=yes api /srv/postgres_tests
 docker compose --profile load run --rm load
 ```
 
-For the full suite and benchmark reproduction, follow the [runbook](docs/RUNBOOK.md). The [verification checklist](docs/VERIFICATION.md) distinguishes completed tests from deployment work. For project discussion, see the [interview guide and résumé bullets](INTERVIEW.md).
+For the full suite and benchmark reproduction, follow the [runbook](docs/RUNBOOK.md). The [verification checklist](docs/VERIFICATION.md) distinguishes completed tests from deployment work.
 
 ## Scope and next experiments
 

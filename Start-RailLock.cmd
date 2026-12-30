@@ -28,7 +28,7 @@ goto done
 :missing
 echo This full version needs Docker Desktop and its Compose plugin.
 echo Install Docker Desktop for Windows, start it and try again.
-echo To try the offline preview, open RailLock-Vector.html.
+echo For a browser-only demo, see "Build the offline preview" in docs\RUNBOOK.md.
 goto done
 :engine
 echo Open Docker Desktop in Linux container mode. Wait for the engine to finish starting.

@@ -1,7 +1,10 @@
-"""Optional offline smoke test. Install Python Playwright, then run from the project root."""
+"""Build the offline preview as described in docs/RUNBOOK.md, then run from the project root with Python Playwright."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 import os
+preview = Path('RailLock-Vector.html').resolve()
+if not preview.is_file():
+ raise SystemExit('Build the preview first. From frontend run npm ci, npm run build and npm run offline.')
 with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path=os.getenv('CHROMIUM'),args=['--no-sandbox','--disable-dev-shm-usage'])
  p=b.new_page(viewport={'width':1366,'height':790})
@@ -10,7 +13,7 @@ with sync_playwright() as pw:
  p.on('request',lambda r:errors.append(r.url[:120]) if r.url.startswith('http') else None)
  p.context.set_offline(True)
  p.set_default_timeout(15000)
- p.goto(Path('RailLock-Vector.html').resolve().as_uri(),wait_until='domcontentloaded')
+ p.goto(preview.as_uri(),wait_until='domcontentloaded')
  p.get_by_text('Offline preview',exact=True).wait_for()
  p.locator('.playback').click()
  network=p.locator('svg.railMap')

@@ -1,6 +1,6 @@
 # Radar verification
 
-Tested on 30 December 2026 with a fresh local PostgreSQL 17 database, two native C++ servers and Chromium. The walkthrough is a shortened screen recording of the app. All passenger details and payments are fictional.
+Tested on 30 December 2026 with a fresh local PostgreSQL 17 database, two native C++ servers and Chromium. All passenger details and payments are fictional.
 
 | Check | Result |
 | --- | --- |
@@ -13,13 +13,13 @@ Tested on 30 December 2026 with a fresh local PostgreSQL 17 database, two native
 | Offline file | Chromium loaded the standalone HTML with networking disabled. The long-route test held, confirmed, refunded, inspected 117 columns and opened the mobile views with no external requests. |
 | Deployment | Docker Compose configuration validated. No Windows session or Docker daemon was available. The CMD launchers, container images and CI remain unverified. |
 
-See [vector map test output](verification/vector.txt) and [earlier radar test output](verification/radar.txt). The web bundle includes the timetable and track data so the app needs no tile server or API key. Vite warns about bundle size. The main script is about 10.1 MB uncompressed and 3.6 MB with gzip. The static HTML is larger because it embeds reporting libraries, data and fonts.
+The web bundle includes the timetable and track data so the app needs no tile server or API key. Vite warns about bundle size. The main script is about 10.1 MB uncompressed and 3.6 MB with gzip. The static HTML is larger because it embeds reporting libraries, data and fonts.
 
 ## Reproducing the vector checks
 
 The client tests cover zoom anchoring, track detail, interpolation at three scheduled stops, station selection and a simulated 4× trackpad gesture at 1920 × 879. The browser test verifies that the map scale changes while page magnification stays at 1×. The separate offline check also tests map expansion, escape, reset and navigation at 390 × 844. The production build was exercised against a native API server with PostgreSQL. The geometry and timetable are fixed snapshots. These checks measure the application’s behaviour, not actual railway movements.
 
-Run `npm test` from `frontend`. With the API running and the built frontend served on port 5173, use `npm run e2e` in the same directory. Run `python scripts/offline_check.py` from the project root with Python Playwright and Chromium installed.
+Run `npm test` from `frontend`. With the API running and the built frontend served on port 5173, use `npm run e2e` in the same directory. To test offline mode, [build the offline preview](RUNBOOK.md#build-the-offline-preview), install Python Playwright and Chromium, then run `python scripts/offline_check.py` from the project root.
 
 ## Original corridor verification
 
@@ -45,7 +45,7 @@ The sanitizer run covered the allocator unit tests with AddressSanitizer and Und
 ## What remains unverified
 
 - Docker Compose 2.26.1 accepted the configuration. This host did not provide a Docker engine, so the images and complete Compose startup were not tested. The build and live service tests were native on Linux.
-- Windows Docker Desktop, deployed Vercel routing, managed PostgreSQL and GitHub Actions were not executed. No hosted deployment or upstream repository change was made.
+- Windows Docker Desktop, deployed Vercel routing, managed PostgreSQL and GitHub Actions were not executed.
 - The k6 workload used the local API directly. It did not pass through the nginx image. No distributed load test, paid service or real payment gateway was used.
 - The bundle build warns about the lazy-loaded ECharts chunk exceeding 500 kB before compression. The chart is loaded only for reports.
 - Session creation is anonymous. Multi-instance WebSocket fan-out relies on polling for missed updates. There is no durable user notification inbox, hard starvation bound, automated experiment retention or arbitrary route editor. The alias form models a group through one lead traveller.
