@@ -1,16 +1,7 @@
 import { useState } from 'react'
-import {
-  ArrowRight,
-  Database,
-  LayoutDashboard,
-  Layers3,
-  Radio,
-  Server,
-  ShieldCheck,
-  TriangleAlert,
-} from 'lucide-react'
+import { ArrowRight, TriangleAlert } from 'lucide-react'
 import { api, useHealth, sum, type Ticket } from './data'
-import { Head, ErrorBox, Field, Link } from './ui'
+import { Head, ErrorBox, Field } from './ui'
 const tests = {
   rollback: ['Transaction rollback', 'Roll back the hold to a savepoint and reserve the same seat again.'],
   duplicate: ['Duplicate callback', 'Apply a synthetic approval twice and count the recorded successes.'],
@@ -131,106 +122,7 @@ export function Failure() {
           Restart and database outage tests run outside the browser against disposable local processes. This
           page cannot stop a live service or change network settings.
         </p>
-        <Link to="architecture">Explore failure boundaries</Link>
       </div>
-    </div>
-  )
-}
-const nodes = [
-  [
-    LayoutDashboard,
-    'React console',
-    'A guest session owns its bookings. TanStack Query refetches snapshots on WebSocket invalidation and periodically checks for missed updates.',
-  ],
-  [
-    Server,
-    'Drogon API',
-    'Each mutation uses a session-scoped idempotency key. Matching payloads replay the stored result. Different inputs with the same key fail with HTTP 409.',
-  ],
-  [
-    Layers3,
-    'Booking engine',
-    'The engine locks the service row, expires stale holds, tests bitmasks and assigns the entire group inside one transaction. Ordinary bookings use pessimistic locking.',
-  ],
-  [
-    Database,
-    'PostgreSQL',
-    'A partial GiST exclusion constraint prevents overlapping active int4range allocations on the same seat and dated run. Adjacent ranges can share an endpoint.',
-  ],
-  [
-    Radio,
-    'Outbox relay',
-    'An audit trigger appends events. Workers claim batches using SKIP LOCKED and insert into a feed keyed by event ID. The interface can reread the feed after a disconnect.',
-  ],
-] as const
-export function Architecture() {
-  const [idx, set] = useState(2),
-    [Icon, title, desc] = nodes[idx]
-  return (
-    <div className="wrap">
-      <Head label="Engineering notes" title="System architecture">
-        Follow a booking through the modular C++20 service. Select a component to inspect its
-        responsibilities.
-      </Head>
-      <div className="panel">
-        <div className="diagram">
-          {nodes.map(([I, l], i) => (
-            <button key={l} aria-pressed={idx === i} onClick={() => set(i)}>
-              <I />
-              {l}
-            </button>
-          ))}
-        </div>
-        <div className="detail">
-          <Icon />
-          <div>
-            <h2>{title}</h2>
-            <p>{desc}</p>
-          </div>
-        </div>
-      </div>
-      <div className="cols equal">
-        {[
-          [
-            'Data model',
-            'Train → dated run → run seats. The booking connects a guest and passengers to one or more seat allocations. The run ID separates dates and experiments.',
-          ],
-          [
-            'Transaction boundary',
-            'A hold commits before the payment request. A database timestamp decides if settlement is still valid after the run lock is acquired. Equality means expiry.',
-          ],
-          [
-            'Booking lifecycle',
-            'Created → held → payment pending → confirmed. Declines release seats. Cancellations after confirmation record a simulated refund. A promoted queue entry always becomes a hold first.',
-          ],
-          [
-            'Allocation cost',
-            'First fit chooses the first free seat. Best fit minimises leftover space. Fragmentation-aware allocation minimises G² − L² − R², where a free gap G becomes two free tails L and R.',
-          ],
-          [
-            'Fairness',
-            'A release triggers an oldest-first scan. Earlier incompatible groups retain their timestamp and can be skipped. A large group may still starve on a busy service.',
-          ],
-          [
-            'Cache and recovery',
-            'Only station metadata is cacheable. PostgreSQL owns every reservation. Delayed settlement and event delivery are persisted so another worker can resume them.',
-          ],
-          [
-            'Lock trade-offs',
-            'Locking one run simplifies fairness and expiry, but serialises independent seats. Revision checks and exclusion-only writes are available in the simulation lab. Both may exhaust their retry budgets.',
-          ],
-          [
-            'Consistency',
-            'The checker compares active rows, spans, booking states, successful payments, hold flags and promotions. Database constraints enforce ownership of inventory and audit transitions.',
-          ],
-        ].map(([title, copy]) => (
-          <section key={title} className="panel">
-            <h3>{title}</h3>
-            <p>{copy}</p>
-          </section>
-        ))}
-      </div>
-      <Link to="failure">Test recovery</Link>
     </div>
   )
 }

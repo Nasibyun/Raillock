@@ -77,7 +77,7 @@ with sync_playwright() as pw:
  assert p.locator('.matrix button').first.locator('span').count()==117
  p.set_viewport_size({'width':390,'height':844})
  assert p.evaluate('document.documentElement.scrollWidth')<=390
- for slug in ['booking','guide','benchmarks','architecture','']:
+ for slug in ['booking','guide','benchmarks','']:
   p.goto(p.url.split('#')[0]+'#/'+slug)
   p.wait_for_timeout(600)
   print(slug,p.locator('h1').first.inner_text()[:50],p.evaluate('document.documentElement.scrollWidth'),flush=True)
