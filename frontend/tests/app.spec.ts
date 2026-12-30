@@ -37,7 +37,6 @@ test('responsive pages and alternate theme', async ({ page }) => {
     '',
     'inventory',
     'control',
-    'architecture',
     'failure',
     'simulation',
     'booking',

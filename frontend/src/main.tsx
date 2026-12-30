@@ -11,7 +11,7 @@ import Home from './Home'
 import { Lab, Benchmarks } from './Lab'
 import { Control } from './Control'
 import { Seats } from './Inventory'
-import { Architecture, Failure } from './Systems'
+import { Failure } from './Systems'
 import { Header, Footer } from './ui'
 import { useStream } from './data'
 const routes: Record<string, React.ReactNode> = {
@@ -22,16 +22,21 @@ const routes: Record<string, React.ReactNode> = {
   simulation: <Lab />,
   inventory: <Seats explore key="explore" />,
   failure: <Failure />,
-  architecture: <Architecture />,
   benchmarks: <Benchmarks />,
 }
 document.documentElement.dataset.theme = localStorage.theme || 'dark'
 const client = new QueryClient()
+function currentPage() {
+  const slug = location.hash.slice(2)
+  if (Object.hasOwn(routes, slug)) return slug
+  history.replaceState(history.state, '', '#/')
+  return ''
+}
 function App() {
-  const [page, set] = useState(location.hash.slice(2))
+  const [page, set] = useState(currentPage)
   useEffect(() => {
     function change() {
-      set(location.hash.slice(2))
+      set(currentPage())
       window.scrollTo(0, 0)
     }
     window.addEventListener('hashchange', change)
@@ -41,7 +46,7 @@ function App() {
   return (
     <MotionConfig reducedMotion="user">
       <Header page={page} />
-      <main className={page === '' ? 'mapMain' : ''}>{routes[page] ?? <Home />}</main>
+      <main className={page === '' ? 'mapMain' : ''}>{routes[page]}</main>
       {page !== '' && <Footer />}
     </MotionConfig>
   )

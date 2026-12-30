@@ -3,7 +3,6 @@ import {
   ArrowRight,
   Play,
   Pause,
-  Network,
   Armchair,
   ChevronRight,
   MoveRight,
@@ -113,10 +112,6 @@ export default function Home() {
               <a className="primary" href="#/simulation">
                 <Play size={16} fill="currentColor" />
                 Launch simulator
-              </a>
-              <a className="secondary" href="#/architecture">
-                <Network size={18} />
-                Explore architecture
               </a>
             </div>
           </div>
