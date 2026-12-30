@@ -1,9 +1,10 @@
-import { useRef } from 'react'
+import { applyTheme, savedMode, type Mode } from './theme'
+import { useLayoutEffect, useRef } from 'react'
 import { Search, Radar, Tickets, Boxes, Activity, FlaskConical, ChartColumn, BookOpen } from 'lucide-react'
 import Finder from './Finder'
 import { nameOf, clock, plus, shift, runsFor, type ServiceInfo } from './network'
 import { useState, type ReactNode } from 'react'
-import { ArrowRight, ChevronDown, Menu, Moon, Sun, X, RefreshCw, TrainFront } from 'lucide-react'
+import { ArrowRight, ChevronDown, Menu, Clock3, Moon, Sun, X, RefreshCw, TrainFront } from 'lucide-react'
 import { useHealth, type Event, type Train, type Span } from './data'
 import { SymbolMark } from './Express'
 export const nav = [
@@ -19,7 +20,24 @@ export const nav = [
 const NavIcon = ({ type: Icon }: { type: any }) => <Icon size={17} />
 export function Header({ page }: { page: string }) {
   const [menu, set] = useState(false),
-    [dark, theme] = useState(localStorage.theme !== 'light')
+    [mode, setMode] = useState(savedMode)
+  useLayoutEffect(() => {
+    const sync = () => applyTheme(mode)
+    sync()
+    if (mode !== 'auto') return
+    let timer: number
+    const schedule = () => {
+      window.clearTimeout(timer)
+      sync()
+      timer = window.setTimeout(schedule, 60000 - Date.now() % 60000)
+    }
+    schedule()
+    document.addEventListener('visibilitychange', schedule)
+    return () => {
+      window.clearTimeout(timer)
+      document.removeEventListener('visibilitychange', schedule)
+    }
+  }, [mode])
   const health = useHealth()
   const icons: Record<string, any> = {
     '': Radar,
@@ -60,17 +78,22 @@ export function Header({ page }: { page: string }) {
             <i />
             {health.error ? 'Offline' : health.data ? 'System online' : 'Connecting'}
           </span>
-          <button
-            className="icon"
-            aria-label="Switch theme"
-            onClick={() => {
-              localStorage.theme = dark ? 'light' : 'dark'
-              document.documentElement.dataset.theme = localStorage.theme
-              theme(!dark)
-            }}
-          >
-            {dark ? <Sun /> : <Moon />}
-          </button>
+          <label className="icon themePicker" title="Theme · Automatic follows 6 AM–6 PM IST daylight hours">
+            {mode === 'auto' ? <Clock3 /> : mode === 'light' ? <Sun /> : <Moon />}
+            <select
+              aria-label="Switch theme"
+              value={mode}
+              onChange={(e) => {
+                const value = e.target.value as Mode
+                localStorage.setItem('railMode', value)
+                setMode(value)
+              }}
+            >
+              <option value="auto">Auto · 6 AM–6 PM IST</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </label>
           <button className="hamb" aria-label="Navigation" onClick={() => set(!menu)}>
             {menu ? <X /> : <Menu />}
           </button>

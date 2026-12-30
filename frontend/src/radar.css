@@ -1,40 +1,3 @@
-:root {
-  --paper: #f2f6f8;
-  --card: #fff;
-  --ink: #11283a;
-  --soft: #e9f0f4;
-  --muted: #52697a;
-  --line: #d7e2e7;
-  --aqua: #00776b;
-  --blue: #006e73;
-  --azure: #d6f1ed;
-  --green: #007765;
-  --mint: #dff7ee;
-  --orange: #db860c;
-  --railLine: #c1d2d9;
-  --fog: #fffffff7;
-  --shine: #22dfbc;
-  --night: #091725;
-  --shadow: 0 8px 32px #05142820, 0 2px 5px #04172c0e;
-  --bar: 68px;
-}
-:root[data-theme='dark'] {
-  --paper: #091420;
-  --card: #101f2e;
-  --soft: #192e40;
-  --ink: #f1f7fc;
-  --muted: #9db1c2;
-  --line: #293e50;
-  --blue: #6de5d1;
-  --azure: #143d40;
-  --aqua: #50e1c0;
-  --green: #61e7b8;
-  --mint: #153b39;
-  --orange: #ffb64c;
-  --railLine: #324a5d;
-  --fog: #0d1c2af7;
-  --shadow: 0 12px 38px #01091746, 0 2px 8px #030b1620;
-}
 header {
   background: var(--card);
 }
@@ -74,18 +37,34 @@ nav .current:after {
 .scrim {
   inset: var(--bar) 0 0;
 }
+.themePicker {
+  display: grid;
+  place-items: center;
+  position: relative;
+  cursor: pointer;
+  color: var(--blue);
+}
+.themePicker select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.themePicker:focus-within {
+  outline: 2px solid var(--aqua);
+  outline-offset: 2px;
+}
 .primary,
 .primary:hover:not(:disabled),
-.reserve {
-  background: #087967;
-  color: #fff;
+.reserve,
+.reserve:hover:not(:disabled) {
+  background: var(--action);
+  color: white;
   border-radius: 10px;
   box-shadow: none;
-}
-[data-theme='dark'] .primary,
-[data-theme='dark'] .reserve {
-  background: var(--aqua);
-  color: #06261f;
 }
 .primary:hover:not(:disabled),
 .reserve:hover {
@@ -258,7 +237,7 @@ nav .current:after {
 }
 .typeBadge,
 .favorite {
-  background: #071421cf;
+  background: #111614cf;
   border: 1px solid #ffffff35;
   position: absolute;
   color: #fff;
@@ -281,7 +260,7 @@ nav .current:after {
 }
 .favorite:hover,
 .favorite[aria-pressed='true'] {
-  color: #ffca68;
+  color: #ffe8af;
 }
 .trainText {
   padding: 20px;
@@ -832,7 +811,7 @@ nav .current:after {
   color: var(--ink);
 }
 .findDialog::backdrop {
-  background: #071421a1;
+  background: #111614a1;
   backdrop-filter: blur(4px);
 }
 .findDialog .finder {
@@ -1069,7 +1048,7 @@ nav .current:after {
     height: 38px;
   }
   .sheetOpen .mobileHandle {
-    background: #081626d9;
+    background: #111e25d9;
     color: white;
     top: 14px;
     right: 53px;
@@ -1168,7 +1147,7 @@ nav .current:after {
   overflow: auto;
 }
 .panorama {
-  background: #26485c;
+  background: var(--sky);
 }
 @media (min-width: 741px) and (max-width: 930px) {
   .transport {
@@ -1200,47 +1179,47 @@ nav .current:after {
 }
 /* Vector basemap. Keep text in the browser's native SVG font pipeline. */
 .radar {
-  --ocean: #c6e4ee;
-  --atlas-land: #edf2ef;
-  --atlas-grid: #33646822;
-  --shore: #95b4bd;
-  --border-map: #cedbd8;
-  --branch: #9ebbbb;
-  --trunk: #6f999e;
-  --atlas-shadow: #f6fbff;
-  --map-ink: #102d40;
-  --map-secondary: #34526a;
-  --map-context: #597484;
-  --quiet-dot: #50788c;
-  --route: #d4770b;
-  --route-ink: #8c4200;
-  --selected-fill: #ffb64b;
-  --train-outline: #f5fcff;
-  --train-window: #f3feff;
-  --ordinary: #008971;
-  --express: #2561bc;
+  --ocean: #b9cdc4;
+  --atlas-land: #efedda;
+  --atlas-grid: #4b655c20;
+  --shore: #849982;
+  --border-map: #d0d0b4;
+  --branch: #aab29a;
+  --trunk: #738166;
+  --atlas-shadow: #fffef6;
+  --map-ink: #111614;
+  --map-secondary: #343927;
+  --map-context: #4b655c;
+  --quiet-dot: #738166;
+  --route: #872d1c;
+  --route-ink: #722517;
+  --selected-fill: #872d1c;
+  --train-outline: #fffef6;
+  --train-window: #fffef6;
+  --ordinary: #4b655c;
+  --express: #343927;
   background: var(--ocean);
 }
 [data-theme='dark'] .radar {
-  --ocean: #081625;
-  --atlas-land: #142839;
-  --atlas-grid: #85c6ee1a;
-  --shore: #315266;
-  --border-map: #263e4f;
-  --branch: #2f5469;
-  --trunk: #508099;
-  --atlas-shadow: #0b1b2a;
-  --map-ink: #f4f9ff;
-  --map-secondary: #c3d5e5;
-  --map-context: #628298;
-  --quiet-dot: #8eb1c7;
-  --route: #ffbc55;
-  --route-ink: #ffe0a7;
-  --selected-fill: #ffbe55;
-  --train-window: #082d34;
-  --train-outline: #081a2b;
-  --ordinary: #50e2c2;
-  --express: #89b6ff;
+  --ocean: #071318;
+  --atlas-land: #122932;
+  --atlas-grid: #10bcd416;
+  --shore: #245160;
+  --border-map: #203f49;
+  --branch: #24505b;
+  --trunk: #388092;
+  --atlas-shadow: #071419;
+  --map-ink: #f3fafb;
+  --map-secondary: #bed9df;
+  --map-context: #729ca6;
+  --quiet-dot: #92b5bd;
+  --route: #ff5b70;
+  --route-ink: #ffacb6;
+  --selected-fill: #b2263a;
+  --train-window: #071318;
+  --train-outline: #071318;
+  --ordinary: #10bcd4;
+  --express: #99eaf3;
 }
 .railMap {
   overflow: hidden;

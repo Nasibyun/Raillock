@@ -2,9 +2,9 @@ import { motion } from 'framer-motion'
 export function SymbolMark() {
   return (
     <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden>
-      <rect width="40" height="40" rx="10" fill="#0bb999" />
-      <path d="M8 31 16 9h11q8 0 5 8-2 5-8 5l5 9h-6l-6-12h7q3 0 3-3t-3-2h-5l-6 17" fill="#082030" />
-      <path d="M7 26h11M9 21h7" stroke="#082030" strokeWidth="2" />
+      <rect width="40" height="40" rx="10" fill="var(--action)" />
+      <path d="M8 31 16 9h11q8 0 5 8-2 5-8 5l5 9h-6l-6-12h7q3 0 3-3t-3-2h-5l-6 17" fill="#fffef6" />
+      <path d="M7 26h11M9 21h7" stroke="#fffef6" strokeWidth="2" />
     </svg>
   )
 }
@@ -14,14 +14,14 @@ export function Express() {
       viewBox="0 0 760 480"
       className="express"
       role="img"
-      aria-label="Illustration of a blue and ivory electric express train beneath overhead lines, with an orange sun over the hills"
+      aria-label="Illustration of a red and ivory electric express train beneath overhead lines, with the setting sun over the hills"
     >
       <defs>
         <pattern id="blueprint" width="33" height="33" patternUnits="userSpaceOnUse">
           <path d="M33 0H0V33" fill="none" stroke="#788aaa" strokeOpacity=".18" strokeWidth=".9" />
         </pattern>
         <pattern id="grill" width="4" height="4" patternUnits="userSpaceOnUse">
-          <path d="M1 0V4" stroke="#344566" strokeWidth="1.4" />
+          <path d="M1 0V4" stroke="var(--hill)" strokeWidth="1.4" />
         </pattern>
         <linearGradient id="metal" x1="0" x2=".18" y1="0" y2="1">
           <stop stopColor="#ffffff" />
@@ -29,9 +29,9 @@ export function Express() {
           <stop offset="1" stopColor="#bdcada" />
         </linearGradient>
         <linearGradient id="glass">
-          <stop stopColor="#081832" />
-          <stop offset=".72" stopColor="#1c375d" />
-          <stop offset="1" stopColor="#405a7e" />
+          <stop stopColor="var(--night)" />
+          <stop offset=".72" stopColor="var(--sky)" />
+          <stop offset="1" stopColor="var(--hill)" />
         </linearGradient>
         <linearGradient id="fade">
           <stop stopColor="white" stopOpacity="0" />
@@ -47,7 +47,7 @@ export function Express() {
           <path d="M-60 102v6m4-6v6m4-6v6m4-6v6m4-6v6" strokeWidth="3" />
         </g>
         <g id="wheel">
-          <circle r="21" fill="#0e1930" />
+          <circle r="21" fill="var(--night)" />
           <circle r="15" fill="none" stroke="#455579" strokeWidth="3" />
           <circle r="6" fill="#8597af" />
         </g>
@@ -89,7 +89,7 @@ export function Express() {
           </g>
         </g>
         <path d="M0 343 760 284V405L0 353Z" fill="#475676" />
-        <path d="M10 351 760 389V398L10 353M33 356 760 430V436L33 357" fill="#14294c" />
+        <path d="M10 351 760 389V398L10 353M33 356 760 430V436L33 357" fill="var(--ridge)" />
         <path
           d="M0 358 760 449M250 380 760 465M540 420 760 458"
           fill="none"
@@ -97,7 +97,7 @@ export function Express() {
           strokeWidth="2"
         />
         <path d="M0 345 760 367M0 354 760 416" stroke="#e6ebf1" strokeWidth="4" />
-        <g fill="none" stroke="#1b355b" opacity=".7">
+        <g fill="none" stroke="var(--ridge)" opacity=".7">
           {Array.from({ length: 19 }, (_, i) => (
             <path
               key={i}
@@ -115,7 +115,7 @@ export function Express() {
           ))}
         </g>
         <motion.g initial={{ x: 32 }} animate={{ x: 0 }} transition={{ duration: 1, ease: 'easeOut' }}>
-          <path d="M73 323 760 246V368L115 343Z" fill="#112341" />
+          <path d="M73 323 760 246V368L115 343Z" fill="var(--night)" />
           <g>
             <use href="#wheel" x="569" y="346" />
             <use href="#wheel" x="617" y="347" />
@@ -125,11 +125,11 @@ export function Express() {
           <path d="M545 353h99m35 1h99" fill="none" stroke="#405679" strokeWidth="9" />
           <path d="m390 230 35-38-41-2 26 40m-41-39 78-2" stroke="#1b2d4b" strokeWidth="3" fill="none" />
           <path d="M642 186 760 165V347L642 342Z" fill="url(#metal)" stroke="#7188a7" />
-          <path d="M655 217 760 198V277L655 289Z" fill="#0bb999" />
-          <path d="m650 297 110-11v6l-110 10Z" fill="#ef6333" />
-          <path d="M658 323 760 317V346L658 343Z" fill="#17366c" />
+          <path d="M655 217 760 198V277L655 289Z" fill="var(--action)" />
+          <path d="m650 297 110-11v6l-110 10Z" fill="var(--horizon)" />
+          <path d="M658 323 760 317V346L658 343Z" fill="var(--ridge)" />
           <path d="M664 207 684 204V324L664 325Z" fill="none" stroke="#7188a7" />
-          <g fill="#101e38">
+          <g fill="var(--night)">
             {[669, 694, 725, 756].map((x, i) => (
               <rect
                 key={x}
@@ -148,26 +148,26 @@ export function Express() {
             stroke="#6a819f"
             strokeWidth="1.5"
           />
-          <path d="M90 340Q139 351 229 341L475 318 643 314V344L398 353Q160 365 90 340" fill="#133f9b" />
+          <path d="M90 340Q139 351 229 341L475 318 643 314V344L398 353Q160 365 90 340" fill="var(--ridge)" />
           <path d="M84 320Q105 289 190 268L316 247 265 277Q130 289 84 320" fill="#fff" />
           <path
             d="M120 296Q196 222 306 226L405 214 305 249Q284 257 249 265L164 279Q144 282 120 296"
-            fill="#112441"
+            fill="var(--night)"
           />
           <path d="M145 278Q211 227 292 233L245 257Q237 262 212 264Z" fill="url(#glass)" />
           <path d="m186 256 31-13 51-6-44 18Z" fill="#607ea4" />
           <path d="m211 267 58-34M128 286q115-17 130-26" stroke="#0a1429" strokeWidth="3" fill="none" />
-          <path d="M216 311Q282 262 384 251L643 210V285L357 306Q313 309 267 319L121 338Z" fill="#2259d6" />
+          <path d="M216 311Q282 262 384 251L643 210V285L357 306Q313 309 267 319L121 338Z" fill="var(--action)" />
           <path
             d="M102 335Q210 332 275 317L411 299 643 282V289L412 306 274 324Q202 338 102 335"
-            fill="#ff6b33"
+            fill="var(--horizon)"
           />
           <path d="M256 298Q293 270 333 267L346 266 307 291Z" fill="#132844" />
           <path d="M322 249 342 233 371 230V327L329 331Z" stroke="#8d9cb4" fill="none" />
-          <path d="m340 259 22-4v32l-22 2Z" fill="#0f1e3a" />
+          <path d="m340 259 22-4v32l-22 2Z" fill="var(--night)" />
           {[388, 426, 465, 505, 547, 590].map((x, i) => (
             <g key={x} transform={'translate(' + x + ' ' + (262 - i * 5.8) + ') skewY(-7)'}>
-              <rect width={28 + i * 1.5} height={32 + i * 1.4} rx="5" fill="#0d1e39" />
+              <rect width={28 + i * 1.5} height={32 + i * 1.4} rx="5" fill="var(--night)" />
               <path d="M3 5h21L3 22Z" fill="#324e74" />
             </g>
           ))}
@@ -183,12 +183,12 @@ export function Express() {
             transform="rotate(-4 428 318)"
             fontSize="12"
             fontWeight="850"
-            fill="#1c418c"
+            fill="var(--ridge)"
             fontStyle="italic"
           >
             RailLock
           </text>
-          <path d="M643 185V342L654 344V185" fill="#1b2b43" />
+          <path d="M643 185V342L654 344V185" fill="var(--ridge)" />
         </motion.g>
         <g stroke="currentColor" strokeWidth="1" opacity=".7">
           <path d="M231 92h14m-7-7v14M554 398h14m-7-7v14M82 238h14m-7-7v14" />

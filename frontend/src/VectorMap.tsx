@@ -451,11 +451,11 @@ export function VehicleLayer({
           strokeWidth="1.4"
           pointerEvents="none"
         />
-        <circle r="15.7" stroke="#112336" strokeWidth="2" fill="var(--selected-fill)" />
-        <g stroke="#112336" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" fill="none">
+        <circle r="15.7" stroke="#fffef6" strokeWidth="2" fill="var(--selected-fill)" />
+        <g stroke="#fffef6" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" fill="none">
           <rect x="-6.3" y="-8.4" width="12.6" height="14.1" rx="3" />
           <path d="M-3.7 5.9L-6.7 9M3.7 5.9L6.7 9M-5 8H5" />
-          <rect x="-4.1" y="-5.9" width="8.2" height="5.6" rx="1.5" fill="#112336" stroke="none" />
+          <rect x="-4.1" y="-5.9" width="8.2" height="5.6" rx="1.5" fill="#fffef6" stroke="none" />
           <path d="M-3 2.4h.15M3 2.4h.15" strokeWidth="2.1" />
         </g>
       </g>

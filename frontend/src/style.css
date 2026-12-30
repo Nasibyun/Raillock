@@ -1,34 +1,58 @@
 @import "tailwindcss" source(none);
 @source "./*.tsx";
 :root {
-  --paper: #f7f7f3;
-  --ink: #121e34;
-  --muted: #58677a;
-  --card: #fff;
-  --line: #dbe0e5;
-  --soft: #eff2f6;
-  --blue: #2157cf;
-  --azure: #eaf0ff;
-  --green: #087960;
-  --mint: #e7f6ef;
-  --red: #bb4727;
-  --orange: #f56b35;
-  --mono: 'IBM Plex Mono', monospace;
   color-scheme: light;
+  --mono: 'IBM Plex Mono', monospace;
+  --paper: #f2f1e7;
+  --card: #fffef6;
+  --ink: #111614;
+  --soft: #e8eadc;
+  --muted: #515f50;
+  --line: #cdd2be;
+  --aqua: #4b655c;
+  --blue: #38584c;
+  --azure: #dce5da;
+  --green: #38583e;
+  --mint: #dee8d5;
+  --red: #872d1c;
+  --orange: #872d1c;
+  --action: #872d1c;
+  --picked: #4b655c;
+  --railLine: #c4c8ae;
+  --fog: #fffef6f7;
+  --night: #111614;
+  --ridge: #343927;
+  --hill: #738166;
+  --sky: #4b655c;
+  --horizon: #a8a174;
+  --shadow: 0 8px 32px #34392720, 0 2px 5px #1116140e;
+  --bar: 68px;
 }
 :root[data-theme='dark'] {
-  --paper: #101827;
-  --ink: #f4f6fc;
-  --muted: #abb7c8;
-  --card: #182337;
-  --line: #344159;
-  --soft: #23314a;
-  --blue: #86adff;
-  --azure: #233c6d;
-  --green: #66dbb3;
-  --mint: #153f3a;
-  --red: #ff9375;
   color-scheme: dark;
+  --paper: #0a151b;
+  --card: #111e25;
+  --ink: #f1f9fa;
+  --soft: #182f39;
+  --muted: #a1bcc3;
+  --line: #294650;
+  --aqua: #10bcd4;
+  --blue: #5bd9ec;
+  --azure: #133e49;
+  --green: #64dded;
+  --mint: #103b45;
+  --red: #ff8a97;
+  --orange: #ff687c;
+  --action: #b2263a;
+  --picked: #166275;
+  --railLine: #355661;
+  --fog: #111e25f7;
+  --night: #071217;
+  --ridge: #102831;
+  --hill: #166275;
+  --sky: #0b3442;
+  --horizon: #0e7f9a;
+  --shadow: 0 12px 38px #010a1046, 0 2px 8px #030d1220;
 }
 * {
   box-sizing: border-box;
@@ -66,7 +90,7 @@ button:hover:not(:disabled) {
   color: var(--blue);
 }
 :focus-visible {
-  outline: 3px solid #ed8843;
+  outline: 3px solid var(--aqua);
   outline-offset: 3px;
 }
 svg {
@@ -315,11 +339,11 @@ p {
 }
 .primary {
   color: white;
-  background: #2457d6;
+  background: var(--action);
   box-shadow: 0 2px 3px #253f8520;
 }
 .primary:hover:not(:disabled) {
-  background: #1746ba;
+  background: var(--action);
   color: white;
 }
 .secondary {
@@ -438,7 +462,7 @@ p {
 .track .junction i {
   background: var(--card);
   border-color: var(--orange);
-  box-shadow: 0 0 0 5px #f76e382a;
+  box-shadow: 0 0 0 5px #b2263a2a;
 }
 .track .junction b {
   color: var(--red);
@@ -534,21 +558,21 @@ p {
   color: var(--red);
 }
 .race {
-  background: #111e34;
+  background: var(--night);
   color: #fff;
   padding: 38px 42px;
   margin: 28px 0;
   display: grid;
   grid-template-columns: 1fr 1.1fr;
   gap: 7%;
-  --card: #14243d;
-  --line: #30425d;
-  --muted: #b7c3d8;
-  --soft: #1d304b;
-  --blue: #91b8ff;
+  --card: var(--ridge);
+  --line: #577579;
+  --muted: #d4e2df;
+  --soft: #243e41;
+  --blue: #89e2ea;
   --ink: white;
-  --green: #61dcb3;
-  --mint: #163e40;
+  --green: #74dce6;
+  --mint: #15424b;
 }
 .race h2 {
   margin-top: 16px;
@@ -568,8 +592,8 @@ p {
   font-size: 14px;
 }
 .options button[aria-pressed='true'] {
-  background: #edf3ff;
-  color: #122643;
+  background: #f4f5ec;
+  color: #111614;
 }
 .raceDisplay {
   position: relative;
@@ -581,7 +605,7 @@ p {
   justify-content: space-around;
   gap: 10px;
   padding: 24px 0 36px;
-  color: #c9d8fa;
+  color: #cddedb;
 }
 .raceDiagram > div:not(.dots) {
   display: grid;
@@ -598,14 +622,14 @@ p {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #7da9ff;
+  background: #10bcd4;
 }
 .dots .lost {
-  background: #ff8458;
+  background: #ff798b;
 }
 .dots .won {
-  background: #5af1bc;
-  box-shadow: 0 0 0 3px #5af1bc44;
+  background: #75d9e3;
+  box-shadow: 0 0 0 3px #75d9e344;
 }
 .links {
   padding: 24px 0;
@@ -679,7 +703,7 @@ select {
   padding: 14px 16px;
   border-radius: 8px;
   color: var(--red);
-  background: #ec78431a;
+  background: #b2263a1a;
 }
 .alert button {
   margin-left: 12px;
@@ -824,7 +848,7 @@ em.CANCELLED,
 em.REJECTED,
 em.REFUNDED {
   color: var(--red);
-  background: #ef693214;
+  background: #b2263a14;
 }
 .scroll {
   max-height: 680px;
@@ -897,7 +921,7 @@ em.REFUNDED {
 .matrix .picked,
 .legend span:nth-child(4):before {
   color: white !important;
-  background: #2157cf !important;
+  background: var(--picked) !important;
 }
 .seatGrid button:hover {
   border-color: var(--blue);
@@ -941,17 +965,17 @@ em.REFUNDED {
 .legend span:nth-child(3):before {
   color: var(--green);
   background: var(--mint);
-  border: 1px solid #16866a70;
+  border: 1px solid #73999870;
 }
 :is(.matrix, .segments, .seatGrid) :is(.HELD, .PAYMENT_PENDING),
 .legend span:nth-child(2):before {
-  background: repeating-linear-gradient(45deg, #e8a6422a 0 4px, #ed992751 4px 6px);
+  background: repeating-linear-gradient(45deg, #a8a1742a 0 4px, #a8a17451 4px 6px);
   color: var(--red);
-  border: 1px solid #e89130;
+  border: 1px solid #a8a174;
 }
 .matrix .conflict,
 .legend span:nth-child(5):before {
-  background: #c84a28 !important;
+  background: var(--action) !important;
   color: white !important;
 }
 .steps {
@@ -1276,7 +1300,7 @@ footer {
   }
 }
 .race em.REJECTED {
-  color: #ffad8b;
+  color: #ff9bab;
 }
 .race .timeline {
   min-width: 0;

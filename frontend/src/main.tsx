@@ -1,3 +1,4 @@
+import { applyTheme, savedMode } from './theme'
 import { createRoot } from 'react-dom/client'
 import { useState, useEffect } from 'react'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
@@ -24,7 +25,7 @@ const routes: Record<string, React.ReactNode> = {
   failure: <Failure />,
   benchmarks: <Benchmarks />,
 }
-document.documentElement.dataset.theme = localStorage.theme || 'dark'
+applyTheme(savedMode())
 const client = new QueryClient()
 function currentPage() {
   const slug = location.hash.slice(2)

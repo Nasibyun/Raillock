@@ -47,7 +47,7 @@ test('responsive pages and alternate theme', async ({ page }) => {
     await expect(page.locator('h1')).toBeVisible()
     expect(await page.evaluate(() => document.documentElement.scrollWidth), slug).toBeLessThanOrEqual(390)
   }
-  await page.getByLabel('Switch theme').click()
+  await page.getByLabel('Switch theme').selectOption('light')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
   await page.getByLabel('Navigation').click()
   await page.getByText('Train radar', { exact: true }).last().click()
